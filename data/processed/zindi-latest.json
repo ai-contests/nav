@@ -1,8 +1,36 @@
 {
   "platform": "zindi",
-  "timestamp": "2026-11-30T07:05:08.907Z",
+  "timestamp": "2026-12-01T01:30:25.213Z",
   "contestCount": 20,
   "contests": [
+    {
+      "id": "c_fd4fe150aed3",
+      "title": "AMD Global Physical AI Behavioral Safety Challenge",
+      "platform": "zindi",
+      "url": "https://zindi.africa/competitions/amd-global-physical-ai-safety-challenge",
+      "imageUrl": "",
+      "description": "",
+      "summary": "undefined...",
+      "contestType": "mixed",
+      "status": "ended",
+      "difficulty": "intermediate",
+      "prize": "$10 000 USD",
+      "tags": [
+        "ai"
+      ],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-01T01:30:21.881Z",
+      "scrapedAt": "2026-12-01T01:29:26.614Z",
+      "lastUpdated": "2026-12-01T01:30:21.881Z",
+      "version": 1
+    },
     {
       "id": "c_0558e4f81384",
       "title": "GenAI for Good Challenge: Cities Edition (Phase 1 Technical Assessment) by IEEE Humanitarian Technologies x UNDP",
@@ -14,7 +42,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2026-12-13T07:04:08.199Z",
+      "deadline": "2026-12-13T01:29:26.614Z",
       "prize": "$40 000 USD",
       "tags": [
         "ai"
@@ -27,36 +55,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-11-30T07:05:04.754Z",
-      "scrapedAt": "2026-11-30T07:04:08.200Z",
-      "lastUpdated": "2026-11-30T07:05:04.754Z",
-      "version": 1
-    },
-    {
-      "id": "c_29bea1ff060c",
-      "title": "HOTOSM African Highway Segmentation Challenge",
-      "platform": "zindi",
-      "url": "https://zindi.africa/competitions/hotosm-african-highway-segmentation",
-      "imageUrl": "",
-      "description": "",
-      "summary": "undefined...",
-      "contestType": "mixed",
-      "status": "active",
-      "difficulty": "intermediate",
-      "deadline": "2026-12-13T07:04:08.200Z",
-      "prize": "$2 500 USD",
-      "tags": [],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-11-30T07:05:04.755Z",
-      "scrapedAt": "2026-11-30T07:04:08.200Z",
-      "lastUpdated": "2026-11-30T07:05:04.755Z",
+      "processedAt": "2026-12-01T01:30:21.887Z",
+      "scrapedAt": "2026-12-01T01:29:26.614Z",
+      "lastUpdated": "2026-12-01T01:30:21.887Z",
       "version": 1
     },
     {
@@ -70,7 +71,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2026-12-13T07:04:08.200Z",
+      "deadline": "2026-12-13T01:29:26.614Z",
       "prize": "$5 000 USD",
       "tags": [],
       "aiTools": [
@@ -81,9 +82,36 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-11-30T07:05:04.796Z",
-      "scrapedAt": "2026-11-30T07:04:08.200Z",
-      "lastUpdated": "2026-11-30T07:05:04.796Z",
+      "processedAt": "2026-12-01T01:30:21.886Z",
+      "scrapedAt": "2026-12-01T01:29:26.614Z",
+      "lastUpdated": "2026-12-01T01:30:21.886Z",
+      "version": 1
+    },
+    {
+      "id": "c_29bea1ff060c",
+      "title": "HOTOSM African Highway Segmentation Challenge",
+      "platform": "zindi",
+      "url": "https://zindi.africa/competitions/hotosm-african-highway-segmentation",
+      "imageUrl": "",
+      "description": "",
+      "summary": "undefined...",
+      "contestType": "mixed",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-13T01:29:26.614Z",
+      "prize": "$2 500 USD",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-01T01:30:21.881Z",
+      "scrapedAt": "2026-12-01T01:29:26.614Z",
+      "lastUpdated": "2026-12-01T01:30:21.881Z",
       "version": 1
     },
     {
@@ -97,7 +125,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2026-12-14T07:04:08.203Z",
+      "deadline": "2026-12-14T01:29:26.615Z",
       "prize": "$5 000 USD",
       "tags": [],
       "aiTools": [
@@ -108,9 +136,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-11-30T07:05:05.789Z",
-      "scrapedAt": "2026-11-30T07:04:08.204Z",
-      "lastUpdated": "2026-11-30T07:05:05.789Z",
+      "processedAt": "2026-12-01T01:30:21.902Z",
+      "scrapedAt": "2026-12-01T01:29:26.615Z",
+      "lastUpdated": "2026-12-01T01:30:21.902Z",
       "version": 1
     },
     {
@@ -124,7 +152,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2026-12-14T07:04:08.204Z",
+      "deadline": "2026-12-14T01:29:26.615Z",
       "prize": "$5 000 USD",
       "tags": [],
       "aiTools": [
@@ -135,9 +163,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-11-30T07:05:05.791Z",
-      "scrapedAt": "2026-11-30T07:04:08.204Z",
-      "lastUpdated": "2026-11-30T07:05:05.791Z",
+      "processedAt": "2026-12-01T01:30:22.909Z",
+      "scrapedAt": "2026-12-01T01:29:26.615Z",
+      "lastUpdated": "2026-12-01T01:30:22.909Z",
       "version": 1
     },
     {
@@ -161,9 +189,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-11-30T07:05:05.793Z",
-      "scrapedAt": "2026-11-30T07:04:08.204Z",
-      "lastUpdated": "2026-11-30T07:05:05.793Z",
+      "processedAt": "2026-12-01T01:30:22.907Z",
+      "scrapedAt": "2026-12-01T01:29:26.615Z",
+      "lastUpdated": "2026-12-01T01:30:22.907Z",
       "version": 1
     },
     {
@@ -189,9 +217,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-11-30T07:05:05.794Z",
-      "scrapedAt": "2026-11-30T07:04:08.205Z",
-      "lastUpdated": "2026-11-30T07:05:05.794Z",
+      "processedAt": "2026-12-01T01:30:22.908Z",
+      "scrapedAt": "2026-12-01T01:29:26.615Z",
+      "lastUpdated": "2026-12-01T01:30:22.908Z",
       "version": 1
     },
     {
@@ -215,37 +243,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-11-30T07:05:05.828Z",
-      "scrapedAt": "2026-11-30T07:04:08.205Z",
-      "lastUpdated": "2026-11-30T07:05:05.828Z",
-      "version": 1
-    },
-    {
-      "id": "c_fd4fe150aed3",
-      "title": "AMD Global Physical AI Behavioral Safety Challenge",
-      "platform": "zindi",
-      "url": "https://zindi.africa/competitions/amd-global-physical-ai-safety-challenge",
-      "imageUrl": "",
-      "description": "",
-      "summary": "undefined...",
-      "contestType": "mixed",
-      "status": "ended",
-      "difficulty": "intermediate",
-      "prize": "$10 000 USD",
-      "tags": [
-        "ai"
-      ],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-11-30T07:05:06.826Z",
-      "scrapedAt": "2026-11-30T07:04:08.205Z",
-      "lastUpdated": "2026-11-30T07:05:06.826Z",
+      "processedAt": "2026-12-01T01:30:22.920Z",
+      "scrapedAt": "2026-12-01T01:29:26.615Z",
+      "lastUpdated": "2026-12-01T01:30:22.920Z",
       "version": 1
     },
     {
@@ -269,9 +269,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-11-30T07:05:06.833Z",
-      "scrapedAt": "2026-11-30T07:04:08.206Z",
-      "lastUpdated": "2026-11-30T07:05:06.833Z",
+      "processedAt": "2026-12-01T01:30:22.936Z",
+      "scrapedAt": "2026-12-01T01:29:26.615Z",
+      "lastUpdated": "2026-12-01T01:30:22.936Z",
       "version": 1
     },
     {
@@ -295,9 +295,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-11-30T07:05:06.834Z",
-      "scrapedAt": "2026-11-30T07:04:08.206Z",
-      "lastUpdated": "2026-11-30T07:05:06.834Z",
+      "processedAt": "2026-12-01T01:30:23.947Z",
+      "scrapedAt": "2026-12-01T01:29:26.615Z",
+      "lastUpdated": "2026-12-01T01:30:23.947Z",
       "version": 1
     },
     {
@@ -321,9 +321,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-11-30T07:05:06.832Z",
-      "scrapedAt": "2026-11-30T07:04:08.207Z",
-      "lastUpdated": "2026-11-30T07:05:06.832Z",
+      "processedAt": "2026-12-01T01:30:24.161Z",
+      "scrapedAt": "2026-12-01T01:29:26.616Z",
+      "lastUpdated": "2026-12-01T01:30:24.161Z",
       "version": 1
     },
     {
@@ -347,9 +347,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-11-30T07:05:06.873Z",
-      "scrapedAt": "2026-11-30T07:04:08.207Z",
-      "lastUpdated": "2026-11-30T07:05:06.873Z",
+      "processedAt": "2026-12-01T01:30:23.949Z",
+      "scrapedAt": "2026-12-01T01:29:26.616Z",
+      "lastUpdated": "2026-12-01T01:30:23.949Z",
       "version": 1
     },
     {
@@ -373,9 +373,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-11-30T07:05:07.865Z",
-      "scrapedAt": "2026-11-30T07:04:08.207Z",
-      "lastUpdated": "2026-11-30T07:05:07.865Z",
+      "processedAt": "2026-12-01T01:30:23.948Z",
+      "scrapedAt": "2026-12-01T01:29:26.616Z",
+      "lastUpdated": "2026-12-01T01:30:23.948Z",
       "version": 1
     },
     {
@@ -400,9 +400,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-11-30T07:05:07.869Z",
-      "scrapedAt": "2026-11-30T07:04:08.208Z",
-      "lastUpdated": "2026-11-30T07:05:07.869Z",
+      "processedAt": "2026-12-01T01:30:24.179Z",
+      "scrapedAt": "2026-12-01T01:29:26.616Z",
+      "lastUpdated": "2026-12-01T01:30:24.179Z",
       "version": 1
     },
     {
@@ -426,9 +426,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-11-30T07:05:07.866Z",
-      "scrapedAt": "2026-11-30T07:04:08.208Z",
-      "lastUpdated": "2026-11-30T07:05:07.866Z",
+      "processedAt": "2026-12-01T01:30:25.187Z",
+      "scrapedAt": "2026-12-01T01:29:26.616Z",
+      "lastUpdated": "2026-12-01T01:30:25.187Z",
       "version": 1
     },
     {
@@ -452,9 +452,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-11-30T07:05:07.870Z",
-      "scrapedAt": "2026-11-30T07:04:08.209Z",
-      "lastUpdated": "2026-11-30T07:05:07.870Z",
+      "processedAt": "2026-12-01T01:30:25.182Z",
+      "scrapedAt": "2026-12-01T01:29:26.616Z",
+      "lastUpdated": "2026-12-01T01:30:25.182Z",
       "version": 1
     },
     {
@@ -478,9 +478,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-11-30T07:05:07.900Z",
-      "scrapedAt": "2026-11-30T07:04:08.209Z",
-      "lastUpdated": "2026-11-30T07:05:07.900Z",
+      "processedAt": "2026-12-01T01:30:25.185Z",
+      "scrapedAt": "2026-12-01T01:29:26.617Z",
+      "lastUpdated": "2026-12-01T01:30:25.185Z",
       "version": 1
     },
     {
@@ -504,9 +504,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-11-30T07:05:08.901Z",
-      "scrapedAt": "2026-11-30T07:04:08.209Z",
-      "lastUpdated": "2026-11-30T07:05:08.901Z",
+      "processedAt": "2026-12-01T01:30:25.184Z",
+      "scrapedAt": "2026-12-01T01:29:26.617Z",
+      "lastUpdated": "2026-12-01T01:30:25.184Z",
       "version": 1
     },
     {
@@ -530,15 +530,15 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-11-30T07:05:08.899Z",
-      "scrapedAt": "2026-11-30T07:04:08.210Z",
-      "lastUpdated": "2026-11-30T07:05:08.899Z",
+      "processedAt": "2026-12-01T01:30:25.209Z",
+      "scrapedAt": "2026-12-01T01:29:26.617Z",
+      "lastUpdated": "2026-12-01T01:30:25.209Z",
       "version": 1
     }
   ],
   "metadata": {
     "version": "1.0.0",
     "dataStructure": "ProcessedContest",
-    "lastUpdated": "2026-11-30T07:05:08.907Z"
+    "lastUpdated": "2026-12-01T01:30:25.213Z"
   }
 }

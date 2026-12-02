@@ -1,6 +1,6 @@
 {
   "platform": "modelscope",
-  "timestamp": "2026-12-01T01:30:25.209Z",
+  "timestamp": "2026-12-02T10:29:33.886Z",
   "contestCount": 10,
   "contests": [
     {
@@ -27,9 +27,65 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-01T01:30:19.832Z",
-      "scrapedAt": "2026-12-01T01:28:18.682Z",
-      "lastUpdated": "2026-12-01T01:30:19.832Z",
+      "processedAt": "2026-12-02T10:29:28.628Z",
+      "scrapedAt": "2026-12-02T10:27:21.786Z",
+      "lastUpdated": "2026-12-02T10:29:28.628Z",
+      "version": 1
+    },
+    {
+      "id": "c_2c634fd82ff6",
+      "title": "OneScience . AI应用模型开发者",
+      "platform": "modelscope",
+      "url": "https://modelscope.cn/competition/447",
+      "imageUrl": "",
+      "description": "本次活动面向科学智能、自动驾驶、具身智能等领域，邀请科研人员、高校师生、企业开发者和技术团队参与，你带来领域知识，我们提供技术支持，携手做出高质量AI应用模型。\n\n还在为模型构建而烦恼？你有值得探索的科学问题、行业经验或模型思路，却在数据处理、模型构建、训练优化中遇到困难，为难以构建出高性能模型而困扰？联合共创构建高性能AI模型依托OneScience——一键式、全流程科学模型构建平台，我们将围绕项目需求提供：方案设计：协助模型选型、数据处理、并行设计与软件适配。模型构建：支持组件复用、模型开发、训练推理与性能优化。平台与测试算力：提供OneScience开发环境和曙光8000测试资源。成果推广：经团队授权，开展案例展示、生态推广与技术交流。活动还引入智源FlagOS，支持GPU / DCU跨架构迁移适配，并开展正确性验证与性能测评。招募说明及相关链接暂时没有完整方案也可以报名。 首次只需填写联系信息与意向榜单，项目方案和技术需求可在后续对接时补充。支持个人或1—5人团队参与，每队可选择1—2项官方榜单。📅 报名时间：2026年11月30日至12月6日23:59（北京时间）🔗 报名入口：https://join.onescience.tech/apply📮 咨询邮箱：onescience@sugon.com",
+      "summary": "本次活动面向科学智能、自动驾驶、具身智能等领域，邀请科研人员、高校师生、企业开发者和技术团队参与，你带来领域知识，我们提供技术支持，携手做出高质量AI应用模型。\n\n还在为模型构建而烦恼？你有值得探索的科学问题、行业经验或模型思路，却在数据处理、模型构建、训练优化中遇到困难，为难以构建出高性能模型而困扰？联合共创构建高性能AI模型依托OneScience——一键式、全流程科学模型构建平台，我们将围绕...",
+      "contestType": "mixed",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-06T15:59:00.000Z",
+      "prize": "",
+      "tags": [
+        "ai"
+      ],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-02T10:29:28.636Z",
+      "scrapedAt": "2026-12-02T10:27:21.786Z",
+      "lastUpdated": "2026-12-02T10:29:28.636Z",
+      "version": 1
+    },
+    {
+      "id": "c_010bc965d662",
+      "title": "帮你构建能干活的Agent | 无影沙龙活动报名开启！",
+      "platform": "modelscope",
+      "url": "https://modelscope.cn/competition/446",
+      "imageUrl": "",
+      "description": "📢 如何让Agent从「会思考」走向「能干活」？ 这次无影线下交流活动，既聊技术，也有动手实践！\n\n📢 如何让Agent从「会思考」走向「能干活」？\n这次无影线下交流活动，既聊技术，也有动手实践！▸ Agent如何在云端运行？\n▸ 如何实现跨APP任务执行？\n▸ 如何将运行环境与上下文一起放入云端？\n▸ 如何快速集成、DIY自己的Agent？现场还有自由讨论、签到礼及幸运抽奖🎁📅 12月5日 14:00-17:00\n📍 杭州·阿里巴巴云谷园区 访客中心225\n👉 对Agent开发与应用感兴趣的小伙伴，扫描海报二维码报名，一起线下交流！",
+      "summary": "📢 如何让Agent从「会思考」走向「能干活」？ 这次无影线下交流活动，既聊技术，也有动手实践！\n\n📢 如何让Agent从「会思考」走向「能干活」？\n这次无影线下交流活动，既聊技术，也有动手实践！▸ Agent如何在云端运行？\n▸ 如何实现跨APP任务执行？\n▸ 如何将运行环境与上下文一起放入云端？\n▸ 如何快速集成、DIY自己的Agent？现场还有自由讨论、签到礼及幸运抽奖🎁📅 12月5...",
+      "contestType": "mixed",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-05T04:00:00.000Z",
+      "prize": "",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-02T10:29:28.632Z",
+      "scrapedAt": "2026-12-02T10:27:21.786Z",
+      "lastUpdated": "2026-12-02T10:29:28.632Z",
       "version": 1
     },
     {
@@ -63,9 +119,9 @@
         "也可以调用高德开放平台能力开发 AI 应用。03｜丰厚奖励：积分、实物、奖金与荣誉完成不同阶段的挑战"
       ],
       "qualityScore": 6,
-      "processedAt": "2026-12-01T01:30:19.833Z",
-      "scrapedAt": "2026-12-01T01:28:18.683Z",
-      "lastUpdated": "2026-12-01T01:30:19.833Z",
+      "processedAt": "2026-12-02T10:29:28.631Z",
+      "scrapedAt": "2026-12-02T10:27:21.787Z",
+      "lastUpdated": "2026-12-02T10:29:28.631Z",
       "version": 1
     },
     {
@@ -92,9 +148,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-01T01:30:19.827Z",
-      "scrapedAt": "2026-12-01T01:28:18.683Z",
-      "lastUpdated": "2026-12-01T01:30:19.827Z",
+      "processedAt": "2026-12-02T10:29:28.680Z",
+      "scrapedAt": "2026-12-02T10:27:21.787Z",
+      "lastUpdated": "2026-12-02T10:29:28.680Z",
       "version": 1
     },
     {
@@ -121,9 +177,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-01T01:30:19.828Z",
-      "scrapedAt": "2026-12-01T01:28:18.683Z",
-      "lastUpdated": "2026-12-01T01:30:19.828Z",
+      "processedAt": "2026-12-02T10:29:29.673Z",
+      "scrapedAt": "2026-12-02T10:27:21.787Z",
+      "lastUpdated": "2026-12-02T10:29:29.673Z",
       "version": 1
     },
     {
@@ -151,9 +207,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-01T01:30:19.847Z",
-      "scrapedAt": "2026-12-01T01:28:18.683Z",
-      "lastUpdated": "2026-12-01T01:30:19.847Z",
+      "processedAt": "2026-12-02T10:29:29.677Z",
+      "scrapedAt": "2026-12-02T10:27:21.788Z",
+      "lastUpdated": "2026-12-02T10:29:29.677Z",
       "version": 1
     },
     {
@@ -186,9 +242,9 @@
         "希望让每个人都能把一个想法、一段知识"
       ],
       "qualityScore": 6,
-      "processedAt": "2026-12-01T01:30:20.858Z",
-      "scrapedAt": "2026-12-01T01:28:18.684Z",
-      "lastUpdated": "2026-12-01T01:30:20.858Z",
+      "processedAt": "2026-12-02T10:29:29.685Z",
+      "scrapedAt": "2026-12-02T10:27:21.789Z",
+      "lastUpdated": "2026-12-02T10:29:29.685Z",
       "version": 1
     },
     {
@@ -216,9 +272,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-01T01:30:20.854Z",
-      "scrapedAt": "2026-12-01T01:28:18.684Z",
-      "lastUpdated": "2026-12-01T01:30:20.854Z",
+      "processedAt": "2026-12-02T10:29:29.675Z",
+      "scrapedAt": "2026-12-02T10:27:21.789Z",
+      "lastUpdated": "2026-12-02T10:29:29.675Z",
       "version": 1
     },
     {
@@ -230,7 +286,7 @@
       "description": "本期以「AI 造游戏」为主题，邀请你用 AI 创作一款原创游戏，发布到魔搭创空间，让大家点开就能玩。\n\nAI+∞ 开发者创作大赛每月围绕一个主题，邀请开发者用 AI 把灵感变成作品，让创意被真实体验与分享。第一期「AI+运营」，我们邀请运营人造自己的工具；第二期「AI+影视流」，我们一起用 AI，提前看见未来。第三期，想邀请大家一起造游戏本期以「AI 造游戏」为主题，由魔搭社区、Qoder 和盛趣游戏联合发起。邀请你用 AI 创作一款原创游戏，发布到魔搭创空间，让大家点开就能玩；也欢迎在创作手记里，聊聊它是怎么从一个想法变成作品的。休闲小游戏、策略解谜、AI NPC……玩法由你探索。这次，除了 Qoder Credits，还有赞奇科技与华硕提供的 DGX Spark 云端算力支持，以及现金、NVIDIA DGX Spark、华硕 ROG 设备等奖励，为你的游戏创作提供支持。从「我想玩」到「我来做」，人人都是游戏制作人。参赛方式、比赛日程与奖项设置，详见下方海报。",
       "summary": "本期以「AI 造游戏」为主题，邀请你用 AI 创作一款原创游戏，发布到魔搭创空间，让大家点开就能玩。\n\nAI+∞ 开发者创作大赛每月围绕一个主题，邀请开发者用 AI 把灵感变成作品，让创意被真实体验与分享。第一期「AI+运营」，我们邀请运营人造自己的工具；第二期「AI+影视流」，我们一起用 AI，提前看见未来。第三期，想邀请大家一起造游戏本期以「AI 造游戏」为主题，由魔搭社区、Qoder 和盛趣...",
       "contestType": "mixed",
-      "status": "active",
+      "status": "ended",
       "difficulty": "intermediate",
       "deadline": "2026-12-01T10:00:00.000Z",
       "prize": "万元奖金+硬件大奖",
@@ -246,71 +302,15 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-01T01:30:20.855Z",
-      "scrapedAt": "2026-12-01T01:28:18.684Z",
-      "lastUpdated": "2026-12-01T01:30:20.855Z",
-      "version": 1
-    },
-    {
-      "id": "c_ce4969ed92c3",
-      "title": "知乎黑客松S3 |湾区共创季",
-      "platform": "modelscope",
-      "url": "https://modelscope.cn/competition/421",
-      "imageUrl": "",
-      "description": "次赛事线下宣讲落地大湾区，面向全球开放线上报名、全程支持云参赛\n\n各位全球青年开发者们好👋🔥「知乎黑客松S3 |湾区共创季」正式起航！打造解决具体问题的AI作品！本次赛事线下宣讲落地大湾区，面向全球开放线上报名、全程支持云参赛，入围队伍决赛可选择到场路演，也支持线上云路演参与评审。📅赛事时间线：11 月 5日 - 12 月 4日 报名组队｜12 月 5日 10:00 -12月7日10:00作品提交｜12 月 19 日决赛路演📍 赛事模式：支持单人或团队参赛（1-5人），允许跨校跨专业组队，开发与提交全程线上完成！💰 现金激励：120,000 元总奖金池，单项最高独揽 30,000 元！另设多重入围及单项奖励🎁 专属奖励：官方 API 及 $800 /人Token 补贴 + 站内百万级流量曝光 +知乎「实习绿卡」+官方孵化项目机会！我们将知乎真实的社区场景和AI开放能力交给你。开放「AI✖️知识与探索」、「AI✖️陪伴与交互」、「AI✖️出海」三大主题，携手共创落地现实、面向真实产品场景的作品。无论你是深耕技术、产品、设计、内容创作，还是只是对现实问题保持敏感、对创作满怀热情，只要你察觉真实问题，愿意打磨落地作品，我们都欢迎报名，期待与你见面！👉 报名链接：https://www.zhihu.com/hackathon/register?activity_code=zhihu_hackathon_2026_p3👉 参赛指南：https://hackathon-s3.event.zhihu.com/",
-      "summary": "次赛事线下宣讲落地大湾区，面向全球开放线上报名、全程支持云参赛\n\n各位全球青年开发者们好👋🔥「知乎黑客松S3 |湾区共创季」正式起航！打造解决具体问题的AI作品！本次赛事线下宣讲落地大湾区，面向全球开放线上报名、全程支持云参赛，入围队伍决赛可选择到场路演，也支持线上云路演参与评审。📅赛事时间线：11 月 5日 - 12 月 4日 报名组队｜12 月 5日 10:00 -12月7日10:00作...",
-      "contestType": "code",
-      "status": "active",
-      "difficulty": "intermediate",
-      "deadline": "2026-12-04T15:59:00.000Z",
-      "prize": "120,000 元总奖金池",
-      "tags": [
-        "ai"
-      ],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-01T01:30:20.857Z",
-      "scrapedAt": "2026-12-01T01:28:18.684Z",
-      "lastUpdated": "2026-12-01T01:30:20.857Z",
-      "version": 1
-    },
-    {
-      "id": "c_a3aa18c38dc6",
-      "title": "48H和真实世界碰一碰｜首届地瓜机器人黑客松",
-      "platform": "modelscope",
-      "url": "https://modelscope.cn/competition/416",
-      "imageUrl": "",
-      "description": "欢迎来到2026地瓜机器人黑客松，和真实世界碰一碰！",
-      "summary": "欢迎来到2026地瓜机器人黑客松，和真实世界碰一碰！...",
-      "contestType": "mixed",
-      "status": "ended",
-      "difficulty": "intermediate",
-      "deadline": "2026-11-30T15:59:00.000Z",
-      "prize": "30W现金奖池",
-      "tags": [],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-01T01:30:20.873Z",
-      "scrapedAt": "2026-12-01T01:28:18.684Z",
-      "lastUpdated": "2026-12-01T01:30:20.873Z",
+      "processedAt": "2026-12-02T10:29:29.717Z",
+      "scrapedAt": "2026-12-02T10:27:21.789Z",
+      "lastUpdated": "2026-12-02T10:29:29.717Z",
       "version": 1
     }
   ],
   "metadata": {
     "version": "1.0.0",
     "dataStructure": "ProcessedContest",
-    "lastUpdated": "2026-12-01T01:30:25.209Z"
+    "lastUpdated": "2026-12-02T10:29:33.886Z"
   }
 }

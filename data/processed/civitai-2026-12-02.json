@@ -1,0 +1,123 @@
+{
+  "platform": "civitai",
+  "timestamp": "2026-12-02T10:29:33.889Z",
+  "contestCount": 4,
+  "contests": [
+    {
+      "id": "c_402b84f1d471",
+      "title": "Team Hats has ended",
+      "platform": "civitai",
+      "url": "https://civitai.com/events/2897",
+      "imageUrl": "",
+      "description": "We're tallying the last scores now, and the winning team will be announced by December 2nd. You keep all your hats.",
+      "summary": "We're tallying the last scores now, and the winning team will be announced by December 2nd. You keep all your hats....",
+      "contestType": "mixed",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-02T12:00:00.000Z",
+      "prize": "",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-02T10:29:27.588Z",
+      "scrapedAt": "2026-12-02T10:27:34.539Z",
+      "lastUpdated": "2026-12-02T10:29:27.588Z",
+      "version": 1
+    },
+    {
+      "id": "c_c8cf8dba5b68",
+      "title": "Train your own H3 Image LoRAs",
+      "platform": "civitai",
+      "url": "https://civitai.com/events/2553",
+      "imageUrl": "",
+      "description": "MiniMax H3 Image is in Training Studio now, about 1,450 Buzz for a default run.",
+      "summary": "MiniMax H3 Image is in Training Studio now, about 1,450 Buzz for a default run....",
+      "contestType": "image",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-06T18:40:00.000Z",
+      "prize": "450",
+      "tags": [
+        "ai"
+      ],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-02T10:29:27.590Z",
+      "scrapedAt": "2026-12-02T10:27:34.539Z",
+      "lastUpdated": "2026-12-02T10:29:27.590Z",
+      "version": 1
+    },
+    {
+      "id": "c_1278a09f0c6a",
+      "title": "Wan 3.0 Crucibles with Runware",
+      "platform": "civitai",
+      "url": "https://civitai.com/events/2494",
+      "imageUrl": "",
+      "description": "Five Wan 3.0 video Crucibles over three weeks, sponsored by Runware, with 600,000 Buzz up for grabs in each. Entries are free. The first one, Waifus & Husbandos, is open now.",
+      "summary": "Five Wan 3.0 video Crucibles over three weeks, sponsored by Runware, with 600,000 Buzz up for grabs in each. Entries are free. The first one, Waifus & Husbandos, is open now....",
+      "contestType": "video",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-09T00:12:00.000Z",
+      "prize": "600",
+      "tags": [
+        "ai"
+      ],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-02T10:29:27.593Z",
+      "scrapedAt": "2026-12-02T10:27:34.539Z",
+      "lastUpdated": "2026-12-02T10:29:27.593Z",
+      "version": 1
+    },
+    {
+      "id": "c_e95c1e823a3c",
+      "title": "FIBO 2.0 from Bria is in the generator",
+      "platform": "civitai",
+      "url": "https://civitai.com/events/2500",
+      "imageUrl": "",
+      "description": "Create with Dev, edit with up to 16 images in Edit Turbo. 36 Buzz an image, safe for work. [Read more](/articles/39099).",
+      "summary": "Create with Dev, edit with up to 16 images in Edit Turbo. 36 Buzz an image, safe for work. [Read more](/articles/39099)....",
+      "contestType": "image",
+      "status": "ended",
+      "difficulty": "intermediate",
+      "prize": "39099",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-02T10:29:27.639Z",
+      "scrapedAt": "2026-12-02T10:27:34.539Z",
+      "lastUpdated": "2026-12-02T10:29:27.639Z",
+      "version": 1
+    }
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "dataStructure": "ProcessedContest",
+    "lastUpdated": "2026-12-02T10:29:33.889Z"
+  }
+}

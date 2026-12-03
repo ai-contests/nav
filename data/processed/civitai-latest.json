@@ -1,21 +1,50 @@
 {
   "platform": "civitai",
-  "timestamp": "2026-12-02T10:29:33.889Z",
-  "contestCount": 4,
+  "timestamp": "2026-12-03T14:54:50.361Z",
+  "contestCount": 5,
   "contests": [
     {
-      "id": "c_402b84f1d471",
-      "title": "Team Hats has ended",
+      "id": "c_411f5ee5b09d",
+      "title": "Team Green Wins Civitai's 4th Birthday",
       "platform": "civitai",
-      "url": "https://civitai.com/events/2897",
+      "url": "https://civitai.com/events/2941",
       "imageUrl": "",
-      "description": "We're tallying the last scores now, and the winning team will be announced by December 2nd. You keep all your hats.",
-      "summary": "We're tallying the last scores now, and the winning team will be announced by December 2nd. You keep all your hats....",
+      "description": "A month of party hats, and Team Green came out on top. Green and Pink both take the Comeback Cup, badges have been delivered, and everyone keeps their hats.",
+      "summary": "A month of party hats, and Team Green came out on top. Green and Pink both take the Comeback Cup, badges have been delivered, and everyone keeps their hats....",
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2026-12-02T12:00:00.000Z",
+      "deadline": "2026-12-09T17:20:00.000Z",
       "prize": "",
+      "tags": [
+        "ai"
+      ],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-03T14:54:42.187Z",
+      "scrapedAt": "2026-12-03T14:52:45.014Z",
+      "lastUpdated": "2026-12-03T14:54:42.187Z",
+      "version": 1
+    },
+    {
+      "id": "c_df738618e8a5",
+      "title": "Same Picture, Your Edit: FIBO 2.0 Crucibles with Bria",
+      "platform": "civitai",
+      "url": "https://civitai.com/events/2898",
+      "imageUrl": "",
+      "description": "Four FIBO 2.0 edit Crucibles over two and a half weeks, sponsored by Bria, with 750,000 Buzz up for grabs in each. Everyone starts from the same famous pictures, and the community judges. The first one, Hidden World, is open now.",
+      "summary": "Four FIBO 2.0 edit Crucibles over two and a half weeks, sponsored by Bria, with 750,000 Buzz up for grabs in each. Everyone starts from the same famous pictures, and the community judges. The first on...",
+      "contestType": "mixed",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-18T00:12:00.000Z",
+      "prize": "1",
       "tags": [],
       "aiTools": [
         "Python",
@@ -25,9 +54,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:27.588Z",
-      "scrapedAt": "2026-12-02T10:27:34.539Z",
-      "lastUpdated": "2026-12-02T10:29:27.588Z",
+      "processedAt": "2026-12-03T14:54:42.169Z",
+      "scrapedAt": "2026-12-03T14:52:45.014Z",
+      "lastUpdated": "2026-12-03T14:54:42.169Z",
       "version": 1
     },
     {
@@ -54,9 +83,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:27.590Z",
-      "scrapedAt": "2026-12-02T10:27:34.539Z",
-      "lastUpdated": "2026-12-02T10:29:27.590Z",
+      "processedAt": "2026-12-03T14:54:42.192Z",
+      "scrapedAt": "2026-12-03T14:52:45.014Z",
+      "lastUpdated": "2026-12-03T14:54:42.192Z",
       "version": 1
     },
     {
@@ -83,9 +112,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:27.593Z",
-      "scrapedAt": "2026-12-02T10:27:34.539Z",
-      "lastUpdated": "2026-12-02T10:29:27.593Z",
+      "processedAt": "2026-12-03T14:54:42.354Z",
+      "scrapedAt": "2026-12-03T14:52:45.014Z",
+      "lastUpdated": "2026-12-03T14:54:42.354Z",
       "version": 1
     },
     {
@@ -109,15 +138,15 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:27.639Z",
-      "scrapedAt": "2026-12-02T10:27:34.539Z",
-      "lastUpdated": "2026-12-02T10:29:27.639Z",
+      "processedAt": "2026-12-03T14:54:43.343Z",
+      "scrapedAt": "2026-12-03T14:52:45.014Z",
+      "lastUpdated": "2026-12-03T14:54:43.343Z",
       "version": 1
     }
   ],
   "metadata": {
     "version": "1.0.0",
     "dataStructure": "ProcessedContest",
-    "lastUpdated": "2026-12-02T10:29:33.889Z"
+    "lastUpdated": "2026-12-03T14:54:50.361Z"
   }
 }

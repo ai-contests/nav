@@ -1,7 +1,7 @@
 {
   "platform": "all",
-  "timestamp": "2026-12-02T10:29:33.892Z",
-  "contestCount": 41,
+  "timestamp": "2026-12-03T14:54:50.364Z",
+  "contestCount": 42,
   "contests": [
     {
       "id": "c_8028e73d2ed6",
@@ -14,7 +14,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2100-11-01T10:28:30.833Z",
+      "deadline": "2100-11-01T14:53:42.526Z",
       "prize": "TBD",
       "tags": [
         "Benchmark Challenge: Running"
@@ -27,9 +27,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:25.684Z",
-      "scrapedAt": "2026-12-02T10:28:30.833Z",
-      "lastUpdated": "2026-12-02T10:29:25.684Z",
+      "processedAt": "2026-12-03T14:54:40.099Z",
+      "scrapedAt": "2026-12-03T14:53:42.526Z",
+      "lastUpdated": "2026-12-03T14:54:40.099Z",
       "version": 1
     },
     {
@@ -43,7 +43,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2030-08-15T10:28:30.834Z",
+      "deadline": "2030-08-14T14:53:42.527Z",
       "prize": "TBD",
       "tags": [],
       "aiTools": [
@@ -54,9 +54,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:26.543Z",
-      "scrapedAt": "2026-12-02T10:28:30.834Z",
-      "lastUpdated": "2026-12-02T10:29:26.543Z",
+      "processedAt": "2026-12-03T14:54:41.031Z",
+      "scrapedAt": "2026-12-03T14:53:42.527Z",
+      "lastUpdated": "2026-12-03T14:54:41.031Z",
       "version": 1
     },
     {
@@ -70,7 +70,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2045-09-01T10:28:30.834Z",
+      "deadline": "2045-08-31T14:53:42.528Z",
       "prize": "TBD",
       "tags": [],
       "aiTools": [
@@ -81,9 +81,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:26.544Z",
-      "scrapedAt": "2026-12-02T10:28:30.834Z",
-      "lastUpdated": "2026-12-02T10:29:26.544Z",
+      "processedAt": "2026-12-03T14:54:41.034Z",
+      "scrapedAt": "2026-12-03T14:53:42.528Z",
+      "lastUpdated": "2026-12-03T14:54:41.034Z",
       "version": 1
     },
     {
@@ -97,7 +97,7 @@
       "contestType": "text",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2030-12-30T10:28:30.835Z",
+      "deadline": "2030-12-30T14:53:42.529Z",
       "prize": "TBD",
       "tags": [
         "nlp",
@@ -111,9 +111,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:26.552Z",
-      "scrapedAt": "2026-12-02T10:28:30.835Z",
-      "lastUpdated": "2026-12-02T10:29:26.552Z",
+      "processedAt": "2026-12-03T14:54:41.018Z",
+      "scrapedAt": "2026-12-03T14:53:42.529Z",
+      "lastUpdated": "2026-12-03T14:54:41.018Z",
       "version": 1
     },
     {
@@ -127,7 +127,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2027-06-16T10:28:30.835Z",
+      "deadline": "2027-06-16T14:53:42.530Z",
       "prize": "TBD",
       "tags": [
         "#classroom"
@@ -140,9 +140,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:26.548Z",
-      "scrapedAt": "2026-12-02T10:28:30.835Z",
-      "lastUpdated": "2026-12-02T10:29:26.548Z",
+      "processedAt": "2026-12-03T14:54:41.001Z",
+      "scrapedAt": "2026-12-03T14:53:42.530Z",
+      "lastUpdated": "2026-12-03T14:54:41.001Z",
       "version": 1
     },
     {
@@ -168,9 +168,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:26.585Z",
-      "scrapedAt": "2026-12-02T10:28:30.835Z",
-      "lastUpdated": "2026-12-02T10:29:26.585Z",
+      "processedAt": "2026-12-03T14:54:41.182Z",
+      "scrapedAt": "2026-12-03T14:53:42.531Z",
+      "lastUpdated": "2026-12-03T14:54:41.182Z",
       "version": 1
     },
     {
@@ -194,24 +194,53 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:27.588Z",
-      "scrapedAt": "2026-12-02T10:28:30.836Z",
-      "lastUpdated": "2026-12-02T10:29:27.588Z",
+      "processedAt": "2026-12-03T14:54:42.200Z",
+      "scrapedAt": "2026-12-03T14:53:42.532Z",
+      "lastUpdated": "2026-12-03T14:54:42.200Z",
       "version": 1
     },
     {
-      "id": "c_402b84f1d471",
-      "title": "Team Hats has ended",
+      "id": "c_411f5ee5b09d",
+      "title": "Team Green Wins Civitai's 4th Birthday",
       "platform": "civitai",
-      "url": "https://civitai.com/events/2897",
+      "url": "https://civitai.com/events/2941",
       "imageUrl": "",
-      "description": "We're tallying the last scores now, and the winning team will be announced by December 2nd. You keep all your hats.",
-      "summary": "We're tallying the last scores now, and the winning team will be announced by December 2nd. You keep all your hats....",
+      "description": "A month of party hats, and Team Green came out on top. Green and Pink both take the Comeback Cup, badges have been delivered, and everyone keeps their hats.",
+      "summary": "A month of party hats, and Team Green came out on top. Green and Pink both take the Comeback Cup, badges have been delivered, and everyone keeps their hats....",
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2026-12-02T12:00:00.000Z",
+      "deadline": "2026-12-09T17:20:00.000Z",
       "prize": "",
+      "tags": [
+        "ai"
+      ],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-03T14:54:42.187Z",
+      "scrapedAt": "2026-12-03T14:52:45.014Z",
+      "lastUpdated": "2026-12-03T14:54:42.187Z",
+      "version": 1
+    },
+    {
+      "id": "c_df738618e8a5",
+      "title": "Same Picture, Your Edit: FIBO 2.0 Crucibles with Bria",
+      "platform": "civitai",
+      "url": "https://civitai.com/events/2898",
+      "imageUrl": "",
+      "description": "Four FIBO 2.0 edit Crucibles over two and a half weeks, sponsored by Bria, with 750,000 Buzz up for grabs in each. Everyone starts from the same famous pictures, and the community judges. The first one, Hidden World, is open now.",
+      "summary": "Four FIBO 2.0 edit Crucibles over two and a half weeks, sponsored by Bria, with 750,000 Buzz up for grabs in each. Everyone starts from the same famous pictures, and the community judges. The first on...",
+      "contestType": "mixed",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-18T00:12:00.000Z",
+      "prize": "1",
       "tags": [],
       "aiTools": [
         "Python",
@@ -221,9 +250,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:27.588Z",
-      "scrapedAt": "2026-12-02T10:27:34.539Z",
-      "lastUpdated": "2026-12-02T10:29:27.588Z",
+      "processedAt": "2026-12-03T14:54:42.169Z",
+      "scrapedAt": "2026-12-03T14:52:45.014Z",
+      "lastUpdated": "2026-12-03T14:54:42.169Z",
       "version": 1
     },
     {
@@ -250,9 +279,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:27.590Z",
-      "scrapedAt": "2026-12-02T10:27:34.539Z",
-      "lastUpdated": "2026-12-02T10:29:27.590Z",
+      "processedAt": "2026-12-03T14:54:42.192Z",
+      "scrapedAt": "2026-12-03T14:52:45.014Z",
+      "lastUpdated": "2026-12-03T14:54:42.192Z",
       "version": 1
     },
     {
@@ -279,9 +308,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:27.593Z",
-      "scrapedAt": "2026-12-02T10:27:34.539Z",
-      "lastUpdated": "2026-12-02T10:29:27.593Z",
+      "processedAt": "2026-12-03T14:54:42.354Z",
+      "scrapedAt": "2026-12-03T14:52:45.014Z",
+      "lastUpdated": "2026-12-03T14:54:42.354Z",
       "version": 1
     },
     {
@@ -305,9 +334,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:27.639Z",
-      "scrapedAt": "2026-12-02T10:27:34.539Z",
-      "lastUpdated": "2026-12-02T10:29:27.639Z",
+      "processedAt": "2026-12-03T14:54:43.343Z",
+      "scrapedAt": "2026-12-03T14:52:45.014Z",
+      "lastUpdated": "2026-12-03T14:54:43.343Z",
       "version": 1
     },
     {
@@ -334,9 +363,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:28.628Z",
-      "scrapedAt": "2026-12-02T10:27:21.786Z",
-      "lastUpdated": "2026-12-02T10:29:28.628Z",
+      "processedAt": "2026-12-03T14:54:43.366Z",
+      "scrapedAt": "2026-12-03T14:52:31.551Z",
+      "lastUpdated": "2026-12-03T14:54:43.366Z",
       "version": 1
     },
     {
@@ -363,9 +392,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:28.636Z",
-      "scrapedAt": "2026-12-02T10:27:21.786Z",
-      "lastUpdated": "2026-12-02T10:29:28.636Z",
+      "processedAt": "2026-12-03T14:54:43.354Z",
+      "scrapedAt": "2026-12-03T14:52:31.551Z",
+      "lastUpdated": "2026-12-03T14:54:43.354Z",
       "version": 1
     },
     {
@@ -390,9 +419,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:28.632Z",
-      "scrapedAt": "2026-12-02T10:27:21.786Z",
-      "lastUpdated": "2026-12-02T10:29:28.632Z",
+      "processedAt": "2026-12-03T14:54:43.340Z",
+      "scrapedAt": "2026-12-03T14:52:31.551Z",
+      "lastUpdated": "2026-12-03T14:54:43.340Z",
       "version": 1
     },
     {
@@ -426,9 +455,9 @@
         "也可以调用高德开放平台能力开发 AI 应用。03｜丰厚奖励：积分、实物、奖金与荣誉完成不同阶段的挑战"
       ],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:28.631Z",
-      "scrapedAt": "2026-12-02T10:27:21.787Z",
-      "lastUpdated": "2026-12-02T10:29:28.631Z",
+      "processedAt": "2026-12-03T14:54:43.585Z",
+      "scrapedAt": "2026-12-03T14:52:31.552Z",
+      "lastUpdated": "2026-12-03T14:54:43.585Z",
       "version": 1
     },
     {
@@ -455,9 +484,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:28.680Z",
-      "scrapedAt": "2026-12-02T10:27:21.787Z",
-      "lastUpdated": "2026-12-02T10:29:28.680Z",
+      "processedAt": "2026-12-03T14:54:44.522Z",
+      "scrapedAt": "2026-12-03T14:52:31.552Z",
+      "lastUpdated": "2026-12-03T14:54:44.522Z",
       "version": 1
     },
     {
@@ -484,9 +513,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:29.673Z",
-      "scrapedAt": "2026-12-02T10:27:21.787Z",
-      "lastUpdated": "2026-12-02T10:29:29.673Z",
+      "processedAt": "2026-12-03T14:54:44.514Z",
+      "scrapedAt": "2026-12-03T14:52:31.552Z",
+      "lastUpdated": "2026-12-03T14:54:44.514Z",
       "version": 1
     },
     {
@@ -514,9 +543,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:29.677Z",
-      "scrapedAt": "2026-12-02T10:27:21.788Z",
-      "lastUpdated": "2026-12-02T10:29:29.677Z",
+      "processedAt": "2026-12-03T14:54:44.512Z",
+      "scrapedAt": "2026-12-03T14:52:31.553Z",
+      "lastUpdated": "2026-12-03T14:54:44.512Z",
       "version": 1
     },
     {
@@ -549,9 +578,9 @@
         "希望让每个人都能把一个想法、一段知识"
       ],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:29.685Z",
-      "scrapedAt": "2026-12-02T10:27:21.789Z",
-      "lastUpdated": "2026-12-02T10:29:29.685Z",
+      "processedAt": "2026-12-03T14:54:44.527Z",
+      "scrapedAt": "2026-12-03T14:52:31.553Z",
+      "lastUpdated": "2026-12-03T14:54:44.527Z",
       "version": 1
     },
     {
@@ -579,9 +608,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:29.675Z",
-      "scrapedAt": "2026-12-02T10:27:21.789Z",
-      "lastUpdated": "2026-12-02T10:29:29.675Z",
+      "processedAt": "2026-12-03T14:54:44.674Z",
+      "scrapedAt": "2026-12-03T14:52:31.554Z",
+      "lastUpdated": "2026-12-03T14:54:44.674Z",
       "version": 1
     },
     {
@@ -609,9 +638,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:29.717Z",
-      "scrapedAt": "2026-12-02T10:27:21.789Z",
-      "lastUpdated": "2026-12-02T10:29:29.717Z",
+      "processedAt": "2026-12-03T14:54:45.690Z",
+      "scrapedAt": "2026-12-03T14:52:31.554Z",
+      "lastUpdated": "2026-12-03T14:54:45.690Z",
       "version": 1
     },
     {
@@ -637,9 +666,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:30.732Z",
-      "scrapedAt": "2026-12-02T10:28:34.562Z",
-      "lastUpdated": "2026-12-02T10:29:30.732Z",
+      "processedAt": "2026-12-03T14:54:45.662Z",
+      "scrapedAt": "2026-12-03T14:53:46.886Z",
+      "lastUpdated": "2026-12-03T14:54:45.662Z",
       "version": 1
     },
     {
@@ -653,7 +682,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2026-12-13T10:28:34.563Z",
+      "deadline": "2026-12-13T14:53:46.886Z",
       "prize": "$40 000 USD",
       "tags": [
         "ai"
@@ -666,36 +695,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:30.741Z",
-      "scrapedAt": "2026-12-02T10:28:34.563Z",
-      "lastUpdated": "2026-12-02T10:29:30.741Z",
-      "version": 1
-    },
-    {
-      "id": "c_29bea1ff060c",
-      "title": "HOTOSM African Highway Segmentation Challenge",
-      "platform": "zindi",
-      "url": "https://zindi.africa/competitions/hotosm-african-highway-segmentation",
-      "imageUrl": "",
-      "description": "",
-      "summary": "undefined...",
-      "contestType": "mixed",
-      "status": "active",
-      "difficulty": "intermediate",
-      "deadline": "2026-12-13T10:28:34.563Z",
-      "prize": "$2 500 USD",
-      "tags": [],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:30.736Z",
-      "scrapedAt": "2026-12-02T10:28:34.563Z",
-      "lastUpdated": "2026-12-02T10:29:30.736Z",
+      "processedAt": "2026-12-03T14:54:45.670Z",
+      "scrapedAt": "2026-12-03T14:53:46.886Z",
+      "lastUpdated": "2026-12-03T14:54:45.670Z",
       "version": 1
     },
     {
@@ -709,7 +711,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2026-12-13T10:28:34.563Z",
+      "deadline": "2026-12-13T14:53:46.886Z",
       "prize": "$5 000 USD",
       "tags": [],
       "aiTools": [
@@ -720,9 +722,36 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:30.732Z",
-      "scrapedAt": "2026-12-02T10:28:34.564Z",
-      "lastUpdated": "2026-12-02T10:29:30.732Z",
+      "processedAt": "2026-12-03T14:54:45.701Z",
+      "scrapedAt": "2026-12-03T14:53:46.886Z",
+      "lastUpdated": "2026-12-03T14:54:45.701Z",
+      "version": 1
+    },
+    {
+      "id": "c_29bea1ff060c",
+      "title": "HOTOSM African Highway Segmentation Challenge",
+      "platform": "zindi",
+      "url": "https://zindi.africa/competitions/hotosm-african-highway-segmentation",
+      "imageUrl": "",
+      "description": "",
+      "summary": "undefined...",
+      "contestType": "mixed",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-13T14:53:46.886Z",
+      "prize": "$2 500 USD",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-03T14:54:45.849Z",
+      "scrapedAt": "2026-12-03T14:53:46.886Z",
+      "lastUpdated": "2026-12-03T14:54:45.849Z",
       "version": 1
     },
     {
@@ -736,7 +765,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2026-12-13T10:28:34.564Z",
+      "deadline": "2026-12-13T14:53:46.887Z",
       "prize": "$5 000 USD",
       "tags": [],
       "aiTools": [
@@ -747,9 +776,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:30.777Z",
-      "scrapedAt": "2026-12-02T10:28:34.564Z",
-      "lastUpdated": "2026-12-02T10:29:30.777Z",
+      "processedAt": "2026-12-03T14:54:46.857Z",
+      "scrapedAt": "2026-12-03T14:53:46.887Z",
+      "lastUpdated": "2026-12-03T14:54:46.857Z",
       "version": 1
     },
     {
@@ -763,7 +792,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2026-12-14T10:28:34.564Z",
+      "deadline": "2026-12-13T14:53:46.887Z",
       "prize": "$5 000 USD",
       "tags": [],
       "aiTools": [
@@ -774,9 +803,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:31.774Z",
-      "scrapedAt": "2026-12-02T10:28:34.564Z",
-      "lastUpdated": "2026-12-02T10:29:31.774Z",
+      "processedAt": "2026-12-03T14:54:46.847Z",
+      "scrapedAt": "2026-12-03T14:53:46.887Z",
+      "lastUpdated": "2026-12-03T14:54:46.847Z",
       "version": 1
     },
     {
@@ -800,9 +829,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:31.773Z",
-      "scrapedAt": "2026-12-02T10:28:34.564Z",
-      "lastUpdated": "2026-12-02T10:29:31.773Z",
+      "processedAt": "2026-12-03T14:54:46.847Z",
+      "scrapedAt": "2026-12-03T14:53:46.887Z",
+      "lastUpdated": "2026-12-03T14:54:46.847Z",
       "version": 1
     },
     {
@@ -828,9 +857,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:31.776Z",
-      "scrapedAt": "2026-12-02T10:28:34.564Z",
-      "lastUpdated": "2026-12-02T10:29:31.776Z",
+      "processedAt": "2026-12-03T14:54:46.879Z",
+      "scrapedAt": "2026-12-03T14:53:46.888Z",
+      "lastUpdated": "2026-12-03T14:54:46.879Z",
       "version": 1
     },
     {
@@ -854,9 +883,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:31.777Z",
-      "scrapedAt": "2026-12-02T10:28:34.564Z",
-      "lastUpdated": "2026-12-02T10:29:31.777Z",
+      "processedAt": "2026-12-03T14:54:47.027Z",
+      "scrapedAt": "2026-12-03T14:53:46.888Z",
+      "lastUpdated": "2026-12-03T14:54:47.027Z",
       "version": 1
     },
     {
@@ -880,9 +909,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:31.808Z",
-      "scrapedAt": "2026-12-02T10:28:34.565Z",
-      "lastUpdated": "2026-12-02T10:29:31.808Z",
+      "processedAt": "2026-12-03T14:54:48.032Z",
+      "scrapedAt": "2026-12-03T14:53:46.888Z",
+      "lastUpdated": "2026-12-03T14:54:48.032Z",
       "version": 1
     },
     {
@@ -906,9 +935,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:32.819Z",
-      "scrapedAt": "2026-12-02T10:28:34.565Z",
-      "lastUpdated": "2026-12-02T10:29:32.819Z",
+      "processedAt": "2026-12-03T14:54:48.054Z",
+      "scrapedAt": "2026-12-03T14:53:46.889Z",
+      "lastUpdated": "2026-12-03T14:54:48.054Z",
       "version": 1
     },
     {
@@ -932,9 +961,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:32.816Z",
-      "scrapedAt": "2026-12-02T10:28:34.565Z",
-      "lastUpdated": "2026-12-02T10:29:32.816Z",
+      "processedAt": "2026-12-03T14:54:48.031Z",
+      "scrapedAt": "2026-12-03T14:53:46.889Z",
+      "lastUpdated": "2026-12-03T14:54:48.031Z",
       "version": 1
     },
     {
@@ -958,9 +987,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:32.813Z",
-      "scrapedAt": "2026-12-02T10:28:34.565Z",
-      "lastUpdated": "2026-12-02T10:29:32.813Z",
+      "processedAt": "2026-12-03T14:54:48.029Z",
+      "scrapedAt": "2026-12-03T14:53:46.889Z",
+      "lastUpdated": "2026-12-03T14:54:48.029Z",
       "version": 1
     },
     {
@@ -984,9 +1013,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:32.812Z",
-      "scrapedAt": "2026-12-02T10:28:34.565Z",
-      "lastUpdated": "2026-12-02T10:29:32.812Z",
+      "processedAt": "2026-12-03T14:54:48.199Z",
+      "scrapedAt": "2026-12-03T14:53:46.889Z",
+      "lastUpdated": "2026-12-03T14:54:48.199Z",
       "version": 1
     },
     {
@@ -1011,9 +1040,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:32.850Z",
-      "scrapedAt": "2026-12-02T10:28:34.566Z",
-      "lastUpdated": "2026-12-02T10:29:32.850Z",
+      "processedAt": "2026-12-03T14:54:49.225Z",
+      "scrapedAt": "2026-12-03T14:53:46.890Z",
+      "lastUpdated": "2026-12-03T14:54:49.225Z",
       "version": 1
     },
     {
@@ -1037,9 +1066,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:33.855Z",
-      "scrapedAt": "2026-12-02T10:28:34.566Z",
-      "lastUpdated": "2026-12-02T10:29:33.855Z",
+      "processedAt": "2026-12-03T14:54:49.213Z",
+      "scrapedAt": "2026-12-03T14:53:46.890Z",
+      "lastUpdated": "2026-12-03T14:54:49.213Z",
       "version": 1
     },
     {
@@ -1063,9 +1092,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:33.851Z",
-      "scrapedAt": "2026-12-02T10:28:34.566Z",
-      "lastUpdated": "2026-12-02T10:29:33.851Z",
+      "processedAt": "2026-12-03T14:54:49.221Z",
+      "scrapedAt": "2026-12-03T14:53:46.890Z",
+      "lastUpdated": "2026-12-03T14:54:49.221Z",
       "version": 1
     },
     {
@@ -1089,9 +1118,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:33.853Z",
-      "scrapedAt": "2026-12-02T10:28:34.567Z",
-      "lastUpdated": "2026-12-02T10:29:33.853Z",
+      "processedAt": "2026-12-03T14:54:49.205Z",
+      "scrapedAt": "2026-12-03T14:53:46.891Z",
+      "lastUpdated": "2026-12-03T14:54:49.205Z",
       "version": 1
     },
     {
@@ -1115,9 +1144,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:33.849Z",
-      "scrapedAt": "2026-12-02T10:28:34.567Z",
-      "lastUpdated": "2026-12-02T10:29:33.849Z",
+      "processedAt": "2026-12-03T14:54:49.359Z",
+      "scrapedAt": "2026-12-03T14:53:46.891Z",
+      "lastUpdated": "2026-12-03T14:54:49.359Z",
       "version": 1
     },
     {
@@ -1141,15 +1170,15 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-02T10:29:33.886Z",
-      "scrapedAt": "2026-12-02T10:28:34.567Z",
-      "lastUpdated": "2026-12-02T10:29:33.886Z",
+      "processedAt": "2026-12-03T14:54:50.357Z",
+      "scrapedAt": "2026-12-03T14:53:46.891Z",
+      "lastUpdated": "2026-12-03T14:54:50.357Z",
       "version": 1
     }
   ],
   "metadata": {
     "version": "1.0.0",
     "dataStructure": "ProcessedContest",
-    "lastUpdated": "2026-12-02T10:29:33.892Z"
+    "lastUpdated": "2026-12-03T14:54:50.364Z"
   }
 }

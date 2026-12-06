@@ -1,7 +1,7 @@
 {
   "platform": "civitai",
-  "timestamp": "2026-12-06T06:34:15.939Z",
-  "contestCount": 5,
+  "timestamp": "2026-12-06T20:07:52.147Z",
+  "contestCount": 4,
   "contests": [
     {
       "id": "c_411f5ee5b09d",
@@ -27,9 +27,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-06T06:34:07.824Z",
-      "scrapedAt": "2026-12-06T06:32:11.568Z",
-      "lastUpdated": "2026-12-06T06:34:07.824Z",
+      "processedAt": "2026-12-06T20:07:45.602Z",
+      "scrapedAt": "2026-12-06T20:05:52.074Z",
+      "lastUpdated": "2026-12-06T20:07:45.602Z",
       "version": 1
     },
     {
@@ -54,38 +54,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-06T06:34:07.825Z",
-      "scrapedAt": "2026-12-06T06:32:11.568Z",
-      "lastUpdated": "2026-12-06T06:34:07.825Z",
-      "version": 1
-    },
-    {
-      "id": "c_c8cf8dba5b68",
-      "title": "Train your own H3 Image LoRAs",
-      "platform": "civitai",
-      "url": "https://civitai.com/events/2553",
-      "imageUrl": "",
-      "description": "MiniMax H3 Image is in Training Studio now, about 1,450 Buzz for a default run.",
-      "summary": "MiniMax H3 Image is in Training Studio now, about 1,450 Buzz for a default run....",
-      "contestType": "image",
-      "status": "active",
-      "difficulty": "intermediate",
-      "deadline": "2026-12-06T18:40:00.000Z",
-      "prize": "450",
-      "tags": [
-        "ai"
-      ],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-06T06:34:07.829Z",
-      "scrapedAt": "2026-12-06T06:32:11.568Z",
-      "lastUpdated": "2026-12-06T06:34:07.829Z",
+      "processedAt": "2026-12-06T20:07:45.594Z",
+      "scrapedAt": "2026-12-06T20:05:52.074Z",
+      "lastUpdated": "2026-12-06T20:07:45.594Z",
       "version": 1
     },
     {
@@ -112,9 +83,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-06T06:34:07.981Z",
-      "scrapedAt": "2026-12-06T06:32:11.568Z",
-      "lastUpdated": "2026-12-06T06:34:07.981Z",
+      "processedAt": "2026-12-06T20:07:45.597Z",
+      "scrapedAt": "2026-12-06T20:05:52.074Z",
+      "lastUpdated": "2026-12-06T20:07:45.597Z",
       "version": 1
     },
     {
@@ -138,15 +109,15 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-06T06:34:08.983Z",
-      "scrapedAt": "2026-12-06T06:32:11.568Z",
-      "lastUpdated": "2026-12-06T06:34:08.983Z",
+      "processedAt": "2026-12-06T20:07:45.665Z",
+      "scrapedAt": "2026-12-06T20:05:52.074Z",
+      "lastUpdated": "2026-12-06T20:07:45.665Z",
       "version": 1
     }
   ],
   "metadata": {
     "version": "1.0.0",
     "dataStructure": "ProcessedContest",
-    "lastUpdated": "2026-12-06T06:34:15.939Z"
+    "lastUpdated": "2026-12-06T20:07:52.147Z"
   }
 }

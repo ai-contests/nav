@@ -1,8 +1,62 @@
 {
   "platform": "civitai",
-  "timestamp": "2026-12-08T01:38:32.619Z",
-  "contestCount": 4,
+  "timestamp": "2026-12-08T23:22:53.887Z",
+  "contestCount": 6,
   "contests": [
+    {
+      "id": "c_7c528a9a8be3",
+      "title": "HappyWan (Wan Video 4.0): 45-Second Clips, Sound Included",
+      "platform": "civitai",
+      "url": "https://civitai.com/events/3125",
+      "imageUrl": "",
+      "description": "Alibaba's newest video model is in the generator. Clips from 2 to 45 seconds at up to 1080p, with sound in every one. Start from text, a frame, up to 50 reference images, or a clip to edit or extend. [Read more](/articles/40910)",
+      "summary": "Alibaba's newest video model is in the generator. Clips from 2 to 45 seconds at up to 1080p, with sound in every one. Start from text, a frame, up to 50 reference images, or a clip to edit or extend. ...",
+      "contestType": "image",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-15T23:59:59.000Z",
+      "prize": "40910",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-08T23:22:46.581Z",
+      "scrapedAt": "2026-12-08T23:20:50.404Z",
+      "lastUpdated": "2026-12-08T23:22:46.581Z",
+      "version": 1
+    },
+    {
+      "id": "c_123b3cf02f96",
+      "title": "Nano Banana 3: Sharper Edits, Up to",
+      "platform": "civitai",
+      "url": "https://civitai.com/events/3124",
+      "imageUrl": "",
+      "description": "Google's newest image model is in the generator. Images from 1K to 8K, and edits with up to 14 of your own images as references. From 44 Buzz. [Read more](/articles/40911)",
+      "summary": "Google's newest image model is in the generator. Images from 1K to 8K, and edits with up to 14 of your own images as references. From 44 Buzz. [Read more](/articles/40911)...",
+      "contestType": "image",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-15T23:59:59.000Z",
+      "prize": "8000",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-08T23:22:46.574Z",
+      "scrapedAt": "2026-12-08T23:20:50.404Z",
+      "lastUpdated": "2026-12-08T23:22:46.574Z",
+      "version": 1
+    },
     {
       "id": "c_411f5ee5b09d",
       "title": "Team Green Wins Civitai's 4th Birthday",
@@ -27,9 +81,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-08T01:38:25.768Z",
-      "scrapedAt": "2026-12-08T01:36:32.488Z",
-      "lastUpdated": "2026-12-08T01:38:25.768Z",
+      "processedAt": "2026-12-08T23:22:46.576Z",
+      "scrapedAt": "2026-12-08T23:20:50.404Z",
+      "lastUpdated": "2026-12-08T23:22:46.576Z",
       "version": 1
     },
     {
@@ -38,14 +92,16 @@
       "platform": "civitai",
       "url": "https://civitai.com/events/2898",
       "imageUrl": "",
-      "description": "Four FIBO 2.0 edit Crucibles over two and a half weeks, sponsored by Bria, with 750,000 Buzz up for grabs in each. Everyone starts from the same famous pictures, and the community judges. Round 2, Ugly Holiday Sweater, is open now.",
-      "summary": "Four FIBO 2.0 edit Crucibles over two and a half weeks, sponsored by Bria, with 750,000 Buzz up for grabs in each. Everyone starts from the same famous pictures, and the community judges. Round 2, Ugl...",
+      "description": "Four FIBO 2.0 edit Crucibles over two and a half weeks, sponsored by Bria, with 750,000 Buzz up for grabs in each. Everyone starts from the same famous pictures, and the community judges. Round 3, 80s Mall Portrait, is open now.",
+      "summary": "Four FIBO 2.0 edit Crucibles over two and a half weeks, sponsored by Bria, with 750,000 Buzz up for grabs in each. Everyone starts from the same famous pictures, and the community judges. Round 3, 80s...",
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
       "deadline": "2026-12-18T00:12:00.000Z",
-      "prize": "2",
-      "tags": [],
+      "prize": "3",
+      "tags": [
+        "ai"
+      ],
       "aiTools": [
         "Python",
         "Jupyter",
@@ -54,9 +110,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-08T01:38:25.760Z",
-      "scrapedAt": "2026-12-08T01:36:32.488Z",
-      "lastUpdated": "2026-12-08T01:38:25.760Z",
+      "processedAt": "2026-12-08T23:22:46.614Z",
+      "scrapedAt": "2026-12-08T23:20:50.404Z",
+      "lastUpdated": "2026-12-08T23:22:46.614Z",
       "version": 1
     },
     {
@@ -83,9 +139,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-08T01:38:25.756Z",
-      "scrapedAt": "2026-12-08T01:36:32.488Z",
-      "lastUpdated": "2026-12-08T01:38:25.756Z",
+      "processedAt": "2026-12-08T23:22:47.620Z",
+      "scrapedAt": "2026-12-08T23:20:50.404Z",
+      "lastUpdated": "2026-12-08T23:22:47.620Z",
       "version": 1
     },
     {
@@ -109,15 +165,15 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-08T01:38:25.915Z",
-      "scrapedAt": "2026-12-08T01:36:32.488Z",
-      "lastUpdated": "2026-12-08T01:38:25.915Z",
+      "processedAt": "2026-12-08T23:22:47.628Z",
+      "scrapedAt": "2026-12-08T23:20:50.404Z",
+      "lastUpdated": "2026-12-08T23:22:47.628Z",
       "version": 1
     }
   ],
   "metadata": {
     "version": "1.0.0",
     "dataStructure": "ProcessedContest",
-    "lastUpdated": "2026-12-08T01:38:32.619Z"
+    "lastUpdated": "2026-12-08T23:22:53.887Z"
   }
 }

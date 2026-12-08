@@ -1,6 +1,6 @@
 {
   "platform": "modelscope",
-  "timestamp": "2026-12-08T01:38:32.615Z",
+  "timestamp": "2026-12-08T23:22:53.884Z",
   "contestCount": 10,
   "contests": [
     {
@@ -27,9 +27,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-08T01:38:26.903Z",
-      "scrapedAt": "2026-12-08T01:36:18.950Z",
-      "lastUpdated": "2026-12-08T01:38:26.903Z",
+      "processedAt": "2026-12-08T23:22:47.625Z",
+      "scrapedAt": "2026-12-08T23:20:38.818Z",
+      "lastUpdated": "2026-12-08T23:22:47.625Z",
       "version": 1
     },
     {
@@ -56,9 +56,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-08T01:38:26.877Z",
-      "scrapedAt": "2026-12-08T01:36:18.950Z",
-      "lastUpdated": "2026-12-08T01:38:26.877Z",
+      "processedAt": "2026-12-08T23:22:47.622Z",
+      "scrapedAt": "2026-12-08T23:20:38.818Z",
+      "lastUpdated": "2026-12-08T23:22:47.622Z",
       "version": 1
     },
     {
@@ -85,9 +85,38 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-08T01:38:26.887Z",
-      "scrapedAt": "2026-12-08T01:36:18.957Z",
-      "lastUpdated": "2026-12-08T01:38:26.887Z",
+      "processedAt": "2026-12-08T23:22:47.657Z",
+      "scrapedAt": "2026-12-08T23:20:38.819Z",
+      "lastUpdated": "2026-12-08T23:22:47.657Z",
+      "version": 1
+    },
+    {
+      "id": "c_36b370019232",
+      "title": "魔搭社区 AI 开源上机能力考试",
+      "platform": "modelscope",
+      "url": "https://modelscope.cn/competition/454",
+      "imageUrl": "",
+      "description": "✏️ 社区首个 AI 开源能力考试！在线测试提供选择题+Notebook 上机实践，动手部署 Qwen 模型完成文本分类任务。 🎁 赢取魔搭机器人手办（价值240元）、魔搭冲锋衣、记忆颈枕、万能支架等精美周边！\n\n✏️ 社区首个 AI 开源能力考试！在线测试提供选择题+Notebook 上机实践，和 Agent 一起部署 Qwen 模型完成文本分类任务。\n🎁  2 场线下考试，快来赢取精美魔搭周边！\n🏅 100 分：限量魔搭机器人手办（价值240元）或魔搭冲锋衣\n🥈 85 分及以上：魔搭记忆颈枕\n🥉 60 分及以上：魔搭万能支架📖 教材：魔搭紫皮书快来报名抢占考位~考场 1：魔搭开发者大会 Workshop 开放空间（12.12）考场 2：杭州 AI 开源生态大会（12.19，敬请期待）",
+      "summary": "✏️ 社区首个 AI 开源能力考试！在线测试提供选择题+Notebook 上机实践，动手部署 Qwen 模型完成文本分类任务。 🎁 赢取魔搭机器人手办（价值240元）、魔搭冲锋衣、记忆颈枕、万能支架等精美周边！\n\n✏️ 社区首个 AI 开源能力考试！在线测试提供选择题+Notebook 上机实践，和 Agent 一起部署 Qwen 模型完成文本分类任务。\n🎁  2 场线下考试，快来赢取精美魔搭...",
+      "contestType": "mixed",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-19T15:59:00.000Z",
+      "prize": "",
+      "tags": [
+        "ai"
+      ],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-08T23:22:48.664Z",
+      "scrapedAt": "2026-12-08T23:20:38.819Z",
+      "lastUpdated": "2026-12-08T23:22:48.664Z",
       "version": 1
     },
     {
@@ -115,65 +144,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-08T01:38:26.902Z",
-      "scrapedAt": "2026-12-08T01:36:18.957Z",
-      "lastUpdated": "2026-12-08T01:38:26.902Z",
-      "version": 1
-    },
-    {
-      "id": "c_2c634fd82ff6",
-      "title": "OneScience . AI应用模型开发者",
-      "platform": "modelscope",
-      "url": "https://modelscope.cn/competition/447",
-      "imageUrl": "",
-      "description": "本次活动面向科学智能、自动驾驶、具身智能等领域，邀请科研人员、高校师生、企业开发者和技术团队参与，你带来领域知识，我们提供技术支持，携手做出高质量AI应用模型。\n\n还在为模型构建而烦恼？你有值得探索的科学问题、行业经验或模型思路，却在数据处理、模型构建、训练优化中遇到困难，为难以构建出高性能模型而困扰？联合共创构建高性能AI模型依托OneScience——一键式、全流程科学模型构建平台，我们将围绕项目需求提供：方案设计：协助模型选型、数据处理、并行设计与软件适配。模型构建：支持组件复用、模型开发、训练推理与性能优化。平台与测试算力：提供OneScience开发环境和曙光8000测试资源。成果推广：经团队授权，开展案例展示、生态推广与技术交流。活动还引入智源FlagOS，支持GPU / DCU跨架构迁移适配，并开展正确性验证与性能测评。招募说明及相关链接暂时没有完整方案也可以报名。 首次只需填写联系信息与意向榜单，项目方案和技术需求可在后续对接时补充。支持个人或1—5人团队参与，每队可选择1—2项官方榜单。📅 报名时间：2026年11月30日至12月6日23:59（北京时间）🔗 报名入口：https://join.onescience.tech/apply📮 咨询邮箱：onescience@sugon.com",
-      "summary": "本次活动面向科学智能、自动驾驶、具身智能等领域，邀请科研人员、高校师生、企业开发者和技术团队参与，你带来领域知识，我们提供技术支持，携手做出高质量AI应用模型。\n\n还在为模型构建而烦恼？你有值得探索的科学问题、行业经验或模型思路，却在数据处理、模型构建、训练优化中遇到困难，为难以构建出高性能模型而困扰？联合共创构建高性能AI模型依托OneScience——一键式、全流程科学模型构建平台，我们将围绕...",
-      "contestType": "mixed",
-      "status": "ended",
-      "difficulty": "intermediate",
-      "deadline": "2026-12-06T15:59:00.000Z",
-      "prize": "",
-      "tags": [
-        "ai"
-      ],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-08T01:38:27.030Z",
-      "scrapedAt": "2026-12-08T01:36:18.957Z",
-      "lastUpdated": "2026-12-08T01:38:27.030Z",
-      "version": 1
-    },
-    {
-      "id": "c_010bc965d662",
-      "title": "帮你构建能干活的Agent | 无影沙龙活动报名开启！",
-      "platform": "modelscope",
-      "url": "https://modelscope.cn/competition/446",
-      "imageUrl": "",
-      "description": "📢 如何让Agent从「会思考」走向「能干活」？ 这次无影线下交流活动，既聊技术，也有动手实践！\n\n📢 如何让Agent从「会思考」走向「能干活」？\n这次无影线下交流活动，既聊技术，也有动手实践！▸ Agent如何在云端运行？\n▸ 如何实现跨APP任务执行？\n▸ 如何将运行环境与上下文一起放入云端？\n▸ 如何快速集成、DIY自己的Agent？现场还有自由讨论、签到礼及幸运抽奖🎁📅 12月5日 14:00-17:00\n📍 杭州·阿里巴巴云谷园区 访客中心225\n👉 对Agent开发与应用感兴趣的小伙伴，扫描海报二维码报名，一起线下交流！",
-      "summary": "📢 如何让Agent从「会思考」走向「能干活」？ 这次无影线下交流活动，既聊技术，也有动手实践！\n\n📢 如何让Agent从「会思考」走向「能干活」？\n这次无影线下交流活动，既聊技术，也有动手实践！▸ Agent如何在云端运行？\n▸ 如何实现跨APP任务执行？\n▸ 如何将运行环境与上下文一起放入云端？\n▸ 如何快速集成、DIY自己的Agent？现场还有自由讨论、签到礼及幸运抽奖🎁📅 12月5...",
-      "contestType": "mixed",
-      "status": "ended",
-      "difficulty": "intermediate",
-      "deadline": "2026-12-05T04:00:00.000Z",
-      "prize": "",
-      "tags": [],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-08T01:38:28.032Z",
-      "scrapedAt": "2026-12-08T01:36:18.957Z",
-      "lastUpdated": "2026-12-08T01:38:28.032Z",
+      "processedAt": "2026-12-08T23:22:48.678Z",
+      "scrapedAt": "2026-12-08T23:20:38.819Z",
+      "lastUpdated": "2026-12-08T23:22:48.678Z",
       "version": 1
     },
     {
@@ -207,9 +180,9 @@
         "也可以调用高德开放平台能力开发 AI 应用。03｜丰厚奖励：积分、实物、奖金与荣誉完成不同阶段的挑战"
       ],
       "qualityScore": 6,
-      "processedAt": "2026-12-08T01:38:28.006Z",
-      "scrapedAt": "2026-12-08T01:36:18.961Z",
-      "lastUpdated": "2026-12-08T01:38:28.006Z",
+      "processedAt": "2026-12-08T23:22:48.668Z",
+      "scrapedAt": "2026-12-08T23:20:38.820Z",
+      "lastUpdated": "2026-12-08T23:22:48.668Z",
       "version": 1
     },
     {
@@ -236,9 +209,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-08T01:38:27.989Z",
-      "scrapedAt": "2026-12-08T01:36:18.961Z",
-      "lastUpdated": "2026-12-08T01:38:27.989Z",
+      "processedAt": "2026-12-08T23:22:48.678Z",
+      "scrapedAt": "2026-12-08T23:20:38.820Z",
+      "lastUpdated": "2026-12-08T23:22:48.678Z",
       "version": 1
     },
     {
@@ -265,26 +238,25 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-08T01:38:27.991Z",
-      "scrapedAt": "2026-12-08T01:36:18.961Z",
-      "lastUpdated": "2026-12-08T01:38:27.991Z",
+      "processedAt": "2026-12-08T23:22:48.708Z",
+      "scrapedAt": "2026-12-08T23:20:38.820Z",
+      "lastUpdated": "2026-12-08T23:22:48.708Z",
       "version": 1
     },
     {
-      "id": "c_796672d7b0d5",
-      "title": "KCD Hangzhou 2026 参会指南",
+      "id": "c_2c634fd82ff6",
+      "title": "OneScience . AI应用模型开发者",
       "platform": "modelscope",
-      "url": "https://modelscope.cn/competition/441",
+      "url": "https://modelscope.cn/competition/447",
       "imageUrl": "",
-      "description": "KCD（Kubernetes Community Days）是 CNCF 旗下的云原生社区技术活动，由全球开发者社区自发组织，聚焦 Kubernetes 及云原生生态的实践与交流。 KCD Hangzhou 2026 将于 11 月 28 日 在杭州云谷之芯举办，上午主论坛邀请一线技术专家做主题分享，下午开设三个平行分论坛，覆盖 Agent 基础设施、大模型推理服务、AI 可观测性等方向，议题来自阿里巴巴、蚂蚁集团、字节跳动、华为、DaoCloud、快手、小红书等企业。 杭州本地面向云原生开发者的年度社区聚会，欢迎到场交流。\n\n杭州是阿里巴巴和 DeepSeek、宇树科技等多家人工智能企业的诞生地，也是全国首批\"国家新一代人工智能创新发展试验区\"，云原生与 AI 的开发者社区在这里都有深厚积累。11 月，我们期待与大家再次相聚杭州，围绕 Agent 时代的云原生技术展开交流。当杭州城碰撞 AI Infra，这座数字经济之城即将迎来一场重量级技术盛会——KCD Hangzhou 2026为帮助您更好地参与并获取最大价值，我们准备了这份参会指南。01 会议背景KCD（Kubernetes Community Days，Kubernetes 社区日）是由社区组织的区域性活动，汇聚开源和云原生领域的采用者和技术人员，旨在促进教育、协作和交流。KCD 活动由云原生计算基金会（CNCF）提供支持。02 会议信息主办单位：KCD Hangzhou 2026 组委会特别支持单位：云原生计算基金会（CNCF）场地支持：云谷中心赞助支持：蚂蚁开源会议时间：2026 年 11 月 28 日（周六）9:30—17:30签到时间：9:00 开始签到，9:30 正式开始会议地点：杭州市西湖区灯彩街 1009 号云谷中心 云谷之芯 A6栋03 报名与签到报名入口 meet.agicamp.com现场出示报名二维码签到04 线上参会上午提供直播，渠道为模力工场，蚂蚁开源，开源社，DaoCloud ，霍太稳视频号05 会议亮点大会主题Cloud Native in the Age of Agents：当云原生遇见 AgentAI Agent 正在重塑软件的构建方式和运行形态。从 MCP 协议到推理引擎优化，从 Agent 沙箱隔离到多 Agent 编排，Kubernetes 正在成为 Agent 工作负载的标准运行时，CNCF 生态中的 OpenTelemetry、Envoy、Knative 等项目正在为 Agent 时代提供新的基础设施保障。KCD Hangzhou 2025 以 AI + Cloud Native 双 Track 吸引了 82 份投稿、39 位讲师、316 名到场参会者和 20,000+ 线上观众，参会者反馈最强烈的声音是——希望更多深度 AI 内容和互动环节。今年我们围绕 \"Agent on Kubernetes\" 这一核心叙事，设置三个分论坛：Agent 如何在 K8s 上运行、如何用 CNCF 可观测生态保障 AI 系统质量、AI 推理引擎如何与 K8s 调度深度结合。每个 Track 都扎根于 CNCF/K8s 生态，同时回应 Agent 时代的新需求。分论坛设置Track 1：Agent Infra — K8s 上的 Agent 运行时与基础设施出品人：Fupan Li, Kata Containers architecture committee (AC) member张振, PhD, OpenKruise MaintainerAgent 的生产化部署本质上是 Kubernetes 上的一类新工作负载。如何安全隔离 Agent 代码执行、如何通过 CNCF 网关项目治理 MCP/A2A 流量、如何利用 K8s 原生的编排能力协调多 Agent 协作——本论坛聚焦 K8s 生态如何承载 Agent 工作负载。Track 2：Observability & Reliability for AI — CNCF 可观测生态在 AI/Agent 时代的演进出品人：Juraci Paixão Kröhling, Governance Committee member for the OpenTelemetry project张乎兴, OpenTelemetry Go Compile time Instrumentation SIG maintainer, Alibaba CloudOpenTelemetry 是 CNCF 除 Kubernetes 之外最成功的 Graduated 项目。Agent 时代对可观测提出了全新挑战：GenAI 语义规范、多 Agent Trace 关联、推理性能指标采集。同时，混沌工程、SRE 实践也在向 AI/Agent 场景延伸。本论坛聚焦 CNCF 可观测与可靠性生态如何保障 AI/Agent 系统的质量。Track 3：AI Infra & LLM Serving — K8s 上的推理引擎与 AI 基础设施出品人：宋净超（Jimmy Song）, HAMi Community Manager, CNCF Ambassador张家驹, vLLM 社区贡献者, 红帽大中华区 CTO大模型推理是 Agent 时代的算力底座，而 Kubernetes 是推理引擎的标准部署平台。vLLM、SGLang 等开源推理引擎如何在 K8s 上高效运行、GPU 调度如何优化、平台工程如何支撑 AI 工作负载——本论坛聚焦 K8s 作为 AI 推理基础设施的工程实践。06 会议议程07交通及出行指南大会地点：杭州云谷中心 · 云谷之芯（杭州市西湖区灯彩街 1009 号，云谷中心 B1 栋 / 云谷之芯片区）地铁：「五常」站 A 口出打车 / 自驾：地图搜索「杭州云谷中心」或「云谷之芯」；园区设停车场，建议优先绿色出行其他地铁：2 号线「三墩」站换乘公交或打车约 10 分钟；4 号线「池华街」站步行约 12 分钟公交：343 路 / 349 路，「阿里巴巴云谷园区」站下车云谷中心停车收费3 小时以内免费超过 3 小时5 元 / 小时24 小时内30 元封顶",
-      "summary": "KCD（Kubernetes Community Days）是 CNCF 旗下的云原生社区技术活动，由全球开发者社区自发组织，聚焦 Kubernetes 及云原生生态的实践与交流。 KCD Hangzhou 2026 将于 11 月 28 日 在杭州云谷之芯举办，上午主论坛邀请一线技术专家做主题分享，下午开设三个平行分论坛，覆盖 Agent 基础设施、大模型推理服务、AI 可观测性等方向，议题来自...",
-      "contestType": "video",
+      "description": "本次活动面向科学智能、自动驾驶、具身智能等领域，邀请科研人员、高校师生、企业开发者和技术团队参与，你带来领域知识，我们提供技术支持，携手做出高质量AI应用模型。\n\n还在为模型构建而烦恼？你有值得探索的科学问题、行业经验或模型思路，却在数据处理、模型构建、训练优化中遇到困难，为难以构建出高性能模型而困扰？联合共创构建高性能AI模型依托OneScience——一键式、全流程科学模型构建平台，我们将围绕项目需求提供：方案设计：协助模型选型、数据处理、并行设计与软件适配。模型构建：支持组件复用、模型开发、训练推理与性能优化。平台与测试算力：提供OneScience开发环境和曙光8000测试资源。成果推广：经团队授权，开展案例展示、生态推广与技术交流。活动还引入智源FlagOS，支持GPU / DCU跨架构迁移适配，并开展正确性验证与性能测评。招募说明及相关链接暂时没有完整方案也可以报名。 首次只需填写联系信息与意向榜单，项目方案和技术需求可在后续对接时补充。支持个人或1—5人团队参与，每队可选择1—2项官方榜单。📅 报名时间：2026年11月30日至12月6日23:59（北京时间）🔗 报名入口：https://join.onescience.tech/apply📮 咨询邮箱：onescience@sugon.com",
+      "summary": "本次活动面向科学智能、自动驾驶、具身智能等领域，邀请科研人员、高校师生、企业开发者和技术团队参与，你带来领域知识，我们提供技术支持，携手做出高质量AI应用模型。\n\n还在为模型构建而烦恼？你有值得探索的科学问题、行业经验或模型思路，却在数据处理、模型构建、训练优化中遇到困难，为难以构建出高性能模型而困扰？联合共创构建高性能AI模型依托OneScience——一键式、全流程科学模型构建平台，我们将围绕...",
+      "contestType": "mixed",
       "status": "ended",
       "difficulty": "intermediate",
-      "deadline": "2026-11-27T16:00:00.000Z",
+      "deadline": "2026-12-06T15:59:00.000Z",
       "prize": "",
       "tags": [
-        "llm",
         "ai"
       ],
       "aiTools": [
@@ -295,15 +267,42 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-08T01:38:28.126Z",
-      "scrapedAt": "2026-12-08T01:36:18.964Z",
-      "lastUpdated": "2026-12-08T01:38:28.126Z",
+      "processedAt": "2026-12-08T23:22:49.722Z",
+      "scrapedAt": "2026-12-08T23:20:38.820Z",
+      "lastUpdated": "2026-12-08T23:22:49.722Z",
+      "version": 1
+    },
+    {
+      "id": "c_010bc965d662",
+      "title": "帮你构建能干活的Agent | 无影沙龙活动报名开启！",
+      "platform": "modelscope",
+      "url": "https://modelscope.cn/competition/446",
+      "imageUrl": "",
+      "description": "📢 如何让Agent从「会思考」走向「能干活」？ 这次无影线下交流活动，既聊技术，也有动手实践！\n\n📢 如何让Agent从「会思考」走向「能干活」？\n这次无影线下交流活动，既聊技术，也有动手实践！▸ Agent如何在云端运行？\n▸ 如何实现跨APP任务执行？\n▸ 如何将运行环境与上下文一起放入云端？\n▸ 如何快速集成、DIY自己的Agent？现场还有自由讨论、签到礼及幸运抽奖🎁📅 12月5日 14:00-17:00\n📍 杭州·阿里巴巴云谷园区 访客中心225\n👉 对Agent开发与应用感兴趣的小伙伴，扫描海报二维码报名，一起线下交流！",
+      "summary": "📢 如何让Agent从「会思考」走向「能干活」？ 这次无影线下交流活动，既聊技术，也有动手实践！\n\n📢 如何让Agent从「会思考」走向「能干活」？\n这次无影线下交流活动，既聊技术，也有动手实践！▸ Agent如何在云端运行？\n▸ 如何实现跨APP任务执行？\n▸ 如何将运行环境与上下文一起放入云端？\n▸ 如何快速集成、DIY自己的Agent？现场还有自由讨论、签到礼及幸运抽奖🎁📅 12月5...",
+      "contestType": "mixed",
+      "status": "ended",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-05T04:00:00.000Z",
+      "prize": "",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-08T23:22:49.713Z",
+      "scrapedAt": "2026-12-08T23:20:38.820Z",
+      "lastUpdated": "2026-12-08T23:22:49.713Z",
       "version": 1
     }
   ],
   "metadata": {
     "version": "1.0.0",
     "dataStructure": "ProcessedContest",
-    "lastUpdated": "2026-12-08T01:38:32.615Z"
+    "lastUpdated": "2026-12-08T23:22:53.884Z"
   }
 }

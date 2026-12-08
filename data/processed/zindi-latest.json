@@ -1,6 +1,6 @@
 {
   "platform": "zindi",
-  "timestamp": "2026-12-07T07:04:05.400Z",
+  "timestamp": "2026-12-08T01:38:32.621Z",
   "contestCount": 20,
   "contests": [
     {
@@ -26,90 +26,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-07T07:04:02.244Z",
-      "scrapedAt": "2026-12-07T07:03:04.640Z",
-      "lastUpdated": "2026-12-07T07:04:02.244Z",
-      "version": 1
-    },
-    {
-      "id": "c_ec57e05c789f",
-      "title": "BENIN Fongbe Tonal ASR Challenge",
-      "platform": "zindi",
-      "url": "https://zindi.africa/competitions/frugal-tonal-asr-challenge-for-fongbe",
-      "imageUrl": "",
-      "description": "",
-      "summary": "undefined...",
-      "contestType": "mixed",
-      "status": "active",
-      "difficulty": "intermediate",
-      "deadline": "2026-12-14T07:03:04.640Z",
-      "prize": "$5 000 USD",
-      "tags": [],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-07T07:04:02.240Z",
-      "scrapedAt": "2026-12-07T07:03:04.640Z",
-      "lastUpdated": "2026-12-07T07:04:02.240Z",
-      "version": 1
-    },
-    {
-      "id": "c_29bea1ff060c",
-      "title": "HOTOSM African Highway Segmentation Challenge",
-      "platform": "zindi",
-      "url": "https://zindi.africa/competitions/hotosm-african-highway-segmentation",
-      "imageUrl": "",
-      "description": "",
-      "summary": "undefined...",
-      "contestType": "mixed",
-      "status": "active",
-      "difficulty": "intermediate",
-      "deadline": "2026-12-14T07:03:04.641Z",
-      "prize": "$2 500 USD",
-      "tags": [],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-07T07:04:02.249Z",
-      "scrapedAt": "2026-12-07T07:03:04.641Z",
-      "lastUpdated": "2026-12-07T07:04:02.249Z",
-      "version": 1
-    },
-    {
-      "id": "c_d0302f2c6c51",
-      "title": "Underwater Vessel Noise Challenge by the French Embassy in South Africa",
-      "platform": "zindi",
-      "url": "https://zindi.africa/competitions/french-embassy-underwater-vessel-noise-challenge",
-      "imageUrl": "",
-      "description": "",
-      "summary": "undefined...",
-      "contestType": "mixed",
-      "status": "active",
-      "difficulty": "intermediate",
-      "deadline": "2026-12-14T07:03:04.641Z",
-      "prize": "$5 000 USD",
-      "tags": [],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-07T07:04:02.243Z",
-      "scrapedAt": "2026-12-07T07:03:04.641Z",
-      "lastUpdated": "2026-12-07T07:04:02.243Z",
+      "processedAt": "2026-12-08T01:38:29.163Z",
+      "scrapedAt": "2026-12-08T01:37:30.517Z",
+      "lastUpdated": "2026-12-08T01:38:29.163Z",
       "version": 1
     },
     {
@@ -123,7 +42,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2026-12-14T07:03:04.641Z",
+      "deadline": "2026-12-14T01:37:30.519Z",
       "prize": "$5 000 USD",
       "tags": [],
       "aiTools": [
@@ -134,9 +53,90 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-07T07:04:02.280Z",
-      "scrapedAt": "2026-12-07T07:03:04.641Z",
-      "lastUpdated": "2026-12-07T07:04:02.280Z",
+      "processedAt": "2026-12-08T01:38:29.159Z",
+      "scrapedAt": "2026-12-08T01:37:30.519Z",
+      "lastUpdated": "2026-12-08T01:38:29.159Z",
+      "version": 1
+    },
+    {
+      "id": "c_ec57e05c789f",
+      "title": "BENIN Fongbe Tonal ASR Challenge",
+      "platform": "zindi",
+      "url": "https://zindi.africa/competitions/frugal-tonal-asr-challenge-for-fongbe",
+      "imageUrl": "",
+      "description": "",
+      "summary": "undefined...",
+      "contestType": "mixed",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-14T01:37:30.519Z",
+      "prize": "$5 000 USD",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-08T01:38:29.160Z",
+      "scrapedAt": "2026-12-08T01:37:30.519Z",
+      "lastUpdated": "2026-12-08T01:38:29.160Z",
+      "version": 1
+    },
+    {
+      "id": "c_29bea1ff060c",
+      "title": "HOTOSM African Highway Segmentation Challenge",
+      "platform": "zindi",
+      "url": "https://zindi.africa/competitions/hotosm-african-highway-segmentation",
+      "imageUrl": "",
+      "description": "",
+      "summary": "undefined...",
+      "contestType": "mixed",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-14T01:37:30.521Z",
+      "prize": "$2 500 USD",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-08T01:38:29.140Z",
+      "scrapedAt": "2026-12-08T01:37:30.521Z",
+      "lastUpdated": "2026-12-08T01:38:29.140Z",
+      "version": 1
+    },
+    {
+      "id": "c_d0302f2c6c51",
+      "title": "Underwater Vessel Noise Challenge by the French Embassy in South Africa",
+      "platform": "zindi",
+      "url": "https://zindi.africa/competitions/french-embassy-underwater-vessel-noise-challenge",
+      "imageUrl": "",
+      "description": "",
+      "summary": "undefined...",
+      "contestType": "mixed",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-14T01:37:30.522Z",
+      "prize": "$5 000 USD",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-08T01:38:29.277Z",
+      "scrapedAt": "2026-12-08T01:37:30.522Z",
+      "lastUpdated": "2026-12-08T01:38:29.277Z",
       "version": 1
     },
     {
@@ -150,7 +150,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2026-12-14T07:03:04.641Z",
+      "deadline": "2026-12-14T01:37:30.522Z",
       "prize": "$40 000 USD",
       "tags": [
         "ai"
@@ -163,9 +163,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-07T07:04:03.279Z",
-      "scrapedAt": "2026-12-07T07:03:04.641Z",
-      "lastUpdated": "2026-12-07T07:04:03.279Z",
+      "processedAt": "2026-12-08T01:38:30.255Z",
+      "scrapedAt": "2026-12-08T01:37:30.522Z",
+      "lastUpdated": "2026-12-08T01:38:30.255Z",
       "version": 1
     },
     {
@@ -189,9 +189,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-07T07:04:03.285Z",
-      "scrapedAt": "2026-12-07T07:03:04.641Z",
-      "lastUpdated": "2026-12-07T07:04:03.285Z",
+      "processedAt": "2026-12-08T01:38:30.256Z",
+      "scrapedAt": "2026-12-08T01:37:30.524Z",
+      "lastUpdated": "2026-12-08T01:38:30.256Z",
       "version": 1
     },
     {
@@ -217,9 +217,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-07T07:04:03.285Z",
-      "scrapedAt": "2026-12-07T07:03:04.642Z",
-      "lastUpdated": "2026-12-07T07:04:03.285Z",
+      "processedAt": "2026-12-08T01:38:30.270Z",
+      "scrapedAt": "2026-12-08T01:37:30.525Z",
+      "lastUpdated": "2026-12-08T01:38:30.270Z",
       "version": 1
     },
     {
@@ -243,9 +243,35 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-07T07:04:03.284Z",
-      "scrapedAt": "2026-12-07T07:03:04.642Z",
-      "lastUpdated": "2026-12-07T07:04:03.284Z",
+      "processedAt": "2026-12-08T01:38:30.272Z",
+      "scrapedAt": "2026-12-08T01:37:30.525Z",
+      "lastUpdated": "2026-12-08T01:38:30.272Z",
+      "version": 1
+    },
+    {
+      "id": "c_e30e1fd76564",
+      "title": "CSIR-INSTI FarmEdge TinyML Challenge  by ITU",
+      "platform": "zindi",
+      "url": "https://zindi.africa/competitions/farmedge-tinyml-challenge",
+      "imageUrl": "",
+      "description": "",
+      "summary": "undefined...",
+      "contestType": "mixed",
+      "status": "ended",
+      "difficulty": "intermediate",
+      "prize": "$1 000 USD",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-08T01:38:30.374Z",
+      "scrapedAt": "2026-12-08T01:37:30.526Z",
+      "lastUpdated": "2026-12-08T01:38:30.374Z",
       "version": 1
     },
     {
@@ -269,35 +295,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-07T07:04:03.319Z",
-      "scrapedAt": "2026-12-07T07:03:04.642Z",
-      "lastUpdated": "2026-12-07T07:04:03.319Z",
-      "version": 1
-    },
-    {
-      "id": "c_c08e441e6d78",
-      "title": "Climate Risk and Health Prediction Challenge",
-      "platform": "zindi",
-      "url": "https://zindi.africa/competitions/climate-risk-health-prediction-challenge",
-      "imageUrl": "",
-      "description": "",
-      "summary": "undefined...",
-      "contestType": "mixed",
-      "status": "ended",
-      "difficulty": "intermediate",
-      "prize": "$1 000 USD",
-      "tags": [],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-07T07:04:04.317Z",
-      "scrapedAt": "2026-12-07T07:03:04.642Z",
-      "lastUpdated": "2026-12-07T07:04:04.317Z",
+      "processedAt": "2026-12-08T01:38:31.388Z",
+      "scrapedAt": "2026-12-08T01:37:30.527Z",
+      "lastUpdated": "2026-12-08T01:38:31.388Z",
       "version": 1
     },
     {
@@ -321,9 +321,35 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-07T07:04:04.316Z",
-      "scrapedAt": "2026-12-07T07:03:04.642Z",
-      "lastUpdated": "2026-12-07T07:04:04.316Z",
+      "processedAt": "2026-12-08T01:38:31.358Z",
+      "scrapedAt": "2026-12-08T01:37:30.528Z",
+      "lastUpdated": "2026-12-08T01:38:31.358Z",
+      "version": 1
+    },
+    {
+      "id": "c_c08e441e6d78",
+      "title": "Climate Risk and Health Prediction Challenge",
+      "platform": "zindi",
+      "url": "https://zindi.africa/competitions/climate-risk-health-prediction-challenge",
+      "imageUrl": "",
+      "description": "",
+      "summary": "undefined...",
+      "contestType": "mixed",
+      "status": "ended",
+      "difficulty": "intermediate",
+      "prize": "$1 000 USD",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-08T01:38:31.361Z",
+      "scrapedAt": "2026-12-08T01:37:30.528Z",
+      "lastUpdated": "2026-12-08T01:38:31.361Z",
       "version": 1
     },
     {
@@ -347,9 +373,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-07T07:04:04.320Z",
-      "scrapedAt": "2026-12-07T07:03:04.642Z",
-      "lastUpdated": "2026-12-07T07:04:04.320Z",
+      "processedAt": "2026-12-08T01:38:31.359Z",
+      "scrapedAt": "2026-12-08T01:37:30.529Z",
+      "lastUpdated": "2026-12-08T01:38:31.359Z",
       "version": 1
     },
     {
@@ -373,9 +399,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-07T07:04:04.318Z",
-      "scrapedAt": "2026-12-07T07:03:04.643Z",
-      "lastUpdated": "2026-12-07T07:04:04.318Z",
+      "processedAt": "2026-12-08T01:38:31.486Z",
+      "scrapedAt": "2026-12-08T01:37:30.529Z",
+      "lastUpdated": "2026-12-08T01:38:31.486Z",
       "version": 1
     },
     {
@@ -400,9 +426,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-07T07:04:04.351Z",
-      "scrapedAt": "2026-12-07T07:03:04.643Z",
-      "lastUpdated": "2026-12-07T07:04:04.351Z",
+      "processedAt": "2026-12-08T01:38:32.487Z",
+      "scrapedAt": "2026-12-08T01:37:30.530Z",
+      "lastUpdated": "2026-12-08T01:38:32.487Z",
       "version": 1
     },
     {
@@ -426,9 +452,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-07T07:04:05.355Z",
-      "scrapedAt": "2026-12-07T07:03:04.643Z",
-      "lastUpdated": "2026-12-07T07:04:05.355Z",
+      "processedAt": "2026-12-08T01:38:32.513Z",
+      "scrapedAt": "2026-12-08T01:37:30.531Z",
+      "lastUpdated": "2026-12-08T01:38:32.513Z",
       "version": 1
     },
     {
@@ -452,9 +478,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-07T07:04:05.365Z",
-      "scrapedAt": "2026-12-07T07:03:04.643Z",
-      "lastUpdated": "2026-12-07T07:04:05.365Z",
+      "processedAt": "2026-12-08T01:38:32.489Z",
+      "scrapedAt": "2026-12-08T01:37:30.531Z",
+      "lastUpdated": "2026-12-08T01:38:32.489Z",
       "version": 1
     },
     {
@@ -478,9 +504,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-07T07:04:05.360Z",
-      "scrapedAt": "2026-12-07T07:03:04.643Z",
-      "lastUpdated": "2026-12-07T07:04:05.360Z",
+      "processedAt": "2026-12-08T01:38:32.488Z",
+      "scrapedAt": "2026-12-08T01:37:30.532Z",
+      "lastUpdated": "2026-12-08T01:38:32.488Z",
       "version": 1
     },
     {
@@ -504,41 +530,15 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-07T07:04:05.362Z",
-      "scrapedAt": "2026-12-07T07:03:04.644Z",
-      "lastUpdated": "2026-12-07T07:04:05.362Z",
-      "version": 1
-    },
-    {
-      "id": "c_5ee54715edd1",
-      "title": "TAHMO Incoming Solar Radiation Prediction Challenge",
-      "platform": "zindi",
-      "url": "https://zindi.africa/competitions/tahmo-incoming-solar-radiation-prediction-challenge",
-      "imageUrl": "",
-      "description": "",
-      "summary": "undefined...",
-      "contestType": "mixed",
-      "status": "ended",
-      "difficulty": "intermediate",
-      "prize": "$10 000 USD",
-      "tags": [],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-07T07:04:05.395Z",
-      "scrapedAt": "2026-12-07T07:03:04.644Z",
-      "lastUpdated": "2026-12-07T07:04:05.395Z",
+      "processedAt": "2026-12-08T01:38:32.615Z",
+      "scrapedAt": "2026-12-08T01:37:30.532Z",
+      "lastUpdated": "2026-12-08T01:38:32.615Z",
       "version": 1
     }
   ],
   "metadata": {
     "version": "1.0.0",
     "dataStructure": "ProcessedContest",
-    "lastUpdated": "2026-12-07T07:04:05.400Z"
+    "lastUpdated": "2026-12-08T01:38:32.621Z"
   }
 }

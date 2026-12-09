@@ -1,7 +1,7 @@
 {
   "platform": "civitai",
-  "timestamp": "2026-12-08T23:22:53.887Z",
-  "contestCount": 6,
+  "timestamp": "2026-12-09T10:26:16.230Z",
+  "contestCount": 5,
   "contests": [
     {
       "id": "c_7c528a9a8be3",
@@ -25,9 +25,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-08T23:22:46.581Z",
-      "scrapedAt": "2026-12-08T23:20:50.404Z",
-      "lastUpdated": "2026-12-08T23:22:46.581Z",
+      "processedAt": "2026-12-09T10:26:08.404Z",
+      "scrapedAt": "2026-12-09T10:24:12.409Z",
+      "lastUpdated": "2026-12-09T10:26:08.404Z",
       "version": 1
     },
     {
@@ -52,9 +52,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-08T23:22:46.574Z",
-      "scrapedAt": "2026-12-08T23:20:50.404Z",
-      "lastUpdated": "2026-12-08T23:22:46.574Z",
+      "processedAt": "2026-12-09T10:26:08.384Z",
+      "scrapedAt": "2026-12-09T10:24:12.409Z",
+      "lastUpdated": "2026-12-09T10:26:08.384Z",
       "version": 1
     },
     {
@@ -81,9 +81,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-08T23:22:46.576Z",
-      "scrapedAt": "2026-12-08T23:20:50.404Z",
-      "lastUpdated": "2026-12-08T23:22:46.576Z",
+      "processedAt": "2026-12-09T10:26:08.417Z",
+      "scrapedAt": "2026-12-09T10:24:12.409Z",
+      "lastUpdated": "2026-12-09T10:26:08.417Z",
       "version": 1
     },
     {
@@ -110,38 +110,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-08T23:22:46.614Z",
-      "scrapedAt": "2026-12-08T23:20:50.404Z",
-      "lastUpdated": "2026-12-08T23:22:46.614Z",
-      "version": 1
-    },
-    {
-      "id": "c_1278a09f0c6a",
-      "title": "Wan 3.0 Crucibles with Runware",
-      "platform": "civitai",
-      "url": "https://civitai.com/events/2494",
-      "imageUrl": "",
-      "description": "Five Wan 3.0 video Crucibles over three weeks, sponsored by Runware, with 600,000 Buzz up for grabs in each. Entries are free. The first one, Waifus & Husbandos, is open now.",
-      "summary": "Five Wan 3.0 video Crucibles over three weeks, sponsored by Runware, with 600,000 Buzz up for grabs in each. Entries are free. The first one, Waifus & Husbandos, is open now....",
-      "contestType": "video",
-      "status": "active",
-      "difficulty": "intermediate",
-      "deadline": "2026-12-09T00:12:00.000Z",
-      "prize": "600",
-      "tags": [
-        "ai"
-      ],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-08T23:22:47.620Z",
-      "scrapedAt": "2026-12-08T23:20:50.404Z",
-      "lastUpdated": "2026-12-08T23:22:47.620Z",
+      "processedAt": "2026-12-09T10:26:08.513Z",
+      "scrapedAt": "2026-12-09T10:24:12.409Z",
+      "lastUpdated": "2026-12-09T10:26:08.513Z",
       "version": 1
     },
     {
@@ -165,15 +136,15 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-08T23:22:47.628Z",
-      "scrapedAt": "2026-12-08T23:20:50.404Z",
-      "lastUpdated": "2026-12-08T23:22:47.628Z",
+      "processedAt": "2026-12-09T10:26:09.523Z",
+      "scrapedAt": "2026-12-09T10:24:12.409Z",
+      "lastUpdated": "2026-12-09T10:26:09.523Z",
       "version": 1
     }
   ],
   "metadata": {
     "version": "1.0.0",
     "dataStructure": "ProcessedContest",
-    "lastUpdated": "2026-12-08T23:22:53.887Z"
+    "lastUpdated": "2026-12-09T10:26:16.230Z"
   }
 }

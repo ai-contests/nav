@@ -1,8 +1,35 @@
 {
   "platform": "civitai",
-  "timestamp": "2026-12-09T10:26:16.230Z",
+  "timestamp": "2026-12-10T02:42:41.671Z",
   "contestCount": 5,
   "contests": [
+    {
+      "id": "c_e85084a8b7bc",
+      "title": "The Holiday Tree Farm is open",
+      "platform": "civitai",
+      "url": "https://civitai.com/events/3130",
+      "imageUrl": "",
+      "description": "Grab a free ornament and help fill the trees. Every full tree ships to the feed, and everyone who hangs one shares the rewards.",
+      "summary": "Grab a free ornament and help fill the trees. Every full tree ships to the feed, and everyone who hangs one shares the rewards....",
+      "contestType": "mixed",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2027-01-01T00:00:00.000Z",
+      "prize": "",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-10T02:42:34.226Z",
+      "scrapedAt": "2026-12-10T02:40:43.939Z",
+      "lastUpdated": "2026-12-10T02:42:34.226Z",
+      "version": 1
+    },
     {
       "id": "c_7c528a9a8be3",
       "title": "HappyWan (Wan Video 4.0): 45-Second Clips, Sound Included",
@@ -25,9 +52,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-09T10:26:08.404Z",
-      "scrapedAt": "2026-12-09T10:24:12.409Z",
-      "lastUpdated": "2026-12-09T10:26:08.404Z",
+      "processedAt": "2026-12-10T02:42:34.246Z",
+      "scrapedAt": "2026-12-10T02:40:43.940Z",
+      "lastUpdated": "2026-12-10T02:42:34.246Z",
       "version": 1
     },
     {
@@ -52,38 +79,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-09T10:26:08.384Z",
-      "scrapedAt": "2026-12-09T10:24:12.409Z",
-      "lastUpdated": "2026-12-09T10:26:08.384Z",
-      "version": 1
-    },
-    {
-      "id": "c_411f5ee5b09d",
-      "title": "Team Green Wins Civitai's 4th Birthday",
-      "platform": "civitai",
-      "url": "https://civitai.com/events/2941",
-      "imageUrl": "",
-      "description": "A month of party hats, and Team Green came out on top. Green and Pink both take the Comeback Cup, badges have been delivered, and everyone keeps their hats.",
-      "summary": "A month of party hats, and Team Green came out on top. Green and Pink both take the Comeback Cup, badges have been delivered, and everyone keeps their hats....",
-      "contestType": "mixed",
-      "status": "active",
-      "difficulty": "intermediate",
-      "deadline": "2026-12-09T17:20:00.000Z",
-      "prize": "",
-      "tags": [
-        "ai"
-      ],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-09T10:26:08.417Z",
-      "scrapedAt": "2026-12-09T10:24:12.409Z",
-      "lastUpdated": "2026-12-09T10:26:08.417Z",
+      "processedAt": "2026-12-10T02:42:34.247Z",
+      "scrapedAt": "2026-12-10T02:40:43.940Z",
+      "lastUpdated": "2026-12-10T02:42:34.247Z",
       "version": 1
     },
     {
@@ -110,9 +108,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-09T10:26:08.513Z",
-      "scrapedAt": "2026-12-09T10:24:12.409Z",
-      "lastUpdated": "2026-12-09T10:26:08.513Z",
+      "processedAt": "2026-12-10T02:42:34.281Z",
+      "scrapedAt": "2026-12-10T02:40:43.940Z",
+      "lastUpdated": "2026-12-10T02:42:34.281Z",
       "version": 1
     },
     {
@@ -136,15 +134,15 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-09T10:26:09.523Z",
-      "scrapedAt": "2026-12-09T10:24:12.409Z",
-      "lastUpdated": "2026-12-09T10:26:09.523Z",
+      "processedAt": "2026-12-10T02:42:35.321Z",
+      "scrapedAt": "2026-12-10T02:40:43.940Z",
+      "lastUpdated": "2026-12-10T02:42:35.321Z",
       "version": 1
     }
   ],
   "metadata": {
     "version": "1.0.0",
     "dataStructure": "ProcessedContest",
-    "lastUpdated": "2026-12-09T10:26:16.230Z"
+    "lastUpdated": "2026-12-10T02:42:41.671Z"
   }
 }

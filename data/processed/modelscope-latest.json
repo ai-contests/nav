@@ -1,6 +1,6 @@
 {
   "platform": "modelscope",
-  "timestamp": "2026-12-10T02:42:41.668Z",
+  "timestamp": "2026-12-11T05:35:25.225Z",
   "contestCount": 10,
   "contests": [
     {
@@ -27,9 +27,38 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:35.317Z",
-      "scrapedAt": "2026-12-10T02:40:31.536Z",
-      "lastUpdated": "2026-12-10T02:42:35.317Z",
+      "processedAt": "2026-12-11T05:35:18.914Z",
+      "scrapedAt": "2026-12-11T05:33:14.272Z",
+      "lastUpdated": "2026-12-11T05:35:18.914Z",
+      "version": 1
+    },
+    {
+      "id": "c_956b9c6249e5",
+      "title": "12月19日，来云谷和AI碰个头！2026云谷·AI源点嘉年华即将开启",
+      "platform": "modelscope",
+      "url": "https://modelscope.cn/competition/456",
+      "imageUrl": "",
+      "description": "1场主旨论坛、7大生态论坛、80+生态展位，场景对接、灵感体验与AI音乐夜。从日到夜，在云谷遇见技术、生态，也遇见同路人。\n\n带着一个技术问题，和开发者聊聊；带着一个创业想法，找找同路的伙伴；也可以只带一颗好奇心，来逛一逛、试一试，看看AI又多了哪些新玩法。2026年12月19日，云谷·AI源点嘉年华将在杭州云谷中心开启！这场嘉年华以 “开源共生·乘见未来” 为主题，把前沿分享、技术共创、场景对接与社区生活装进同一天。我们邀请AI企业、开发者、创业者和技术爱好者，在云谷碰个头。始于开源的相遇，源于生态的共生。",
+      "summary": "1场主旨论坛、7大生态论坛、80+生态展位，场景对接、灵感体验与AI音乐夜。从日到夜，在云谷遇见技术、生态，也遇见同路人。\n\n带着一个技术问题，和开发者聊聊；带着一个创业想法，找找同路的伙伴；也可以只带一颗好奇心，来逛一逛、试一试，看看AI又多了哪些新玩法。2026年12月19日，云谷·AI源点嘉年华将在杭州云谷中心开启！这场嘉年华以 “开源共生·乘见未来” 为主题，把前沿分享、技术共创、场景对接...",
+      "contestType": "mixed",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-19T01:00:00.000Z",
+      "prize": "",
+      "tags": [
+        "ai"
+      ],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-11T05:35:18.916Z",
+      "scrapedAt": "2026-12-11T05:33:14.272Z",
+      "lastUpdated": "2026-12-11T05:35:18.916Z",
       "version": 1
     },
     {
@@ -56,9 +85,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:35.323Z",
-      "scrapedAt": "2026-12-10T02:40:31.537Z",
-      "lastUpdated": "2026-12-10T02:42:35.323Z",
+      "processedAt": "2026-12-11T05:35:18.955Z",
+      "scrapedAt": "2026-12-11T05:33:14.272Z",
+      "lastUpdated": "2026-12-11T05:35:18.955Z",
       "version": 1
     },
     {
@@ -85,9 +114,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:35.318Z",
-      "scrapedAt": "2026-12-10T02:40:31.537Z",
-      "lastUpdated": "2026-12-10T02:42:35.318Z",
+      "processedAt": "2026-12-11T05:35:20.005Z",
+      "scrapedAt": "2026-12-11T05:33:14.272Z",
+      "lastUpdated": "2026-12-11T05:35:20.005Z",
       "version": 1
     },
     {
@@ -96,7 +125,7 @@
       "platform": "modelscope",
       "url": "https://modelscope.cn/competition/454",
       "imageUrl": "",
-      "description": "✏️ 社区首个 AI 开源能力考试！在线测试提供选择题+Notebook 上机实践，动手部署 Qwen 模型完成文本分类任务。 🎁 赢取魔搭机器人手办（价值240元）、魔搭冲锋衣、记忆颈枕、万能支架等精美周边！\n\n✏️ 社区首个 AI 开源能力考试！在线测试提供选择题+Notebook 上机实践，和 Agent 一起部署 Qwen 模型完成文本分类任务。\n🎁  2 场线下考试，快来赢取精美魔搭周边！\n🏅 100 分：限量魔搭机器人手办（价值240元）或魔搭冲锋衣\n🥈 85 分及以上：魔搭记忆颈枕\n🥉 60 分及以上：魔搭万能支架📖 教材：魔搭紫皮书快来报名抢占考位~考场 1：魔搭开发者大会 Workshop 开放空间（12.12）考场 2：杭州 AI 开源生态大会（12.19，敬请期待）",
+      "description": "✏️ 社区首个 AI 开源能力考试！在线测试提供选择题+Notebook 上机实践，动手部署 Qwen 模型完成文本分类任务。 🎁 赢取魔搭机器人手办（价值240元）、魔搭冲锋衣、记忆颈枕、万能支架等精美周边！\n\n✏️ 社区首个 AI 开源能力考试！在线测试提供选择题+Notebook 上机实践，和 Agent 一起部署 Qwen 模型完成文本分类任务。\n🎁  2 场线下考试，快来赢取精美魔搭周边！\n🏅 100 分：限量魔搭机器人手办（价值240元）或魔搭冲锋衣\n🥈 85 分及以上：魔搭记忆颈枕\n🥉 60 分及以上：魔搭万能支架📖 教材：魔搭紫皮书快来报名抢占考位~考场 1：魔搭开发者大会 Workshop 开放空间（12.12）考场 2：2026云谷·AI源点嘉年华（12.19）",
       "summary": "✏️ 社区首个 AI 开源能力考试！在线测试提供选择题+Notebook 上机实践，动手部署 Qwen 模型完成文本分类任务。 🎁 赢取魔搭机器人手办（价值240元）、魔搭冲锋衣、记忆颈枕、万能支架等精美周边！\n\n✏️ 社区首个 AI 开源能力考试！在线测试提供选择题+Notebook 上机实践，和 Agent 一起部署 Qwen 模型完成文本分类任务。\n🎁  2 场线下考试，快来赢取精美魔搭...",
       "contestType": "mixed",
       "status": "active",
@@ -114,9 +143,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:35.356Z",
-      "scrapedAt": "2026-12-10T02:40:31.537Z",
-      "lastUpdated": "2026-12-10T02:42:35.356Z",
+      "processedAt": "2026-12-11T05:35:19.962Z",
+      "scrapedAt": "2026-12-11T05:33:14.272Z",
+      "lastUpdated": "2026-12-11T05:35:19.962Z",
       "version": 1
     },
     {
@@ -144,9 +173,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:36.388Z",
-      "scrapedAt": "2026-12-10T02:40:31.537Z",
-      "lastUpdated": "2026-12-10T02:42:36.388Z",
+      "processedAt": "2026-12-11T05:35:19.956Z",
+      "scrapedAt": "2026-12-11T05:33:14.273Z",
+      "lastUpdated": "2026-12-11T05:35:19.956Z",
       "version": 1
     },
     {
@@ -180,9 +209,9 @@
         "也可以调用高德开放平台能力开发 AI 应用。03｜丰厚奖励：积分、实物、奖金与荣誉完成不同阶段的挑战"
       ],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:36.383Z",
-      "scrapedAt": "2026-12-10T02:40:31.538Z",
-      "lastUpdated": "2026-12-10T02:42:36.383Z",
+      "processedAt": "2026-12-11T05:35:19.959Z",
+      "scrapedAt": "2026-12-11T05:33:14.273Z",
+      "lastUpdated": "2026-12-11T05:35:19.959Z",
       "version": 1
     },
     {
@@ -209,9 +238,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:36.393Z",
-      "scrapedAt": "2026-12-10T02:40:31.538Z",
-      "lastUpdated": "2026-12-10T02:42:36.393Z",
+      "processedAt": "2026-12-11T05:35:20.044Z",
+      "scrapedAt": "2026-12-11T05:33:14.273Z",
+      "lastUpdated": "2026-12-11T05:35:20.044Z",
       "version": 1
     },
     {
@@ -238,9 +267,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:36.414Z",
-      "scrapedAt": "2026-12-10T02:40:31.538Z",
-      "lastUpdated": "2026-12-10T02:42:36.414Z",
+      "processedAt": "2026-12-11T05:35:21.044Z",
+      "scrapedAt": "2026-12-11T05:33:14.273Z",
+      "lastUpdated": "2026-12-11T05:35:21.044Z",
       "version": 1
     },
     {
@@ -267,42 +296,15 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:36.452Z",
-      "scrapedAt": "2026-12-10T02:40:31.538Z",
-      "lastUpdated": "2026-12-10T02:42:36.452Z",
-      "version": 1
-    },
-    {
-      "id": "c_010bc965d662",
-      "title": "帮你构建能干活的Agent | 无影沙龙活动报名开启！",
-      "platform": "modelscope",
-      "url": "https://modelscope.cn/competition/446",
-      "imageUrl": "",
-      "description": "📢 如何让Agent从「会思考」走向「能干活」？ 这次无影线下交流活动，既聊技术，也有动手实践！\n\n📢 如何让Agent从「会思考」走向「能干活」？\n这次无影线下交流活动，既聊技术，也有动手实践！▸ Agent如何在云端运行？\n▸ 如何实现跨APP任务执行？\n▸ 如何将运行环境与上下文一起放入云端？\n▸ 如何快速集成、DIY自己的Agent？现场还有自由讨论、签到礼及幸运抽奖🎁📅 12月5日 14:00-17:00\n📍 杭州·阿里巴巴云谷园区 访客中心225\n👉 对Agent开发与应用感兴趣的小伙伴，扫描海报二维码报名，一起线下交流！",
-      "summary": "📢 如何让Agent从「会思考」走向「能干活」？ 这次无影线下交流活动，既聊技术，也有动手实践！\n\n📢 如何让Agent从「会思考」走向「能干活」？\n这次无影线下交流活动，既聊技术，也有动手实践！▸ Agent如何在云端运行？\n▸ 如何实现跨APP任务执行？\n▸ 如何将运行环境与上下文一起放入云端？\n▸ 如何快速集成、DIY自己的Agent？现场还有自由讨论、签到礼及幸运抽奖🎁📅 12月5...",
-      "contestType": "mixed",
-      "status": "ended",
-      "difficulty": "intermediate",
-      "deadline": "2026-12-05T04:00:00.000Z",
-      "prize": "",
-      "tags": [],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:37.449Z",
-      "scrapedAt": "2026-12-10T02:40:31.538Z",
-      "lastUpdated": "2026-12-10T02:42:37.449Z",
+      "processedAt": "2026-12-11T05:35:21.043Z",
+      "scrapedAt": "2026-12-11T05:33:14.273Z",
+      "lastUpdated": "2026-12-11T05:35:21.043Z",
       "version": 1
     }
   ],
   "metadata": {
     "version": "1.0.0",
     "dataStructure": "ProcessedContest",
-    "lastUpdated": "2026-12-10T02:42:41.668Z"
+    "lastUpdated": "2026-12-11T05:35:25.225Z"
   }
 }

@@ -1,8 +1,35 @@
 {
   "platform": "civitai",
-  "timestamp": "2026-12-10T02:42:41.671Z",
-  "contestCount": 5,
+  "timestamp": "2026-12-11T05:35:25.227Z",
+  "contestCount": 6,
   "contests": [
+    {
+      "id": "c_8ca076333599",
+      "title": "New Profile Pages: Make Yours Your Own",
+      "platform": "civitai",
+      "url": "https://civitai.com/events/3190",
+      "imageUrl": "",
+      "description": "Profiles have a brand new look, and it is live for everyone right now.",
+      "summary": "Profiles have a brand new look, and it is live for everyone right now....",
+      "contestType": "mixed",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-15T23:59:59.999Z",
+      "prize": "",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-11T05:35:17.855Z",
+      "scrapedAt": "2026-12-11T05:33:24.269Z",
+      "lastUpdated": "2026-12-11T05:35:17.855Z",
+      "version": 1
+    },
     {
       "id": "c_e85084a8b7bc",
       "title": "The Holiday Tree Farm is open",
@@ -25,9 +52,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:34.226Z",
-      "scrapedAt": "2026-12-10T02:40:43.939Z",
-      "lastUpdated": "2026-12-10T02:42:34.226Z",
+      "processedAt": "2026-12-11T05:35:17.862Z",
+      "scrapedAt": "2026-12-11T05:33:24.270Z",
+      "lastUpdated": "2026-12-11T05:35:17.862Z",
       "version": 1
     },
     {
@@ -52,9 +79,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:34.246Z",
-      "scrapedAt": "2026-12-10T02:40:43.940Z",
-      "lastUpdated": "2026-12-10T02:42:34.246Z",
+      "processedAt": "2026-12-11T05:35:17.856Z",
+      "scrapedAt": "2026-12-11T05:33:24.270Z",
+      "lastUpdated": "2026-12-11T05:35:17.856Z",
       "version": 1
     },
     {
@@ -79,9 +106,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:34.247Z",
-      "scrapedAt": "2026-12-10T02:40:43.940Z",
-      "lastUpdated": "2026-12-10T02:42:34.247Z",
+      "processedAt": "2026-12-11T05:35:17.898Z",
+      "scrapedAt": "2026-12-11T05:33:24.270Z",
+      "lastUpdated": "2026-12-11T05:35:17.898Z",
       "version": 1
     },
     {
@@ -108,9 +135,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:34.281Z",
-      "scrapedAt": "2026-12-10T02:40:43.940Z",
-      "lastUpdated": "2026-12-10T02:42:34.281Z",
+      "processedAt": "2026-12-11T05:35:18.906Z",
+      "scrapedAt": "2026-12-11T05:33:24.270Z",
+      "lastUpdated": "2026-12-11T05:35:18.906Z",
       "version": 1
     },
     {
@@ -134,15 +161,15 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:35.321Z",
-      "scrapedAt": "2026-12-10T02:40:43.940Z",
-      "lastUpdated": "2026-12-10T02:42:35.321Z",
+      "processedAt": "2026-12-11T05:35:18.910Z",
+      "scrapedAt": "2026-12-11T05:33:24.270Z",
+      "lastUpdated": "2026-12-11T05:35:18.910Z",
       "version": 1
     }
   ],
   "metadata": {
     "version": "1.0.0",
     "dataStructure": "ProcessedContest",
-    "lastUpdated": "2026-12-10T02:42:41.671Z"
+    "lastUpdated": "2026-12-11T05:35:25.227Z"
   }
 }

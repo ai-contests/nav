@@ -1,7 +1,7 @@
 {
   "platform": "all",
-  "timestamp": "2026-12-10T02:42:41.673Z",
-  "contestCount": 42,
+  "timestamp": "2026-12-11T05:35:25.230Z",
+  "contestCount": 43,
   "contests": [
     {
       "id": "c_8028e73d2ed6",
@@ -14,7 +14,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2100-11-01T02:41:37.581Z",
+      "deadline": "2100-11-01T05:34:22.703Z",
       "prize": "TBD",
       "tags": [
         "Benchmark Challenge: Running"
@@ -27,9 +27,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:32.352Z",
-      "scrapedAt": "2026-12-10T02:41:37.581Z",
-      "lastUpdated": "2026-12-10T02:42:32.352Z",
+      "processedAt": "2026-12-11T05:35:15.875Z",
+      "scrapedAt": "2026-12-11T05:34:22.703Z",
+      "lastUpdated": "2026-12-11T05:35:15.875Z",
       "version": 1
     },
     {
@@ -43,7 +43,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2030-08-15T02:41:37.582Z",
+      "deadline": "2030-08-15T05:34:22.703Z",
       "prize": "TBD",
       "tags": [],
       "aiTools": [
@@ -54,9 +54,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:33.187Z",
-      "scrapedAt": "2026-12-10T02:41:37.582Z",
-      "lastUpdated": "2026-12-10T02:42:33.187Z",
+      "processedAt": "2026-12-11T05:35:16.771Z",
+      "scrapedAt": "2026-12-11T05:34:22.703Z",
+      "lastUpdated": "2026-12-11T05:35:16.771Z",
       "version": 1
     },
     {
@@ -70,7 +70,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2045-09-01T02:41:37.582Z",
+      "deadline": "2045-09-01T05:34:22.703Z",
       "prize": "TBD",
       "tags": [],
       "aiTools": [
@@ -81,9 +81,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:33.192Z",
-      "scrapedAt": "2026-12-10T02:41:37.582Z",
-      "lastUpdated": "2026-12-10T02:42:33.192Z",
+      "processedAt": "2026-12-11T05:35:16.792Z",
+      "scrapedAt": "2026-12-11T05:34:22.703Z",
+      "lastUpdated": "2026-12-11T05:35:16.792Z",
       "version": 1
     },
     {
@@ -97,7 +97,7 @@
       "contestType": "text",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2030-12-31T02:41:37.583Z",
+      "deadline": "2030-12-31T05:34:22.703Z",
       "prize": "TBD",
       "tags": [
         "nlp",
@@ -111,9 +111,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:33.187Z",
-      "scrapedAt": "2026-12-10T02:41:37.583Z",
-      "lastUpdated": "2026-12-10T02:42:33.187Z",
+      "processedAt": "2026-12-11T05:35:16.800Z",
+      "scrapedAt": "2026-12-11T05:34:22.703Z",
+      "lastUpdated": "2026-12-11T05:35:16.800Z",
       "version": 1
     },
     {
@@ -127,7 +127,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2027-06-17T02:41:37.584Z",
+      "deadline": "2027-06-17T05:34:22.703Z",
       "prize": "TBD",
       "tags": [
         "#classroom"
@@ -140,9 +140,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:33.192Z",
-      "scrapedAt": "2026-12-10T02:41:37.584Z",
-      "lastUpdated": "2026-12-10T02:42:33.192Z",
+      "processedAt": "2026-12-11T05:35:16.801Z",
+      "scrapedAt": "2026-12-11T05:34:22.703Z",
+      "lastUpdated": "2026-12-11T05:35:16.801Z",
       "version": 1
     },
     {
@@ -168,9 +168,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:33.221Z",
-      "scrapedAt": "2026-12-10T02:41:37.584Z",
-      "lastUpdated": "2026-12-10T02:42:33.221Z",
+      "processedAt": "2026-12-11T05:35:16.839Z",
+      "scrapedAt": "2026-12-11T05:34:22.704Z",
+      "lastUpdated": "2026-12-11T05:35:16.839Z",
       "version": 1
     },
     {
@@ -194,9 +194,36 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:34.229Z",
-      "scrapedAt": "2026-12-10T02:41:37.585Z",
-      "lastUpdated": "2026-12-10T02:42:34.229Z",
+      "processedAt": "2026-12-11T05:35:17.849Z",
+      "scrapedAt": "2026-12-11T05:34:22.704Z",
+      "lastUpdated": "2026-12-11T05:35:17.849Z",
+      "version": 1
+    },
+    {
+      "id": "c_8ca076333599",
+      "title": "New Profile Pages: Make Yours Your Own",
+      "platform": "civitai",
+      "url": "https://civitai.com/events/3190",
+      "imageUrl": "",
+      "description": "Profiles have a brand new look, and it is live for everyone right now.",
+      "summary": "Profiles have a brand new look, and it is live for everyone right now....",
+      "contestType": "mixed",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-15T23:59:59.999Z",
+      "prize": "",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-11T05:35:17.855Z",
+      "scrapedAt": "2026-12-11T05:33:24.269Z",
+      "lastUpdated": "2026-12-11T05:35:17.855Z",
       "version": 1
     },
     {
@@ -221,9 +248,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:34.226Z",
-      "scrapedAt": "2026-12-10T02:40:43.939Z",
-      "lastUpdated": "2026-12-10T02:42:34.226Z",
+      "processedAt": "2026-12-11T05:35:17.862Z",
+      "scrapedAt": "2026-12-11T05:33:24.270Z",
+      "lastUpdated": "2026-12-11T05:35:17.862Z",
       "version": 1
     },
     {
@@ -248,9 +275,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:34.246Z",
-      "scrapedAt": "2026-12-10T02:40:43.940Z",
-      "lastUpdated": "2026-12-10T02:42:34.246Z",
+      "processedAt": "2026-12-11T05:35:17.856Z",
+      "scrapedAt": "2026-12-11T05:33:24.270Z",
+      "lastUpdated": "2026-12-11T05:35:17.856Z",
       "version": 1
     },
     {
@@ -275,9 +302,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:34.247Z",
-      "scrapedAt": "2026-12-10T02:40:43.940Z",
-      "lastUpdated": "2026-12-10T02:42:34.247Z",
+      "processedAt": "2026-12-11T05:35:17.898Z",
+      "scrapedAt": "2026-12-11T05:33:24.270Z",
+      "lastUpdated": "2026-12-11T05:35:17.898Z",
       "version": 1
     },
     {
@@ -304,9 +331,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:34.281Z",
-      "scrapedAt": "2026-12-10T02:40:43.940Z",
-      "lastUpdated": "2026-12-10T02:42:34.281Z",
+      "processedAt": "2026-12-11T05:35:18.906Z",
+      "scrapedAt": "2026-12-11T05:33:24.270Z",
+      "lastUpdated": "2026-12-11T05:35:18.906Z",
       "version": 1
     },
     {
@@ -330,9 +357,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:35.321Z",
-      "scrapedAt": "2026-12-10T02:40:43.940Z",
-      "lastUpdated": "2026-12-10T02:42:35.321Z",
+      "processedAt": "2026-12-11T05:35:18.910Z",
+      "scrapedAt": "2026-12-11T05:33:24.270Z",
+      "lastUpdated": "2026-12-11T05:35:18.910Z",
       "version": 1
     },
     {
@@ -359,9 +386,38 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:35.317Z",
-      "scrapedAt": "2026-12-10T02:40:31.536Z",
-      "lastUpdated": "2026-12-10T02:42:35.317Z",
+      "processedAt": "2026-12-11T05:35:18.914Z",
+      "scrapedAt": "2026-12-11T05:33:14.272Z",
+      "lastUpdated": "2026-12-11T05:35:18.914Z",
+      "version": 1
+    },
+    {
+      "id": "c_956b9c6249e5",
+      "title": "12月19日，来云谷和AI碰个头！2026云谷·AI源点嘉年华即将开启",
+      "platform": "modelscope",
+      "url": "https://modelscope.cn/competition/456",
+      "imageUrl": "",
+      "description": "1场主旨论坛、7大生态论坛、80+生态展位，场景对接、灵感体验与AI音乐夜。从日到夜，在云谷遇见技术、生态，也遇见同路人。\n\n带着一个技术问题，和开发者聊聊；带着一个创业想法，找找同路的伙伴；也可以只带一颗好奇心，来逛一逛、试一试，看看AI又多了哪些新玩法。2026年12月19日，云谷·AI源点嘉年华将在杭州云谷中心开启！这场嘉年华以 “开源共生·乘见未来” 为主题，把前沿分享、技术共创、场景对接与社区生活装进同一天。我们邀请AI企业、开发者、创业者和技术爱好者，在云谷碰个头。始于开源的相遇，源于生态的共生。",
+      "summary": "1场主旨论坛、7大生态论坛、80+生态展位，场景对接、灵感体验与AI音乐夜。从日到夜，在云谷遇见技术、生态，也遇见同路人。\n\n带着一个技术问题，和开发者聊聊；带着一个创业想法，找找同路的伙伴；也可以只带一颗好奇心，来逛一逛、试一试，看看AI又多了哪些新玩法。2026年12月19日，云谷·AI源点嘉年华将在杭州云谷中心开启！这场嘉年华以 “开源共生·乘见未来” 为主题，把前沿分享、技术共创、场景对接...",
+      "contestType": "mixed",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-19T01:00:00.000Z",
+      "prize": "",
+      "tags": [
+        "ai"
+      ],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-11T05:35:18.916Z",
+      "scrapedAt": "2026-12-11T05:33:14.272Z",
+      "lastUpdated": "2026-12-11T05:35:18.916Z",
       "version": 1
     },
     {
@@ -388,9 +444,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:35.323Z",
-      "scrapedAt": "2026-12-10T02:40:31.537Z",
-      "lastUpdated": "2026-12-10T02:42:35.323Z",
+      "processedAt": "2026-12-11T05:35:18.955Z",
+      "scrapedAt": "2026-12-11T05:33:14.272Z",
+      "lastUpdated": "2026-12-11T05:35:18.955Z",
       "version": 1
     },
     {
@@ -417,9 +473,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:35.318Z",
-      "scrapedAt": "2026-12-10T02:40:31.537Z",
-      "lastUpdated": "2026-12-10T02:42:35.318Z",
+      "processedAt": "2026-12-11T05:35:20.005Z",
+      "scrapedAt": "2026-12-11T05:33:14.272Z",
+      "lastUpdated": "2026-12-11T05:35:20.005Z",
       "version": 1
     },
     {
@@ -428,7 +484,7 @@
       "platform": "modelscope",
       "url": "https://modelscope.cn/competition/454",
       "imageUrl": "",
-      "description": "✏️ 社区首个 AI 开源能力考试！在线测试提供选择题+Notebook 上机实践，动手部署 Qwen 模型完成文本分类任务。 🎁 赢取魔搭机器人手办（价值240元）、魔搭冲锋衣、记忆颈枕、万能支架等精美周边！\n\n✏️ 社区首个 AI 开源能力考试！在线测试提供选择题+Notebook 上机实践，和 Agent 一起部署 Qwen 模型完成文本分类任务。\n🎁  2 场线下考试，快来赢取精美魔搭周边！\n🏅 100 分：限量魔搭机器人手办（价值240元）或魔搭冲锋衣\n🥈 85 分及以上：魔搭记忆颈枕\n🥉 60 分及以上：魔搭万能支架📖 教材：魔搭紫皮书快来报名抢占考位~考场 1：魔搭开发者大会 Workshop 开放空间（12.12）考场 2：杭州 AI 开源生态大会（12.19，敬请期待）",
+      "description": "✏️ 社区首个 AI 开源能力考试！在线测试提供选择题+Notebook 上机实践，动手部署 Qwen 模型完成文本分类任务。 🎁 赢取魔搭机器人手办（价值240元）、魔搭冲锋衣、记忆颈枕、万能支架等精美周边！\n\n✏️ 社区首个 AI 开源能力考试！在线测试提供选择题+Notebook 上机实践，和 Agent 一起部署 Qwen 模型完成文本分类任务。\n🎁  2 场线下考试，快来赢取精美魔搭周边！\n🏅 100 分：限量魔搭机器人手办（价值240元）或魔搭冲锋衣\n🥈 85 分及以上：魔搭记忆颈枕\n🥉 60 分及以上：魔搭万能支架📖 教材：魔搭紫皮书快来报名抢占考位~考场 1：魔搭开发者大会 Workshop 开放空间（12.12）考场 2：2026云谷·AI源点嘉年华（12.19）",
       "summary": "✏️ 社区首个 AI 开源能力考试！在线测试提供选择题+Notebook 上机实践，动手部署 Qwen 模型完成文本分类任务。 🎁 赢取魔搭机器人手办（价值240元）、魔搭冲锋衣、记忆颈枕、万能支架等精美周边！\n\n✏️ 社区首个 AI 开源能力考试！在线测试提供选择题+Notebook 上机实践，和 Agent 一起部署 Qwen 模型完成文本分类任务。\n🎁  2 场线下考试，快来赢取精美魔搭...",
       "contestType": "mixed",
       "status": "active",
@@ -446,9 +502,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:35.356Z",
-      "scrapedAt": "2026-12-10T02:40:31.537Z",
-      "lastUpdated": "2026-12-10T02:42:35.356Z",
+      "processedAt": "2026-12-11T05:35:19.962Z",
+      "scrapedAt": "2026-12-11T05:33:14.272Z",
+      "lastUpdated": "2026-12-11T05:35:19.962Z",
       "version": 1
     },
     {
@@ -476,9 +532,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:36.388Z",
-      "scrapedAt": "2026-12-10T02:40:31.537Z",
-      "lastUpdated": "2026-12-10T02:42:36.388Z",
+      "processedAt": "2026-12-11T05:35:19.956Z",
+      "scrapedAt": "2026-12-11T05:33:14.273Z",
+      "lastUpdated": "2026-12-11T05:35:19.956Z",
       "version": 1
     },
     {
@@ -512,9 +568,9 @@
         "也可以调用高德开放平台能力开发 AI 应用。03｜丰厚奖励：积分、实物、奖金与荣誉完成不同阶段的挑战"
       ],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:36.383Z",
-      "scrapedAt": "2026-12-10T02:40:31.538Z",
-      "lastUpdated": "2026-12-10T02:42:36.383Z",
+      "processedAt": "2026-12-11T05:35:19.959Z",
+      "scrapedAt": "2026-12-11T05:33:14.273Z",
+      "lastUpdated": "2026-12-11T05:35:19.959Z",
       "version": 1
     },
     {
@@ -541,9 +597,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:36.393Z",
-      "scrapedAt": "2026-12-10T02:40:31.538Z",
-      "lastUpdated": "2026-12-10T02:42:36.393Z",
+      "processedAt": "2026-12-11T05:35:20.044Z",
+      "scrapedAt": "2026-12-11T05:33:14.273Z",
+      "lastUpdated": "2026-12-11T05:35:20.044Z",
       "version": 1
     },
     {
@@ -570,9 +626,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:36.414Z",
-      "scrapedAt": "2026-12-10T02:40:31.538Z",
-      "lastUpdated": "2026-12-10T02:42:36.414Z",
+      "processedAt": "2026-12-11T05:35:21.044Z",
+      "scrapedAt": "2026-12-11T05:33:14.273Z",
+      "lastUpdated": "2026-12-11T05:35:21.044Z",
       "version": 1
     },
     {
@@ -599,36 +655,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:36.452Z",
-      "scrapedAt": "2026-12-10T02:40:31.538Z",
-      "lastUpdated": "2026-12-10T02:42:36.452Z",
-      "version": 1
-    },
-    {
-      "id": "c_010bc965d662",
-      "title": "帮你构建能干活的Agent | 无影沙龙活动报名开启！",
-      "platform": "modelscope",
-      "url": "https://modelscope.cn/competition/446",
-      "imageUrl": "",
-      "description": "📢 如何让Agent从「会思考」走向「能干活」？ 这次无影线下交流活动，既聊技术，也有动手实践！\n\n📢 如何让Agent从「会思考」走向「能干活」？\n这次无影线下交流活动，既聊技术，也有动手实践！▸ Agent如何在云端运行？\n▸ 如何实现跨APP任务执行？\n▸ 如何将运行环境与上下文一起放入云端？\n▸ 如何快速集成、DIY自己的Agent？现场还有自由讨论、签到礼及幸运抽奖🎁📅 12月5日 14:00-17:00\n📍 杭州·阿里巴巴云谷园区 访客中心225\n👉 对Agent开发与应用感兴趣的小伙伴，扫描海报二维码报名，一起线下交流！",
-      "summary": "📢 如何让Agent从「会思考」走向「能干活」？ 这次无影线下交流活动，既聊技术，也有动手实践！\n\n📢 如何让Agent从「会思考」走向「能干活」？\n这次无影线下交流活动，既聊技术，也有动手实践！▸ Agent如何在云端运行？\n▸ 如何实现跨APP任务执行？\n▸ 如何将运行环境与上下文一起放入云端？\n▸ 如何快速集成、DIY自己的Agent？现场还有自由讨论、签到礼及幸运抽奖🎁📅 12月5...",
-      "contestType": "mixed",
-      "status": "ended",
-      "difficulty": "intermediate",
-      "deadline": "2026-12-05T04:00:00.000Z",
-      "prize": "",
-      "tags": [],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:37.449Z",
-      "scrapedAt": "2026-12-10T02:40:31.538Z",
-      "lastUpdated": "2026-12-10T02:42:37.449Z",
+      "processedAt": "2026-12-11T05:35:21.043Z",
+      "scrapedAt": "2026-12-11T05:33:14.273Z",
+      "lastUpdated": "2026-12-11T05:35:21.043Z",
       "version": 1
     },
     {
@@ -654,36 +683,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:37.461Z",
-      "scrapedAt": "2026-12-10T02:41:41.660Z",
-      "lastUpdated": "2026-12-10T02:42:37.461Z",
-      "version": 1
-    },
-    {
-      "id": "c_ec57e05c789f",
-      "title": "BENIN Fongbe Tonal ASR Challenge",
-      "platform": "zindi",
-      "url": "https://zindi.africa/competitions/frugal-tonal-asr-challenge-for-fongbe",
-      "imageUrl": "",
-      "description": "",
-      "summary": "undefined...",
-      "contestType": "mixed",
-      "status": "active",
-      "difficulty": "intermediate",
-      "deadline": "2026-12-14T02:41:41.660Z",
-      "prize": "$5 000 USD",
-      "tags": [],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:37.468Z",
-      "scrapedAt": "2026-12-10T02:41:41.660Z",
-      "lastUpdated": "2026-12-10T02:42:37.468Z",
+      "processedAt": "2026-12-11T05:35:21.050Z",
+      "scrapedAt": "2026-12-11T05:34:26.565Z",
+      "lastUpdated": "2026-12-11T05:35:21.050Z",
       "version": 1
     },
     {
@@ -697,7 +699,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2026-12-14T02:41:41.661Z",
+      "deadline": "2026-12-14T05:34:26.566Z",
       "prize": "$5 000 USD",
       "tags": [],
       "aiTools": [
@@ -708,36 +710,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:37.462Z",
-      "scrapedAt": "2026-12-10T02:41:41.661Z",
-      "lastUpdated": "2026-12-10T02:42:37.462Z",
-      "version": 1
-    },
-    {
-      "id": "c_29bea1ff060c",
-      "title": "HOTOSM African Highway Segmentation Challenge",
-      "platform": "zindi",
-      "url": "https://zindi.africa/competitions/hotosm-african-highway-segmentation",
-      "imageUrl": "",
-      "description": "",
-      "summary": "undefined...",
-      "contestType": "mixed",
-      "status": "active",
-      "difficulty": "intermediate",
-      "deadline": "2026-12-14T02:41:41.661Z",
-      "prize": "$2 500 USD",
-      "tags": [],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:37.515Z",
-      "scrapedAt": "2026-12-10T02:41:41.661Z",
-      "lastUpdated": "2026-12-10T02:42:37.515Z",
+      "processedAt": "2026-12-11T05:35:21.048Z",
+      "scrapedAt": "2026-12-11T05:34:26.566Z",
+      "lastUpdated": "2026-12-11T05:35:21.048Z",
       "version": 1
     },
     {
@@ -751,7 +726,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2026-12-14T02:41:41.661Z",
+      "deadline": "2026-12-14T05:34:26.566Z",
       "prize": "$5 000 USD",
       "tags": [],
       "aiTools": [
@@ -762,9 +737,63 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:38.515Z",
-      "scrapedAt": "2026-12-10T02:41:41.661Z",
-      "lastUpdated": "2026-12-10T02:42:38.515Z",
+      "processedAt": "2026-12-11T05:35:21.083Z",
+      "scrapedAt": "2026-12-11T05:34:26.566Z",
+      "lastUpdated": "2026-12-11T05:35:21.083Z",
+      "version": 1
+    },
+    {
+      "id": "c_ec57e05c789f",
+      "title": "BENIN Fongbe Tonal ASR Challenge",
+      "platform": "zindi",
+      "url": "https://zindi.africa/competitions/frugal-tonal-asr-challenge-for-fongbe",
+      "imageUrl": "",
+      "description": "",
+      "summary": "undefined...",
+      "contestType": "mixed",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-14T05:34:26.566Z",
+      "prize": "$5 000 USD",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-11T05:35:22.091Z",
+      "scrapedAt": "2026-12-11T05:34:26.567Z",
+      "lastUpdated": "2026-12-11T05:35:22.091Z",
+      "version": 1
+    },
+    {
+      "id": "c_29bea1ff060c",
+      "title": "HOTOSM African Highway Segmentation Challenge",
+      "platform": "zindi",
+      "url": "https://zindi.africa/competitions/hotosm-african-highway-segmentation",
+      "imageUrl": "",
+      "description": "",
+      "summary": "undefined...",
+      "contestType": "mixed",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-14T05:34:26.567Z",
+      "prize": "$2 500 USD",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-11T05:35:22.093Z",
+      "scrapedAt": "2026-12-11T05:34:26.567Z",
+      "lastUpdated": "2026-12-11T05:35:22.093Z",
       "version": 1
     },
     {
@@ -778,7 +807,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2026-12-14T02:41:41.661Z",
+      "deadline": "2026-12-14T05:34:26.567Z",
       "prize": "$40 000 USD",
       "tags": [
         "ai"
@@ -791,9 +820,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:38.518Z",
-      "scrapedAt": "2026-12-10T02:41:41.661Z",
-      "lastUpdated": "2026-12-10T02:42:38.518Z",
+      "processedAt": "2026-12-11T05:35:22.092Z",
+      "scrapedAt": "2026-12-11T05:34:26.567Z",
+      "lastUpdated": "2026-12-11T05:35:22.092Z",
       "version": 1
     },
     {
@@ -817,9 +846,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:38.516Z",
-      "scrapedAt": "2026-12-10T02:41:41.661Z",
-      "lastUpdated": "2026-12-10T02:42:38.516Z",
+      "processedAt": "2026-12-11T05:35:22.094Z",
+      "scrapedAt": "2026-12-11T05:34:26.567Z",
+      "lastUpdated": "2026-12-11T05:35:22.094Z",
       "version": 1
     },
     {
@@ -845,9 +874,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:38.530Z",
-      "scrapedAt": "2026-12-10T02:41:41.662Z",
-      "lastUpdated": "2026-12-10T02:42:38.530Z",
+      "processedAt": "2026-12-11T05:35:22.128Z",
+      "scrapedAt": "2026-12-11T05:34:26.567Z",
+      "lastUpdated": "2026-12-11T05:35:22.128Z",
       "version": 1
     },
     {
@@ -871,9 +900,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:38.566Z",
-      "scrapedAt": "2026-12-10T02:41:41.662Z",
-      "lastUpdated": "2026-12-10T02:42:38.566Z",
+      "processedAt": "2026-12-11T05:35:23.132Z",
+      "scrapedAt": "2026-12-11T05:34:26.567Z",
+      "lastUpdated": "2026-12-11T05:35:23.132Z",
       "version": 1
     },
     {
@@ -897,9 +926,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:39.568Z",
-      "scrapedAt": "2026-12-10T02:41:41.662Z",
-      "lastUpdated": "2026-12-10T02:42:39.568Z",
+      "processedAt": "2026-12-11T05:35:23.130Z",
+      "scrapedAt": "2026-12-11T05:34:26.567Z",
+      "lastUpdated": "2026-12-11T05:35:23.130Z",
       "version": 1
     },
     {
@@ -923,9 +952,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:39.574Z",
-      "scrapedAt": "2026-12-10T02:41:41.662Z",
-      "lastUpdated": "2026-12-10T02:42:39.574Z",
+      "processedAt": "2026-12-11T05:35:23.154Z",
+      "scrapedAt": "2026-12-11T05:34:26.567Z",
+      "lastUpdated": "2026-12-11T05:35:23.154Z",
       "version": 1
     },
     {
@@ -949,9 +978,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:39.573Z",
-      "scrapedAt": "2026-12-10T02:41:41.662Z",
-      "lastUpdated": "2026-12-10T02:42:39.573Z",
+      "processedAt": "2026-12-11T05:35:23.151Z",
+      "scrapedAt": "2026-12-11T05:34:26.567Z",
+      "lastUpdated": "2026-12-11T05:35:23.151Z",
       "version": 1
     },
     {
@@ -975,9 +1004,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:39.594Z",
-      "scrapedAt": "2026-12-10T02:41:41.663Z",
-      "lastUpdated": "2026-12-10T02:42:39.594Z",
+      "processedAt": "2026-12-11T05:35:23.194Z",
+      "scrapedAt": "2026-12-11T05:34:26.567Z",
+      "lastUpdated": "2026-12-11T05:35:23.194Z",
       "version": 1
     },
     {
@@ -1001,9 +1030,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:39.624Z",
-      "scrapedAt": "2026-12-10T02:41:41.663Z",
-      "lastUpdated": "2026-12-10T02:42:39.624Z",
+      "processedAt": "2026-12-11T05:35:24.187Z",
+      "scrapedAt": "2026-12-11T05:34:26.567Z",
+      "lastUpdated": "2026-12-11T05:35:24.187Z",
       "version": 1
     },
     {
@@ -1027,9 +1056,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:40.627Z",
-      "scrapedAt": "2026-12-10T02:41:41.663Z",
-      "lastUpdated": "2026-12-10T02:42:40.627Z",
+      "processedAt": "2026-12-11T05:35:24.187Z",
+      "scrapedAt": "2026-12-11T05:34:26.568Z",
+      "lastUpdated": "2026-12-11T05:35:24.187Z",
       "version": 1
     },
     {
@@ -1054,9 +1083,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:40.630Z",
-      "scrapedAt": "2026-12-10T02:41:41.663Z",
-      "lastUpdated": "2026-12-10T02:42:40.630Z",
+      "processedAt": "2026-12-11T05:35:24.189Z",
+      "scrapedAt": "2026-12-11T05:34:26.568Z",
+      "lastUpdated": "2026-12-11T05:35:24.189Z",
       "version": 1
     },
     {
@@ -1080,9 +1109,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:40.636Z",
-      "scrapedAt": "2026-12-10T02:41:41.663Z",
-      "lastUpdated": "2026-12-10T02:42:40.636Z",
+      "processedAt": "2026-12-11T05:35:24.188Z",
+      "scrapedAt": "2026-12-11T05:34:26.568Z",
+      "lastUpdated": "2026-12-11T05:35:24.188Z",
       "version": 1
     },
     {
@@ -1106,9 +1135,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:40.631Z",
-      "scrapedAt": "2026-12-10T02:41:41.664Z",
-      "lastUpdated": "2026-12-10T02:42:40.631Z",
+      "processedAt": "2026-12-11T05:35:24.237Z",
+      "scrapedAt": "2026-12-11T05:34:26.568Z",
+      "lastUpdated": "2026-12-11T05:35:24.237Z",
       "version": 1
     },
     {
@@ -1132,9 +1161,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:40.666Z",
-      "scrapedAt": "2026-12-10T02:41:41.664Z",
-      "lastUpdated": "2026-12-10T02:42:40.666Z",
+      "processedAt": "2026-12-11T05:35:25.225Z",
+      "scrapedAt": "2026-12-11T05:34:26.568Z",
+      "lastUpdated": "2026-12-11T05:35:25.225Z",
       "version": 1
     },
     {
@@ -1158,15 +1187,15 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-10T02:42:41.667Z",
-      "scrapedAt": "2026-12-10T02:41:41.666Z",
-      "lastUpdated": "2026-12-10T02:42:41.667Z",
+      "processedAt": "2026-12-11T05:35:25.221Z",
+      "scrapedAt": "2026-12-11T05:34:26.568Z",
+      "lastUpdated": "2026-12-11T05:35:25.221Z",
       "version": 1
     }
   ],
   "metadata": {
     "version": "1.0.0",
     "dataStructure": "ProcessedContest",
-    "lastUpdated": "2026-12-10T02:42:41.673Z"
+    "lastUpdated": "2026-12-11T05:35:25.230Z"
   }
 }

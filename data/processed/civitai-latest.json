@@ -1,6 +1,6 @@
 {
   "platform": "civitai",
-  "timestamp": "2026-12-11T05:35:25.227Z",
+  "timestamp": "2026-12-12T05:32:35.324Z",
   "contestCount": 6,
   "contests": [
     {
@@ -25,9 +25,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-11T05:35:17.855Z",
-      "scrapedAt": "2026-12-11T05:33:24.269Z",
-      "lastUpdated": "2026-12-11T05:35:17.855Z",
+      "processedAt": "2026-12-12T05:32:28.106Z",
+      "scrapedAt": "2026-12-12T05:30:22.679Z",
+      "lastUpdated": "2026-12-12T05:32:28.106Z",
       "version": 1
     },
     {
@@ -52,9 +52,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-11T05:35:17.862Z",
-      "scrapedAt": "2026-12-11T05:33:24.270Z",
-      "lastUpdated": "2026-12-11T05:35:17.862Z",
+      "processedAt": "2026-12-12T05:32:28.110Z",
+      "scrapedAt": "2026-12-12T05:30:22.679Z",
+      "lastUpdated": "2026-12-12T05:32:28.110Z",
       "version": 1
     },
     {
@@ -79,9 +79,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-11T05:35:17.856Z",
-      "scrapedAt": "2026-12-11T05:33:24.270Z",
-      "lastUpdated": "2026-12-11T05:35:17.856Z",
+      "processedAt": "2026-12-12T05:32:28.107Z",
+      "scrapedAt": "2026-12-12T05:30:22.679Z",
+      "lastUpdated": "2026-12-12T05:32:28.107Z",
       "version": 1
     },
     {
@@ -106,9 +106,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-11T05:35:17.898Z",
-      "scrapedAt": "2026-12-11T05:33:24.270Z",
-      "lastUpdated": "2026-12-11T05:35:17.898Z",
+      "processedAt": "2026-12-12T05:32:28.127Z",
+      "scrapedAt": "2026-12-12T05:30:22.679Z",
+      "lastUpdated": "2026-12-12T05:32:28.127Z",
       "version": 1
     },
     {
@@ -117,16 +117,14 @@
       "platform": "civitai",
       "url": "https://civitai.com/events/2898",
       "imageUrl": "",
-      "description": "Four FIBO 2.0 edit Crucibles over two and a half weeks, sponsored by Bria, with 750,000 Buzz up for grabs in each. Everyone starts from the same famous pictures, and the community judges. Round 3, 80s Mall Portrait, is open now.",
-      "summary": "Four FIBO 2.0 edit Crucibles over two and a half weeks, sponsored by Bria, with 750,000 Buzz up for grabs in each. Everyone starts from the same famous pictures, and the community judges. Round 3, 80s...",
+      "description": "Four FIBO 2.0 edit Crucibles over two and a half weeks, sponsored by Bria, with 750,000 Buzz up for grabs in each. Everyone starts from the same famous pictures, and the community judges. The final round, Then & Now, is open now.",
+      "summary": "Four FIBO 2.0 edit Crucibles over two and a half weeks, sponsored by Bria, with 750,000 Buzz up for grabs in each. Everyone starts from the same famous pictures, and the community judges. The final ro...",
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
       "deadline": "2026-12-18T00:12:00.000Z",
-      "prize": "3",
-      "tags": [
-        "ai"
-      ],
+      "prize": "Enter the Final Round",
+      "tags": [],
       "aiTools": [
         "Python",
         "Jupyter",
@@ -135,9 +133,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-11T05:35:18.906Z",
-      "scrapedAt": "2026-12-11T05:33:24.270Z",
-      "lastUpdated": "2026-12-11T05:35:18.906Z",
+      "processedAt": "2026-12-12T05:32:29.153Z",
+      "scrapedAt": "2026-12-12T05:30:22.679Z",
+      "lastUpdated": "2026-12-12T05:32:29.153Z",
       "version": 1
     },
     {
@@ -161,15 +159,15 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-11T05:35:18.910Z",
-      "scrapedAt": "2026-12-11T05:33:24.270Z",
-      "lastUpdated": "2026-12-11T05:35:18.910Z",
+      "processedAt": "2026-12-12T05:32:29.139Z",
+      "scrapedAt": "2026-12-12T05:30:22.679Z",
+      "lastUpdated": "2026-12-12T05:32:29.139Z",
       "version": 1
     }
   ],
   "metadata": {
     "version": "1.0.0",
     "dataStructure": "ProcessedContest",
-    "lastUpdated": "2026-12-11T05:35:25.227Z"
+    "lastUpdated": "2026-12-12T05:32:35.324Z"
   }
 }

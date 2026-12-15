@@ -1,6 +1,6 @@
 {
   "platform": "modelscope",
-  "timestamp": "2026-12-14T03:35:36.557Z",
+  "timestamp": "2026-12-15T09:49:22.578Z",
   "contestCount": 10,
   "contests": [
     {
@@ -9,13 +9,13 @@
       "platform": "modelscope",
       "url": "https://modelscope.cn/competition/455",
       "imageUrl": "",
-      "description": "魔搭 AI 公开赛 2027 联合 DCAI@PKU、Google LiteRT、HKUDS、LlamaFactory、OpenBMB、SGLang、Simplex AI、vLLM、他山科学智能社区等一线开源社区与实验室，把他们正在推进的真实课题直接带到赛场。三个月时间，你将与核心 Maintainer 和课题负责人并肩，在真实负载与严格复现标准下，交出一份能真正跑在开源世界里的独立作品。 参赛要求：1–3 人组队。如需组队，请先报名后-点击【查看活动详情】-点击【我的队伍/成绩】进行组队。 不止于使用。来魔搭 AI 公开赛，去贡献，去引领。",
+      "description": "魔搭 AI 公开赛 2027 联合 DCAI@PKU、Google LiteRT、HKUDS、LlamaFactory、OpenBMB、SGLang、Simplex AI、vLLM、他山科学智能社区等一线开源社区与实验室，把他们正在推进的真实课题直接带到赛场。三个月时间，你将与核心 Maintainer 和课题负责人并肩，在真实负载与严格复现标准下，交出一份能真正跑在开源世界里的独立作品。 参赛要求：1–3 人组队。如需组队，请先报名后-点击【查看活动详情】-点击【我的队伍/成绩】进行组队。 不止于使用。来魔搭 AI 公开赛，去贡献，去引领。\n\n赛事官网：https://modelscope.cn/active/AIHT2027今天，魔搭 AI 公开赛 2027（AI Hackathon Tour 2027）正式启动！在正式揭开今年 8 大前沿方向与首批硬核课题之前，我们想先回头看一眼去年点燃的那束光。去年的 AI Hackathon Tour，清华大学、北京大学、复旦大学、浙江大学、上海交通大学等 11 所高校，以星星之火之势，在各自的校园里先后发起了线下的 Hackathon。在实验室的深夜灯光里、在阶梯教室的键盘敲击声中、在路演台前的思想交锋里，原本散落在不同院系与角落里的青年开发者走到了一起——校园里的开源力量，就这样被真实地唤醒、凝聚、生长出来。而站在 2026 年末回望这一年，AI 世界又往前狂奔了一大步。今天，调用一个大模型 API、在半小时内拼出一个能跑通的 Demo，已经变得前所未有地容易。也正因如此，我们忍不住在筹备新一届赛事时反问自己一个更本质的问题：当“使用 AI”不再稀缺，一场真正值得青年开发者投入三个月的比赛，应该把大家带往哪里？我们的答案，写在了今年赛事最醒目的位置上——Go Deep Into Open Source. Ship What Matters.与一线开源维护者并肩，把社区关键挑战的解法，真正写进 AI 开源生态。 （12 月 12 日，魔搭社区产品与技术负责人陈颖达在魔搭开发者大会上宣布魔搭 AI 公开赛 2027 正式启动。）一、比赛会落幕，但你的作品会生长在开源世界里很多黑客松的热血，止步于颁奖典礼的掌声。路演结束，PPT 归档，代码仓库停更在提交前的最后一个 commit。魔搭 AI 公开赛 2027，想做一件反其道而行之的事。今天，调用模型已经足够容易。真正难、也真正值得的，是走进系统、算法与代码深处，解决开源社区当下最关键的技术挑战。我们联合 DCAI@PKU、Google LiteRT、HKUDS、LlamaFactory、OpenBMB、PyTRIO、SGLang、Simplex AI、他山科学智能社区、vLLM 等一线开源社区与顶尖实验室，直接把他们当下正在攻坚、最渴望被突破的真实课题搬上赛场：不是单打独斗的闭门造车，而是三个月里与一线开源社区的核心 Maintainer 和课题负责人并肩，在真实负载与严格复现标准下，走完从拆解瓶颈、工程实现到实测验证的全过程；不是赛后即焚的一次性 Demo，而是同步开源到魔搭社区与 GitHub、可运行、可复现、赛后仍会被同行持续使用、复用与演进的独立开源代表作；不止于做一个模型的使用者，而是真正推开开源世界的大门，从社区的参与者，成长为推动 AI 前行的贡献者与引领者。为了托举每一份硬核的开源探索，魔搭社区也携手 AMD、平头哥、Qoder 及 真格基金 ZhenFund 等伙伴，准备了从算力 Token 到奖金与创投直通的全方位支持：二、八大前沿方向：直抵 AI 开源最前线的真实挑战翻开本届赛事的赛题矩阵，八大前沿方向完整勾勒出了当下 AI 开源技术演进最核心的战线——首批重磅课题现已全部上线开放报名，更多前沿课题也将持续更新。每一道题背后，都站着深耕一线的开源项目 Maintainer 与顶尖科研导师。方向一 & 方向二：深入异构算力底座与 Post-training 前线在异构硬件上把 OpenKDA 的算子生成、验证与调优迁移至 AMD（Strix Halo / R9700），实测端到端加速；在 Post-training 战线上，从稀疏注意力与动态缓存、SpecForge 投机解码蒸馏、Agentic RL 轻量化训推协同、基于 Qwen4-35B-A3B 训练网站代码生成模型，到直击强化学习后训练痛点的 vLLM × verl「训推零误差（0 Mismatch）」推理优化与验证框架、以及告别分钟级冷启动的 vLLM 秒级自愈与极速热切换引擎——这两大方向，直面大模型时代最硬核的系统底层与后训练挑战。方向三 & 方向四：重塑推理经济性，探索递归自我改进（RSI）当多轮 Agent 与长序列推理成为常态，KV Cache 编排与显存成本直接决定了 AI 能否真正用得起、跑得动：方向三 · 推理经济性 集结了 SGLang KV Orchestrator 会话感知编排、Agentic 负载 Trace 集与离线仿真器、DiffSynth-Studio 计算资源优化，以及由 Mooncake 与 vLLM 维护者联合带来的 分布式多级 KV Cache 池与高保真 vLLM Simulator 推理成本优化；而在 方向四 · 递归自我改进（RSI） 上，探索版图已横跨工程物理长链推理、开放世界历史隔离时点股票专家 Agent、长程通用任务与游戏 Agent，以及全新加入的 AIGC 视频制作任务递归自我改进。方向五 & 方向六：从个人智能体，到仰望星空与数学证明一边是触手可及的未来：在低并发本地模型下处理多源高频异步信号的 Personal Agent，以及兼顾速度与精度的桌面/浏览器混合执行引擎；另一边则是人类探索未知的浪漫前沿 AI for Science——分析太阳磁场观测时序预测太阳耀斑爆发机理、在有限望远镜机时下筛选系外行星与休眠黑洞候选体，以及让开源小模型学会用 Lean 4 形式化证明攻克数学高难题。方向七 & 方向八：决战端侧 AI（Edge AI），夯实大模型数据基建让强大模型真正走进每个人的本地设备，是下一阶段 AI 普惠的关键一役：方向七 · 端侧 AI（Edge AI） 由 Google LiteRT / AI Edge 核心 Tech Lead 团队与 面壁智能 多模态 Infra 负责人联合带队，覆盖 LiteRT 低比特量化与异构加速引擎、AI 桌面多 Agent 并发推理与端云协同，以及端侧 MoE 专家流式推理软硬协同优化；而 方向八 · 大模型数据 也已正式揭晓首道重磅课题——由北京大学 DCAI@PKU 负责人、OpenDCAI 社区 Maintainer 张文涛带队，打造 构建 Agent 长程推理数据的开源工具，将真实科研或工业工作空间转化为可重置的 Agent 任务，沉淀高质量训练数据与评测基准。三、不问出身，只用可复现的结果和代码说话在开源世界里，从来只有一种通行证——你的代码能不能跑起来，你的实验能不能被复现，你的解法有没有真正推动问题向前一步。魔搭 AI 公开赛 2027 面向全球高校与科研院所学生、初创团队、一线工程师及独立开发者开放，不限学历、资历与所在机构：1–3 人成队，人人皆核心：既欢迎孤勇者 1 人独立出战，也鼓励 2–3 人精锐小队协同；双向开源，经得起检视：作品须同步发布至魔搭社区与 GitHub 互附链接；3 个月完整开源旅程：从立项破冰、与 Mentor 深度碰撞，到 3 月上旬统一交付、八大方向各课题评审与总决赛同场答辩，走完一段足够扎实、也足够难忘的开源创造之旅。四、与一线开源同行者并肩，也期待更多“出题人”加入一场真正有生命力的开源公开赛，离不开整个生态的托举。感谢以下联合发起社区与实验室、算力伙伴、投资机构，以及 合作社区与魔搭社区携手同行：同时，面向一线开源项目维护者的「开放课题征集」仍在火热进行中（截至 2026 年 12 月 20 日 18:00）。好的赛题，决定了最终开源作品的高度。如果你是一线开源项目的发起人或核心维护者，手头正有一个边界清晰、值得用 1–2 个月跑出阶段性独立开源成果的关键挑战，欢迎加入联合出题阵营，把你最关心的问题带给全球青年开发者：写在最后：去贡献，去引领开源的世界之所以迷人，是因为它永远向那些愿意动手改变现状的人敞开。无论你是想挑战异构算子与端侧加速极限的系统极客，是想探索 RSI 与 Personal Agent 边界的前沿探索者，是想用 AI 叩问太阳耀斑与数学定理的跨界青年。魔搭 AI 公开赛 2027的大门，已经为你打开。立即加入：开启你的开源实战之旅选手报名与课题详情（即日起至 2027 年 1 月 10 日 18:00）：\n点击文末「阅读原文」，或复制赛事官网链接至浏览器打开，浏览全部八大方向课题详情并提交团队报名（滚动初筛，通过即可立项实战）：\nhttps://modelscope.cn/active/AIHT2027开源项目方提交开放课题（截至 2026 年 12 月 20 日 18:00）：\nhttps://alidocs.dingtalk.com/notable/share/form/v01PdnpYMX626ANAqw9_3bPHrUR_eVCm7eZ?source=link不止于使用。来魔搭 AI 公开赛，去贡献，去引领。扫码加入赛事交流群\n队长创建组队需求后，有3个路径邀请队员1、队长转发邀请链接给目前队员2、或者队长邀请已报名的用户加入队伍在队伍简介中留下自己的联系方式，让其他参赛者联系你。",
       "summary": "魔搭 AI 公开赛 2027 联合 DCAI@PKU、Google LiteRT、HKUDS、LlamaFactory、OpenBMB、SGLang、Simplex AI、vLLM、他山科学智能社区等一线开源社区与实验室，把他们正在推进的真实课题直接带到赛场。三个月时间，你将与核心 Maintainer 和课题负责人并肩，在真实负载与严格复现标准下，交出一份能真正跑在开源世界里的独立作品。 参赛要...",
-      "contestType": "mixed",
+      "contestType": "video",
       "status": "active",
       "difficulty": "intermediate",
       "deadline": "2027-01-10T10:00:00.000Z",
-      "prize": "0",
+      "prize": "现金+实物奖品+真格合伙人 1v1+实习/校招机会+联合证书",
       "tags": [
         "llm",
         "ai"
@@ -28,65 +28,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-14T03:35:29.338Z",
-      "scrapedAt": "2026-12-14T03:33:16.660Z",
-      "lastUpdated": "2026-12-14T03:35:29.338Z",
-      "version": 1
-    },
-    {
-      "id": "c_4321e72c08f2",
-      "title": "Build on SGLang 线上黑客松",
-      "platform": "modelscope",
-      "url": "https://modelscope.cn/competition/451",
-      "imageUrl": "",
-      "description": "Build on SGLang 线上黑客松\n\n比赛官网：https://datawhalechina.github.io/zero-to-sglang/ch/hackathon/\n队长创建组队需求后，有2个路径邀请队员1、队长转发邀请链接给目前队员2、或者队长邀请已报名的用户加入队伍",
-      "summary": "Build on SGLang 线上黑客松\n\n比赛官网：https://datawhalechina.github.io/zero-to-sglang/ch/hackathon/\n队长创建组队需求后，有2个路径邀请队员1、队长转发邀请链接给目前队员2、或者队长邀请已报名的用户加入队伍...",
-      "contestType": "mixed",
-      "status": "active",
-      "difficulty": "intermediate",
-      "deadline": "2027-01-04T16:00:00.000Z",
-      "prize": "现金+显卡+AMD开发者云积分+魔搭魔粒",
-      "tags": [],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-14T03:35:29.334Z",
-      "scrapedAt": "2026-12-14T03:33:16.660Z",
-      "lastUpdated": "2026-12-14T03:35:29.334Z",
-      "version": 1
-    },
-    {
-      "id": "c_19eab39b8f8a",
-      "title": "2026魔搭开发者大会",
-      "platform": "modelscope",
-      "url": "https://modelscope.cn/competition/437",
-      "imageUrl": "",
-      "description": "2026 魔搭开发者大会将于 12 月 12 日在上海西岸N馆举行，来自全球领先 AI 研发团队、科技企业与开源社区的技术领袖及先锋开发者将齐聚一堂，围绕前沿大模型、AI Agent、多模态技术与产业实践，分享最新技术成果与实战经验，共赴一场全球 AI 开源盛会。",
-      "summary": "2026 魔搭开发者大会将于 12 月 12 日在上海西岸N馆举行，来自全球领先 AI 研发团队、科技企业与开源社区的技术领袖及先锋开发者将齐聚一堂，围绕前沿大模型、AI Agent、多模态技术与产业实践，分享最新技术成果与实战经验，共赴一场全球 AI 开源盛会。...",
-      "contestType": "mixed",
-      "status": "ended",
-      "difficulty": "intermediate",
-      "deadline": "2026-12-12T10:00:00.000Z",
-      "prize": "",
-      "tags": [
-        "ai"
-      ],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-14T03:35:29.528Z",
-      "scrapedAt": "2026-12-14T03:33:16.660Z",
-      "lastUpdated": "2026-12-14T03:35:29.528Z",
+      "processedAt": "2026-12-15T09:49:15.886Z",
+      "scrapedAt": "2026-12-15T09:46:59.060Z",
+      "lastUpdated": "2026-12-15T09:49:15.886Z",
       "version": 1
     },
     {
@@ -113,19 +57,46 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-14T03:35:30.532Z",
-      "scrapedAt": "2026-12-14T03:33:16.660Z",
-      "lastUpdated": "2026-12-14T03:35:30.532Z",
+      "processedAt": "2026-12-15T09:49:15.871Z",
+      "scrapedAt": "2026-12-15T09:46:59.060Z",
+      "lastUpdated": "2026-12-15T09:49:15.871Z",
       "version": 1
     },
     {
-      "id": "c_c1e29407b691",
-      "title": "魔搭开发者大会动手 Workshop",
+      "id": "c_4321e72c08f2",
+      "title": "Build on SGLang 线上黑客松",
       "platform": "modelscope",
-      "url": "https://modelscope.cn/competition/453",
+      "url": "https://modelscope.cn/competition/451",
       "imageUrl": "",
-      "description": "不只听分享，来现场动手！7 个 Workshop 看点：给启元机器人开发 Skill、魔搭社区开源 AI 能力测试、上手 RTX Spark 本地算力、用 Qoder 做一台口袋互动机、探访 AI4Climate Top 60 项目、实战 QwenPaw Agent 架构与扩展、从零构建科学基座模型与 AI Scientist。参与动手互动，还有机会赢取丰厚的社区周边！12 月 12 日，上海西岸艺术中心 N 馆见。",
-      "summary": "不只听分享，来现场动手！7 个 Workshop 看点：给启元机器人开发 Skill、魔搭社区开源 AI 能力测试、上手 RTX Spark 本地算力、用 Qoder 做一台口袋互动机、探访 AI4Climate Top 60 项目、实战 QwenPaw Agent 架构与扩展、从零构建科学基座模型与 AI Scientist。参与动手互动，还有机会赢取丰厚的社区周边！12 月 12 日，上海西岸...",
+      "description": "Build on SGLang 线上黑客松\n\n比赛官网：https://datawhalechina.github.io/zero-to-sglang/ch/hackathon/\n队长创建组队需求后，有2个路径邀请队员1、队长转发邀请链接给目前队员2、或者队长邀请已报名的用户加入队伍",
+      "summary": "Build on SGLang 线上黑客松\n\n比赛官网：https://datawhalechina.github.io/zero-to-sglang/ch/hackathon/\n队长创建组队需求后，有2个路径邀请队员1、队长转发邀请链接给目前队员2、或者队长邀请已报名的用户加入队伍...",
+      "contestType": "mixed",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2027-01-04T16:00:00.000Z",
+      "prize": "现金+显卡+AMD开发者云积分+魔搭魔粒",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-15T09:49:15.975Z",
+      "scrapedAt": "2026-12-15T09:46:59.061Z",
+      "lastUpdated": "2026-12-15T09:49:15.975Z",
+      "version": 1
+    },
+    {
+      "id": "c_19eab39b8f8a",
+      "title": "2026魔搭开发者大会",
+      "platform": "modelscope",
+      "url": "https://modelscope.cn/competition/437",
+      "imageUrl": "",
+      "description": "2026 魔搭开发者大会将于 12 月 12 日在上海西岸N馆举行，来自全球领先 AI 研发团队、科技企业与开源社区的技术领袖及先锋开发者将齐聚一堂，围绕前沿大模型、AI Agent、多模态技术与产业实践，分享最新技术成果与实战经验，共赴一场全球 AI 开源盛会。",
+      "summary": "2026 魔搭开发者大会将于 12 月 12 日在上海西岸N馆举行，来自全球领先 AI 研发团队、科技企业与开源社区的技术领袖及先锋开发者将齐聚一堂，围绕前沿大模型、AI Agent、多模态技术与产业实践，分享最新技术成果与实战经验，共赴一场全球 AI 开源盛会。...",
       "contestType": "mixed",
       "status": "ended",
       "difficulty": "intermediate",
@@ -142,9 +113,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-14T03:35:30.534Z",
-      "scrapedAt": "2026-12-14T03:33:16.660Z",
-      "lastUpdated": "2026-12-14T03:35:30.534Z",
+      "processedAt": "2026-12-15T09:49:16.991Z",
+      "scrapedAt": "2026-12-15T09:46:59.061Z",
+      "lastUpdated": "2026-12-15T09:49:16.991Z",
       "version": 1
     },
     {
@@ -171,9 +142,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-14T03:35:30.541Z",
-      "scrapedAt": "2026-12-14T03:33:16.660Z",
-      "lastUpdated": "2026-12-14T03:35:30.541Z",
+      "processedAt": "2026-12-15T09:49:16.977Z",
+      "scrapedAt": "2026-12-15T09:46:59.061Z",
+      "lastUpdated": "2026-12-15T09:49:16.977Z",
       "version": 1
     },
     {
@@ -200,9 +171,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-14T03:35:30.540Z",
-      "scrapedAt": "2026-12-14T03:33:16.661Z",
-      "lastUpdated": "2026-12-14T03:35:30.540Z",
+      "processedAt": "2026-12-15T09:49:16.994Z",
+      "scrapedAt": "2026-12-15T09:46:59.061Z",
+      "lastUpdated": "2026-12-15T09:49:16.994Z",
       "version": 1
     },
     {
@@ -230,9 +201,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-14T03:35:30.733Z",
-      "scrapedAt": "2026-12-14T03:33:16.661Z",
-      "lastUpdated": "2026-12-14T03:35:30.733Z",
+      "processedAt": "2026-12-15T09:49:16.998Z",
+      "scrapedAt": "2026-12-15T09:46:59.061Z",
+      "lastUpdated": "2026-12-15T09:49:16.998Z",
       "version": 1
     },
     {
@@ -266,9 +237,9 @@
         "也可以调用高德开放平台能力开发 AI 应用。03｜丰厚奖励：积分、实物、奖金与荣誉完成不同阶段的挑战"
       ],
       "qualityScore": 6,
-      "processedAt": "2026-12-14T03:35:31.736Z",
-      "scrapedAt": "2026-12-14T03:33:16.661Z",
-      "lastUpdated": "2026-12-14T03:35:31.736Z",
+      "processedAt": "2026-12-15T09:49:17.089Z",
+      "scrapedAt": "2026-12-15T09:46:59.062Z",
+      "lastUpdated": "2026-12-15T09:49:17.089Z",
       "version": 1
     },
     {
@@ -280,7 +251,7 @@
       "description": "光合组织2026人工智能创新大会(HAIC2026)",
       "summary": "光合组织2026人工智能创新大会(HAIC2026)...",
       "contestType": "mixed",
-      "status": "active",
+      "status": "ended",
       "difficulty": "intermediate",
       "deadline": "2026-12-14T16:00:00.000Z",
       "prize": "",
@@ -295,15 +266,44 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-14T03:35:31.735Z",
-      "scrapedAt": "2026-12-14T03:33:16.661Z",
-      "lastUpdated": "2026-12-14T03:35:31.735Z",
+      "processedAt": "2026-12-15T09:49:18.113Z",
+      "scrapedAt": "2026-12-15T09:46:59.062Z",
+      "lastUpdated": "2026-12-15T09:49:18.113Z",
+      "version": 1
+    },
+    {
+      "id": "c_2695952a9005",
+      "title": "天禧AI生态局×AGI Bar 知识蒸馏 线下局开启！",
+      "platform": "modelscope",
+      "url": "https://modelscope.cn/competition/442",
+      "imageUrl": "",
+      "description": "1 月 27 日晚，来 AGI Bar 跟天禧喝一杯。 不是发布会，不用听课，也不用上台分享。 现场有：一杯天禧特调、一场没有标准答案的讨论。可以只来喝酒，也可以来吐槽，可以来分享分享你的想法。",
+      "summary": "1 月 27 日晚，来 AGI Bar 跟天禧喝一杯。 不是发布会，不用听课，也不用上台分享。 现场有：一杯天禧特调、一场没有标准答案的讨论。可以只来喝酒，也可以来吐槽，可以来分享分享你的想法。...",
+      "contestType": "mixed",
+      "status": "ended",
+      "difficulty": "intermediate",
+      "deadline": "2026-11-27T11:00:00.000Z",
+      "prize": "",
+      "tags": [
+        "ai"
+      ],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-15T09:49:18.100Z",
+      "scrapedAt": "2026-12-15T09:46:59.062Z",
+      "lastUpdated": "2026-12-15T09:49:18.100Z",
       "version": 1
     }
   ],
   "metadata": {
     "version": "1.0.0",
     "dataStructure": "ProcessedContest",
-    "lastUpdated": "2026-12-14T03:35:36.557Z"
+    "lastUpdated": "2026-12-15T09:49:22.578Z"
   }
 }

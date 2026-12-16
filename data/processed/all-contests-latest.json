@@ -1,7 +1,7 @@
 {
   "platform": "all",
-  "timestamp": "2026-12-15T09:49:22.585Z",
-  "contestCount": 43,
+  "timestamp": "2026-12-16T05:48:04.274Z",
+  "contestCount": 40,
   "contests": [
     {
       "id": "c_8028e73d2ed6",
@@ -14,7 +14,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2100-11-01T09:48:07.746Z",
+      "deadline": "2100-11-01T05:46:55.052Z",
       "prize": "TBD",
       "tags": [
         "Benchmark Challenge: Running"
@@ -27,9 +27,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:12.713Z",
-      "scrapedAt": "2026-12-15T09:48:07.747Z",
-      "lastUpdated": "2026-12-15T09:49:12.713Z",
+      "processedAt": "2026-12-16T05:47:55.522Z",
+      "scrapedAt": "2026-12-16T05:46:55.052Z",
+      "lastUpdated": "2026-12-16T05:47:55.522Z",
       "version": 1
     },
     {
@@ -43,7 +43,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2030-08-15T09:48:07.747Z",
+      "deadline": "2030-08-15T05:46:55.053Z",
       "prize": "TBD",
       "tags": [],
       "aiTools": [
@@ -54,9 +54,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:13.630Z",
-      "scrapedAt": "2026-12-15T09:48:07.747Z",
-      "lastUpdated": "2026-12-15T09:49:13.630Z",
+      "processedAt": "2026-12-16T05:47:56.448Z",
+      "scrapedAt": "2026-12-16T05:46:55.053Z",
+      "lastUpdated": "2026-12-16T05:47:56.448Z",
       "version": 1
     },
     {
@@ -70,7 +70,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2045-09-01T09:48:07.747Z",
+      "deadline": "2045-09-01T05:46:55.053Z",
       "prize": "TBD",
       "tags": [],
       "aiTools": [
@@ -81,9 +81,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:13.647Z",
-      "scrapedAt": "2026-12-15T09:48:07.747Z",
-      "lastUpdated": "2026-12-15T09:49:13.647Z",
+      "processedAt": "2026-12-16T05:47:56.449Z",
+      "scrapedAt": "2026-12-16T05:46:55.053Z",
+      "lastUpdated": "2026-12-16T05:47:56.449Z",
       "version": 1
     },
     {
@@ -97,7 +97,7 @@
       "contestType": "text",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2030-12-30T09:48:07.748Z",
+      "deadline": "2030-12-31T05:46:55.054Z",
       "prize": "TBD",
       "tags": [
         "nlp",
@@ -111,9 +111,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:13.646Z",
-      "scrapedAt": "2026-12-15T09:48:07.748Z",
-      "lastUpdated": "2026-12-15T09:49:13.646Z",
+      "processedAt": "2026-12-16T05:47:56.450Z",
+      "scrapedAt": "2026-12-16T05:46:55.054Z",
+      "lastUpdated": "2026-12-16T05:47:56.450Z",
       "version": 1
     },
     {
@@ -127,7 +127,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2027-06-16T09:48:07.748Z",
+      "deadline": "2027-06-17T05:46:55.054Z",
       "prize": "TBD",
       "tags": [
         "#classroom"
@@ -140,9 +140,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:13.630Z",
-      "scrapedAt": "2026-12-15T09:48:07.748Z",
-      "lastUpdated": "2026-12-15T09:49:13.630Z",
+      "processedAt": "2026-12-16T05:47:56.456Z",
+      "scrapedAt": "2026-12-16T05:46:55.054Z",
+      "lastUpdated": "2026-12-16T05:47:56.456Z",
       "version": 1
     },
     {
@@ -168,9 +168,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:13.736Z",
-      "scrapedAt": "2026-12-15T09:48:07.748Z",
-      "lastUpdated": "2026-12-15T09:49:13.736Z",
+      "processedAt": "2026-12-16T05:47:56.570Z",
+      "scrapedAt": "2026-12-16T05:46:55.055Z",
+      "lastUpdated": "2026-12-16T05:47:56.570Z",
       "version": 1
     },
     {
@@ -194,36 +194,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:14.757Z",
-      "scrapedAt": "2026-12-15T09:48:07.749Z",
-      "lastUpdated": "2026-12-15T09:49:14.757Z",
-      "version": 1
-    },
-    {
-      "id": "c_8ca076333599",
-      "title": "New Profile Pages: Make Yours Your Own",
-      "platform": "civitai",
-      "url": "https://civitai.com/events/3190",
-      "imageUrl": "",
-      "description": "Profiles have a brand new look, and it is live for everyone right now.",
-      "summary": "Profiles have a brand new look, and it is live for everyone right now....",
-      "contestType": "mixed",
-      "status": "active",
-      "difficulty": "intermediate",
-      "deadline": "2026-12-15T23:59:59.999Z",
-      "prize": "",
-      "tags": [],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:14.757Z",
-      "scrapedAt": "2026-12-15T09:47:10.514Z",
-      "lastUpdated": "2026-12-15T09:49:14.757Z",
+      "processedAt": "2026-12-16T05:47:57.542Z",
+      "scrapedAt": "2026-12-16T05:46:55.056Z",
+      "lastUpdated": "2026-12-16T05:47:57.542Z",
       "version": 1
     },
     {
@@ -248,63 +221,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:14.736Z",
-      "scrapedAt": "2026-12-15T09:47:10.514Z",
-      "lastUpdated": "2026-12-15T09:49:14.736Z",
-      "version": 1
-    },
-    {
-      "id": "c_7c528a9a8be3",
-      "title": "HappyWan (Wan Video 4.0): 45-Second Clips, Sound Included",
-      "platform": "civitai",
-      "url": "https://civitai.com/events/3125",
-      "imageUrl": "",
-      "description": "Alibaba's newest video model is in the generator. Clips from 2 to 45 seconds at up to 1080p, with sound in every one. Start from text, a frame, up to 50 reference images, or a clip to edit or extend. [Read more](/articles/40910)",
-      "summary": "Alibaba's newest video model is in the generator. Clips from 2 to 45 seconds at up to 1080p, with sound in every one. Start from text, a frame, up to 50 reference images, or a clip to edit or extend. ...",
-      "contestType": "image",
-      "status": "active",
-      "difficulty": "intermediate",
-      "deadline": "2026-12-15T23:59:59.000Z",
-      "prize": "40910",
-      "tags": [],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:14.765Z",
-      "scrapedAt": "2026-12-15T09:47:10.514Z",
-      "lastUpdated": "2026-12-15T09:49:14.765Z",
-      "version": 1
-    },
-    {
-      "id": "c_123b3cf02f96",
-      "title": "Nano Banana 3: Sharper Edits, Up to",
-      "platform": "civitai",
-      "url": "https://civitai.com/events/3124",
-      "imageUrl": "",
-      "description": "Google's newest image model is in the generator. Images from 1K to 8K, and edits with up to 14 of your own images as references. From 44 Buzz. [Read more](/articles/40911)",
-      "summary": "Google's newest image model is in the generator. Images from 1K to 8K, and edits with up to 14 of your own images as references. From 44 Buzz. [Read more](/articles/40911)...",
-      "contestType": "image",
-      "status": "active",
-      "difficulty": "intermediate",
-      "deadline": "2026-12-15T23:59:59.000Z",
-      "prize": "8000",
-      "tags": [],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:14.888Z",
-      "scrapedAt": "2026-12-15T09:47:10.514Z",
-      "lastUpdated": "2026-12-15T09:49:14.888Z",
+      "processedAt": "2026-12-16T05:47:57.552Z",
+      "scrapedAt": "2026-12-16T05:45:49.119Z",
+      "lastUpdated": "2026-12-16T05:47:57.552Z",
       "version": 1
     },
     {
@@ -329,9 +248,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:15.866Z",
-      "scrapedAt": "2026-12-15T09:47:10.514Z",
-      "lastUpdated": "2026-12-15T09:49:15.866Z",
+      "processedAt": "2026-12-16T05:47:57.561Z",
+      "scrapedAt": "2026-12-16T05:45:49.119Z",
+      "lastUpdated": "2026-12-16T05:47:57.561Z",
       "version": 1
     },
     {
@@ -355,9 +274,67 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:15.867Z",
-      "scrapedAt": "2026-12-15T09:47:10.515Z",
-      "lastUpdated": "2026-12-15T09:49:15.867Z",
+      "processedAt": "2026-12-16T05:47:57.582Z",
+      "scrapedAt": "2026-12-16T05:45:49.119Z",
+      "lastUpdated": "2026-12-16T05:47:57.582Z",
+      "version": 1
+    },
+    {
+      "id": "c_a12b1ae01508",
+      "title": "报名开启｜“开源共享，智见未来”主题论坛：顶尖产学研阵容齐聚香港，共话 AI 开源新未来",
+      "platform": "modelscope",
+      "url": "https://modelscope.cn/competition/459",
+      "imageUrl": "",
+      "description": "报名开启｜“开源共享，智见未来”主题论坛：顶尖产学研阵容齐聚香港，共话 AI 开源新未来\n\n在全球 AI 技术加速迭代的当下，开源已成为推动底层创新与生态繁荣的核心引擎。为繁荣 AI 开源生态，加速开源成果从技术创新走向工程落地，无问芯穹携手杭州市开源人工智能基金会、香港科技园公司将于 2026 年 12 月 22 日在香港 Science Park 联合主办“Open Resource， Open Future | 开源共享，智见未来”主题论坛。本次论坛聚焦 AI 技术全栈开源、项目应用实践与社区生态协作等核心议题，旨在搭建连接学术界、产业界、投资界与开源社区的全球化交流平台，共同探讨构建具有全球影响力、可持续发展的 AI 开源新图景。更多活动信息请见下图。本次活动采取报名筛选制，我们将在 12 月 18 日通过邮件通知报名结果与具体的时间地点安排。欢迎扫描图片下方二维码，或通过网址（https://v.wjx.cn/vm/PLDcXDW.aspx#）报名。大会日程持续更新中，活动解释权归大会组委会所有。",
+      "summary": "报名开启｜“开源共享，智见未来”主题论坛：顶尖产学研阵容齐聚香港，共话 AI 开源新未来\n\n在全球 AI 技术加速迭代的当下，开源已成为推动底层创新与生态繁荣的核心引擎。为繁荣 AI 开源生态，加速开源成果从技术创新走向工程落地，无问芯穹携手杭州市开源人工智能基金会、香港科技园公司将于 2026 年 12 月 22 日在香港 Science Park 联合主办“Open Resource， Ope...",
+      "contestType": "mixed",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-21T16:00:00.000Z",
+      "prize": "",
+      "tags": [
+        "ai"
+      ],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-16T05:47:57.688Z",
+      "scrapedAt": "2026-12-16T05:45:37.290Z",
+      "lastUpdated": "2026-12-16T05:47:57.688Z",
+      "version": 1
+    },
+    {
+      "id": "c_956b9c6249e5",
+      "title": "12月19日，来云谷和AI碰个头！2026云谷·AI源点嘉年华即将开启",
+      "platform": "modelscope",
+      "url": "https://modelscope.cn/competition/456",
+      "imageUrl": "",
+      "description": "1场主旨论坛、7大生态论坛、80+生态展位，场景对接、灵感体验与AI音乐夜。从日到夜，在云谷遇见技术、生态，也遇见同路人。\n\n带着一个技术问题，和开发者聊聊；带着一个创业想法，找找同路的伙伴；也可以只带一颗好奇心，来逛一逛、试一试，看看AI又多了哪些新玩法。2026年12月19日，云谷·AI源点嘉年华将在杭州云谷中心开启！这场嘉年华以 “开源共生·乘见未来” 为主题，把前沿分享、技术共创、场景对接与社区生活装进同一天。我们邀请AI企业、开发者、创业者和技术爱好者，在云谷碰个头。始于开源的相遇，源于生态的共生。",
+      "summary": "1场主旨论坛、7大生态论坛、80+生态展位，场景对接、灵感体验与AI音乐夜。从日到夜，在云谷遇见技术、生态，也遇见同路人。\n\n带着一个技术问题，和开发者聊聊；带着一个创业想法，找找同路的伙伴；也可以只带一颗好奇心，来逛一逛、试一试，看看AI又多了哪些新玩法。2026年12月19日，云谷·AI源点嘉年华将在杭州云谷中心开启！这场嘉年华以 “开源共生·乘见未来” 为主题，把前沿分享、技术共创、场景对接...",
+      "contestType": "mixed",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-19T01:00:00.000Z",
+      "prize": "",
+      "tags": [
+        "ai"
+      ],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-16T05:47:58.678Z",
+      "scrapedAt": "2026-12-16T05:45:37.290Z",
+      "lastUpdated": "2026-12-16T05:47:58.678Z",
       "version": 1
     },
     {
@@ -385,23 +362,52 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:15.886Z",
-      "scrapedAt": "2026-12-15T09:46:59.060Z",
-      "lastUpdated": "2026-12-15T09:49:15.886Z",
+      "processedAt": "2026-12-16T05:47:58.679Z",
+      "scrapedAt": "2026-12-16T05:45:37.290Z",
+      "lastUpdated": "2026-12-16T05:47:58.679Z",
       "version": 1
     },
     {
-      "id": "c_956b9c6249e5",
-      "title": "12月19日，来云谷和AI碰个头！2026云谷·AI源点嘉年华即将开启",
+      "id": "c_36b370019232",
+      "title": "魔搭社区 AI 开源上机能力测试",
       "platform": "modelscope",
-      "url": "https://modelscope.cn/competition/456",
+      "url": "https://modelscope.cn/competition/454",
       "imageUrl": "",
-      "description": "1场主旨论坛、7大生态论坛、80+生态展位，场景对接、灵感体验与AI音乐夜。从日到夜，在云谷遇见技术、生态，也遇见同路人。\n\n带着一个技术问题，和开发者聊聊；带着一个创业想法，找找同路的伙伴；也可以只带一颗好奇心，来逛一逛、试一试，看看AI又多了哪些新玩法。2026年12月19日，云谷·AI源点嘉年华将在杭州云谷中心开启！这场嘉年华以 “开源共生·乘见未来” 为主题，把前沿分享、技术共创、场景对接与社区生活装进同一天。我们邀请AI企业、开发者、创业者和技术爱好者，在云谷碰个头。始于开源的相遇，源于生态的共生。",
-      "summary": "1场主旨论坛、7大生态论坛、80+生态展位，场景对接、灵感体验与AI音乐夜。从日到夜，在云谷遇见技术、生态，也遇见同路人。\n\n带着一个技术问题，和开发者聊聊；带着一个创业想法，找找同路的伙伴；也可以只带一颗好奇心，来逛一逛、试一试，看看AI又多了哪些新玩法。2026年12月19日，云谷·AI源点嘉年华将在杭州云谷中心开启！这场嘉年华以 “开源共生·乘见未来” 为主题，把前沿分享、技术共创、场景对接...",
+      "description": "✏️12.19 杭州站测试开启！在线测试提供华硕高性能 PC 和 Notebook GPU 实例，动手部署 Qwen 模型完成文本分类任务。 🎁 赢取魔搭魔搭冲锋衣、ROG 周边、记忆颈枕、万能支架等精美周边和 Notebook GPU 时长！\n\n✏️ 社区首个 AI 开源能力考试！现场提供华硕高性能PC和NotebookGPU实例，和 AI 并肩上机考试！\n🎁  2 场线下考试，快来赢取精美魔搭周边！\n🏅 前2名：魔搭冲锋衣 + 华硕 ROG 周边 + 10h Notebook GPU 时长\n🥈 85 分及以上：魔搭记忆颈枕 + 3h Notebook GPU 时长\n🥉 60 分及以上：魔搭电脑支架 + 2h Notebook GPU 时长📖 教材：魔搭紫皮书12.19 杭州站考场 | 2026云谷·AI源点嘉年华，扫码报名抢占考位~ 往期考场：魔搭开发者大会 Workshop 开放空间（12.12）",
+      "summary": "✏️12.19 杭州站测试开启！在线测试提供华硕高性能 PC 和 Notebook GPU 实例，动手部署 Qwen 模型完成文本分类任务。 🎁 赢取魔搭魔搭冲锋衣、ROG 周边、记忆颈枕、万能支架等精美周边和 Notebook GPU 时长！\n\n✏️ 社区首个 AI 开源能力考试！现场提供华硕高性能PC和NotebookGPU实例，和 AI 并肩上机考试！\n🎁  2 场线下考试，快来赢取精美...",
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2026-12-19T01:00:00.000Z",
+      "deadline": "2026-12-19T15:59:00.000Z",
+      "prize": "魔搭冲锋衣+华硕周边+Notebook GPU时长",
+      "tags": [
+        "ai"
+      ],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-16T05:47:58.675Z",
+      "scrapedAt": "2026-12-16T05:45:37.290Z",
+      "lastUpdated": "2026-12-16T05:47:58.675Z",
+      "version": 1
+    },
+    {
+      "id": "c_66ac36c29bbd",
+      "title": "企业 AI 开发者日",
+      "platform": "modelscope",
+      "url": "https://modelscope.cn/competition/458",
+      "imageUrl": "",
+      "description": "把AI工作流从PPT里搬出来！赞奇科技在企业AI开放日邀你来现场“逛吃”，更有机会获得显卡大奖！\n\n把AI工作流从PPT里搬出来！赞奇科技在企业AI开放日邀你来现场“逛吃”，更有机会获得显卡大奖！🎁 划重点：现场互动，抽显卡等专属奖品！\n别光听趋势，来现场赢福利！本次活动特设多轮积极互动环节，只要你敢问、敢聊，就有机会把显卡等专属奖品直接抱回家！💡 大咖云集的主题演讲：鼎捷数智、矩阵起源、易立德、云中致用等企业齐聚，深度拆解从个人AI到企业AI、本地算力基础设施及工业数字孪生等前沿方案。\n🎤 企业 AI Agent 开放麦：黑客松优秀团队、独立开发者分享一线实战案例。\n🍻 30分钟开发者街区“逛吃”交流：没有高高在上的展台，只有愿意被你“围堵”提问的代码人，边吃边聊，碰撞灵感。📍 活动时间：2026年12月24日 13:30-17:00\n📍 活动地点：上海虹桥诺亚财富中心 D栋钻石大厅",
+      "summary": "把AI工作流从PPT里搬出来！赞奇科技在企业AI开放日邀你来现场“逛吃”，更有机会获得显卡大奖！\n\n把AI工作流从PPT里搬出来！赞奇科技在企业AI开放日邀你来现场“逛吃”，更有机会获得显卡大奖！🎁 划重点：现场互动，抽显卡等专属奖品！\n别光听趋势，来现场赢福利！本次活动特设多轮积极互动环节，只要你敢问、敢聊，就有机会把显卡等专属奖品直接抱回家！💡 大咖云集的主题演讲：鼎捷数智、矩阵起源、易立...",
+      "contestType": "code",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-23T15:59:00.000Z",
       "prize": "",
       "tags": [
         "ai"
@@ -414,9 +420,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:15.871Z",
-      "scrapedAt": "2026-12-15T09:46:59.060Z",
-      "lastUpdated": "2026-12-15T09:49:15.871Z",
+      "processedAt": "2026-12-16T05:47:58.682Z",
+      "scrapedAt": "2026-12-16T05:45:37.290Z",
+      "lastUpdated": "2026-12-16T05:47:58.682Z",
       "version": 1
     },
     {
@@ -441,9 +447,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:15.975Z",
-      "scrapedAt": "2026-12-15T09:46:59.061Z",
-      "lastUpdated": "2026-12-15T09:49:15.975Z",
+      "processedAt": "2026-12-16T05:47:58.806Z",
+      "scrapedAt": "2026-12-16T05:45:37.291Z",
+      "lastUpdated": "2026-12-16T05:47:58.806Z",
       "version": 1
     },
     {
@@ -470,9 +476,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:16.991Z",
-      "scrapedAt": "2026-12-15T09:46:59.061Z",
-      "lastUpdated": "2026-12-15T09:49:16.991Z",
+      "processedAt": "2026-12-16T05:47:59.787Z",
+      "scrapedAt": "2026-12-16T05:45:37.291Z",
+      "lastUpdated": "2026-12-16T05:47:59.787Z",
       "version": 1
     },
     {
@@ -499,38 +505,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:16.977Z",
-      "scrapedAt": "2026-12-15T09:46:59.061Z",
-      "lastUpdated": "2026-12-15T09:49:16.977Z",
-      "version": 1
-    },
-    {
-      "id": "c_36b370019232",
-      "title": "魔搭社区 AI 开源上机能力考试",
-      "platform": "modelscope",
-      "url": "https://modelscope.cn/competition/454",
-      "imageUrl": "",
-      "description": "✏️ 社区首个 AI 开源能力考试！在线测试提供选择题+Notebook 上机实践，动手部署 Qwen 模型完成文本分类任务。 🎁 赢取魔搭机器人手办（价值240元）、魔搭冲锋衣、记忆颈枕、万能支架等精美周边！\n\n✏️ 社区首个 AI 开源能力考试！在线测试提供选择题+Notebook 上机实践，和 Agent 一起部署 Qwen 模型完成文本分类任务。\n🎁  2 场线下考试，快来赢取精美魔搭周边！\n🏅 100 分：限量魔搭机器人手办（价值240元）或魔搭冲锋衣\n🥈 85 分及以上：魔搭记忆颈枕\n🥉 60 分及以上：魔搭万能支架📖 教材：魔搭紫皮书快来报名抢占考位~考场 1：魔搭开发者大会 Workshop 开放空间（12.12）考场 2：2026云谷·AI源点嘉年华（12.19）",
-      "summary": "✏️ 社区首个 AI 开源能力考试！在线测试提供选择题+Notebook 上机实践，动手部署 Qwen 模型完成文本分类任务。 🎁 赢取魔搭机器人手办（价值240元）、魔搭冲锋衣、记忆颈枕、万能支架等精美周边！\n\n✏️ 社区首个 AI 开源能力考试！在线测试提供选择题+Notebook 上机实践，和 Agent 一起部署 Qwen 模型完成文本分类任务。\n🎁  2 场线下考试，快来赢取精美魔搭...",
-      "contestType": "mixed",
-      "status": "active",
-      "difficulty": "intermediate",
-      "deadline": "2026-12-19T15:59:00.000Z",
-      "prize": "",
-      "tags": [
-        "ai"
-      ],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:16.994Z",
-      "scrapedAt": "2026-12-15T09:46:59.061Z",
-      "lastUpdated": "2026-12-15T09:49:16.994Z",
+      "processedAt": "2026-12-16T05:47:59.778Z",
+      "scrapedAt": "2026-12-16T05:45:37.291Z",
+      "lastUpdated": "2026-12-16T05:47:59.778Z",
       "version": 1
     },
     {
@@ -558,9 +535,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:16.998Z",
-      "scrapedAt": "2026-12-15T09:46:59.061Z",
-      "lastUpdated": "2026-12-15T09:49:16.998Z",
+      "processedAt": "2026-12-16T05:47:59.780Z",
+      "scrapedAt": "2026-12-16T05:45:37.291Z",
+      "lastUpdated": "2026-12-16T05:47:59.780Z",
       "version": 1
     },
     {
@@ -594,67 +571,9 @@
         "也可以调用高德开放平台能力开发 AI 应用。03｜丰厚奖励：积分、实物、奖金与荣誉完成不同阶段的挑战"
       ],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:17.089Z",
-      "scrapedAt": "2026-12-15T09:46:59.062Z",
-      "lastUpdated": "2026-12-15T09:49:17.089Z",
-      "version": 1
-    },
-    {
-      "id": "c_172ad2e31c1b",
-      "title": "光合组织2026人工智能创新大会(HAIC2026)",
-      "platform": "modelscope",
-      "url": "https://modelscope.cn/competition/444",
-      "imageUrl": "",
-      "description": "光合组织2026人工智能创新大会(HAIC2026)",
-      "summary": "光合组织2026人工智能创新大会(HAIC2026)...",
-      "contestType": "mixed",
-      "status": "ended",
-      "difficulty": "intermediate",
-      "deadline": "2026-12-14T16:00:00.000Z",
-      "prize": "",
-      "tags": [
-        "ai"
-      ],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:18.113Z",
-      "scrapedAt": "2026-12-15T09:46:59.062Z",
-      "lastUpdated": "2026-12-15T09:49:18.113Z",
-      "version": 1
-    },
-    {
-      "id": "c_2695952a9005",
-      "title": "天禧AI生态局×AGI Bar 知识蒸馏 线下局开启！",
-      "platform": "modelscope",
-      "url": "https://modelscope.cn/competition/442",
-      "imageUrl": "",
-      "description": "1 月 27 日晚，来 AGI Bar 跟天禧喝一杯。 不是发布会，不用听课，也不用上台分享。 现场有：一杯天禧特调、一场没有标准答案的讨论。可以只来喝酒，也可以来吐槽，可以来分享分享你的想法。",
-      "summary": "1 月 27 日晚，来 AGI Bar 跟天禧喝一杯。 不是发布会，不用听课，也不用上台分享。 现场有：一杯天禧特调、一场没有标准答案的讨论。可以只来喝酒，也可以来吐槽，可以来分享分享你的想法。...",
-      "contestType": "mixed",
-      "status": "ended",
-      "difficulty": "intermediate",
-      "deadline": "2026-11-27T11:00:00.000Z",
-      "prize": "",
-      "tags": [
-        "ai"
-      ],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:18.100Z",
-      "scrapedAt": "2026-12-15T09:46:59.062Z",
-      "lastUpdated": "2026-12-15T09:49:18.100Z",
+      "processedAt": "2026-12-16T05:47:59.803Z",
+      "scrapedAt": "2026-12-16T05:45:37.292Z",
+      "lastUpdated": "2026-12-16T05:47:59.803Z",
       "version": 1
     },
     {
@@ -680,9 +599,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:18.099Z",
-      "scrapedAt": "2026-12-15T09:48:11.915Z",
-      "lastUpdated": "2026-12-15T09:49:18.099Z",
+      "processedAt": "2026-12-16T05:47:59.901Z",
+      "scrapedAt": "2026-12-16T05:46:59.333Z",
+      "lastUpdated": "2026-12-16T05:47:59.901Z",
       "version": 1
     },
     {
@@ -696,7 +615,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2027-01-14T09:48:11.917Z",
+      "deadline": "2027-01-14T05:46:59.334Z",
       "prize": "€25 000 EUR",
       "tags": [],
       "aiTools": [
@@ -707,9 +626,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:18.108Z",
-      "scrapedAt": "2026-12-15T09:48:11.918Z",
-      "lastUpdated": "2026-12-15T09:49:18.108Z",
+      "processedAt": "2026-12-16T05:48:00.900Z",
+      "scrapedAt": "2026-12-16T05:46:59.334Z",
+      "lastUpdated": "2026-12-16T05:48:00.900Z",
       "version": 1
     },
     {
@@ -735,9 +654,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:18.202Z",
-      "scrapedAt": "2026-12-15T09:48:11.918Z",
-      "lastUpdated": "2026-12-15T09:49:18.202Z",
+      "processedAt": "2026-12-16T05:48:00.894Z",
+      "scrapedAt": "2026-12-16T05:46:59.335Z",
+      "lastUpdated": "2026-12-16T05:48:00.894Z",
       "version": 1
     },
     {
@@ -761,9 +680,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:19.211Z",
-      "scrapedAt": "2026-12-15T09:48:11.919Z",
-      "lastUpdated": "2026-12-15T09:49:19.211Z",
+      "processedAt": "2026-12-16T05:48:00.899Z",
+      "scrapedAt": "2026-12-16T05:46:59.336Z",
+      "lastUpdated": "2026-12-16T05:48:00.899Z",
       "version": 1
     },
     {
@@ -787,9 +706,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:19.215Z",
-      "scrapedAt": "2026-12-15T09:48:11.919Z",
-      "lastUpdated": "2026-12-15T09:49:19.215Z",
+      "processedAt": "2026-12-16T05:48:00.919Z",
+      "scrapedAt": "2026-12-16T05:46:59.336Z",
+      "lastUpdated": "2026-12-16T05:48:00.919Z",
       "version": 1
     },
     {
@@ -815,9 +734,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:19.210Z",
-      "scrapedAt": "2026-12-15T09:48:11.919Z",
-      "lastUpdated": "2026-12-15T09:49:19.210Z",
+      "processedAt": "2026-12-16T05:48:01.024Z",
+      "scrapedAt": "2026-12-16T05:46:59.337Z",
+      "lastUpdated": "2026-12-16T05:48:01.024Z",
       "version": 1
     },
     {
@@ -841,9 +760,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:19.225Z",
-      "scrapedAt": "2026-12-15T09:48:11.920Z",
-      "lastUpdated": "2026-12-15T09:49:19.225Z",
+      "processedAt": "2026-12-16T05:48:02.031Z",
+      "scrapedAt": "2026-12-16T05:46:59.337Z",
+      "lastUpdated": "2026-12-16T05:48:02.031Z",
       "version": 1
     },
     {
@@ -867,9 +786,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:19.329Z",
-      "scrapedAt": "2026-12-15T09:48:11.920Z",
-      "lastUpdated": "2026-12-15T09:49:19.329Z",
+      "processedAt": "2026-12-16T05:48:02.026Z",
+      "scrapedAt": "2026-12-16T05:46:59.338Z",
+      "lastUpdated": "2026-12-16T05:48:02.026Z",
       "version": 1
     },
     {
@@ -893,9 +812,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:20.352Z",
-      "scrapedAt": "2026-12-15T09:48:11.920Z",
-      "lastUpdated": "2026-12-15T09:49:20.352Z",
+      "processedAt": "2026-12-16T05:48:02.028Z",
+      "scrapedAt": "2026-12-16T05:46:59.338Z",
+      "lastUpdated": "2026-12-16T05:48:02.028Z",
       "version": 1
     },
     {
@@ -919,9 +838,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:20.318Z",
-      "scrapedAt": "2026-12-15T09:48:11.920Z",
-      "lastUpdated": "2026-12-15T09:49:20.318Z",
+      "processedAt": "2026-12-16T05:48:02.032Z",
+      "scrapedAt": "2026-12-16T05:46:59.339Z",
+      "lastUpdated": "2026-12-16T05:48:02.032Z",
       "version": 1
     },
     {
@@ -945,9 +864,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:20.330Z",
-      "scrapedAt": "2026-12-15T09:48:11.920Z",
-      "lastUpdated": "2026-12-15T09:49:20.330Z",
+      "processedAt": "2026-12-16T05:48:02.138Z",
+      "scrapedAt": "2026-12-16T05:46:59.339Z",
+      "lastUpdated": "2026-12-16T05:48:02.138Z",
       "version": 1
     },
     {
@@ -971,9 +890,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:20.324Z",
-      "scrapedAt": "2026-12-15T09:48:11.921Z",
-      "lastUpdated": "2026-12-15T09:49:20.324Z",
+      "processedAt": "2026-12-16T05:48:03.136Z",
+      "scrapedAt": "2026-12-16T05:46:59.340Z",
+      "lastUpdated": "2026-12-16T05:48:03.136Z",
       "version": 1
     },
     {
@@ -997,9 +916,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:20.466Z",
-      "scrapedAt": "2026-12-15T09:48:11.921Z",
-      "lastUpdated": "2026-12-15T09:49:20.466Z",
+      "processedAt": "2026-12-16T05:48:03.126Z",
+      "scrapedAt": "2026-12-16T05:46:59.341Z",
+      "lastUpdated": "2026-12-16T05:48:03.126Z",
       "version": 1
     },
     {
@@ -1023,9 +942,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:21.453Z",
-      "scrapedAt": "2026-12-15T09:48:11.921Z",
-      "lastUpdated": "2026-12-15T09:49:21.453Z",
+      "processedAt": "2026-12-16T05:48:03.142Z",
+      "scrapedAt": "2026-12-16T05:46:59.341Z",
+      "lastUpdated": "2026-12-16T05:48:03.142Z",
       "version": 1
     },
     {
@@ -1049,9 +968,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:21.450Z",
-      "scrapedAt": "2026-12-15T09:48:11.921Z",
-      "lastUpdated": "2026-12-15T09:49:21.450Z",
+      "processedAt": "2026-12-16T05:48:03.139Z",
+      "scrapedAt": "2026-12-16T05:46:59.342Z",
+      "lastUpdated": "2026-12-16T05:48:03.139Z",
       "version": 1
     },
     {
@@ -1076,9 +995,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:21.453Z",
-      "scrapedAt": "2026-12-15T09:48:11.921Z",
-      "lastUpdated": "2026-12-15T09:49:21.453Z",
+      "processedAt": "2026-12-16T05:48:03.259Z",
+      "scrapedAt": "2026-12-16T05:46:59.342Z",
+      "lastUpdated": "2026-12-16T05:48:03.259Z",
       "version": 1
     },
     {
@@ -1102,9 +1021,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:21.472Z",
-      "scrapedAt": "2026-12-15T09:48:11.921Z",
-      "lastUpdated": "2026-12-15T09:49:21.472Z",
+      "processedAt": "2026-12-16T05:48:04.242Z",
+      "scrapedAt": "2026-12-16T05:46:59.342Z",
+      "lastUpdated": "2026-12-16T05:48:04.242Z",
       "version": 1
     },
     {
@@ -1128,9 +1047,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:21.583Z",
-      "scrapedAt": "2026-12-15T09:48:11.922Z",
-      "lastUpdated": "2026-12-15T09:49:21.583Z",
+      "processedAt": "2026-12-16T05:48:04.231Z",
+      "scrapedAt": "2026-12-16T05:46:59.343Z",
+      "lastUpdated": "2026-12-16T05:48:04.231Z",
       "version": 1
     },
     {
@@ -1154,9 +1073,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:22.577Z",
-      "scrapedAt": "2026-12-15T09:48:11.922Z",
-      "lastUpdated": "2026-12-15T09:49:22.577Z",
+      "processedAt": "2026-12-16T05:48:04.258Z",
+      "scrapedAt": "2026-12-16T05:46:59.343Z",
+      "lastUpdated": "2026-12-16T05:48:04.258Z",
       "version": 1
     },
     {
@@ -1180,15 +1099,15 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:22.578Z",
-      "scrapedAt": "2026-12-15T09:48:11.922Z",
-      "lastUpdated": "2026-12-15T09:49:22.578Z",
+      "processedAt": "2026-12-16T05:48:04.268Z",
+      "scrapedAt": "2026-12-16T05:46:59.344Z",
+      "lastUpdated": "2026-12-16T05:48:04.268Z",
       "version": 1
     }
   ],
   "metadata": {
     "version": "1.0.0",
     "dataStructure": "ProcessedContest",
-    "lastUpdated": "2026-12-15T09:49:22.585Z"
+    "lastUpdated": "2026-12-16T05:48:04.274Z"
   }
 }

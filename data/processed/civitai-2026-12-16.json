@@ -1,0 +1,92 @@
+{
+  "platform": "civitai",
+  "timestamp": "2026-12-16T05:48:04.272Z",
+  "contestCount": 3,
+  "contests": [
+    {
+      "id": "c_e85084a8b7bc",
+      "title": "The Holiday Tree Farm is open",
+      "platform": "civitai",
+      "url": "https://civitai.com/events/3130",
+      "imageUrl": "",
+      "description": "Grab a free ornament and help fill the trees. Every full tree ships to the feed, and everyone who hangs one shares the rewards.",
+      "summary": "Grab a free ornament and help fill the trees. Every full tree ships to the feed, and everyone who hangs one shares the rewards....",
+      "contestType": "mixed",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2027-01-01T00:00:00.000Z",
+      "prize": "",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-16T05:47:57.552Z",
+      "scrapedAt": "2026-12-16T05:45:49.119Z",
+      "lastUpdated": "2026-12-16T05:47:57.552Z",
+      "version": 1
+    },
+    {
+      "id": "c_df738618e8a5",
+      "title": "Same Picture, Your Edit: FIBO 2.0 Crucibles with Bria",
+      "platform": "civitai",
+      "url": "https://civitai.com/events/2898",
+      "imageUrl": "",
+      "description": "Four FIBO 2.0 edit Crucibles over two and a half weeks, sponsored by Bria, with 750,000 Buzz up for grabs in each. Everyone starts from the same famous pictures, and the community judges. The final round, Then & Now, is open now.",
+      "summary": "Four FIBO 2.0 edit Crucibles over two and a half weeks, sponsored by Bria, with 750,000 Buzz up for grabs in each. Everyone starts from the same famous pictures, and the community judges. The final ro...",
+      "contestType": "mixed",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-18T00:12:00.000Z",
+      "prize": "Enter the Final Round",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-16T05:47:57.561Z",
+      "scrapedAt": "2026-12-16T05:45:49.119Z",
+      "lastUpdated": "2026-12-16T05:47:57.561Z",
+      "version": 1
+    },
+    {
+      "id": "c_e95c1e823a3c",
+      "title": "FIBO 2.0 from Bria is in the generator",
+      "platform": "civitai",
+      "url": "https://civitai.com/events/2500",
+      "imageUrl": "",
+      "description": "Create with Dev, edit with up to 16 images in Edit Turbo. 36 Buzz an image, safe for work. [Read more](/articles/39099).",
+      "summary": "Create with Dev, edit with up to 16 images in Edit Turbo. 36 Buzz an image, safe for work. [Read more](/articles/39099)....",
+      "contestType": "image",
+      "status": "ended",
+      "difficulty": "intermediate",
+      "prize": "39099",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-16T05:47:57.582Z",
+      "scrapedAt": "2026-12-16T05:45:49.119Z",
+      "lastUpdated": "2026-12-16T05:47:57.582Z",
+      "version": 1
+    }
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "dataStructure": "ProcessedContest",
+    "lastUpdated": "2026-12-16T05:48:04.272Z"
+  }
+}

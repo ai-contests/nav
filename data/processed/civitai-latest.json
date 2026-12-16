@@ -1,35 +1,8 @@
 {
   "platform": "civitai",
-  "timestamp": "2026-12-15T09:49:22.582Z",
-  "contestCount": 6,
+  "timestamp": "2026-12-16T05:48:04.272Z",
+  "contestCount": 3,
   "contests": [
-    {
-      "id": "c_8ca076333599",
-      "title": "New Profile Pages: Make Yours Your Own",
-      "platform": "civitai",
-      "url": "https://civitai.com/events/3190",
-      "imageUrl": "",
-      "description": "Profiles have a brand new look, and it is live for everyone right now.",
-      "summary": "Profiles have a brand new look, and it is live for everyone right now....",
-      "contestType": "mixed",
-      "status": "active",
-      "difficulty": "intermediate",
-      "deadline": "2026-12-15T23:59:59.999Z",
-      "prize": "",
-      "tags": [],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:14.757Z",
-      "scrapedAt": "2026-12-15T09:47:10.514Z",
-      "lastUpdated": "2026-12-15T09:49:14.757Z",
-      "version": 1
-    },
     {
       "id": "c_e85084a8b7bc",
       "title": "The Holiday Tree Farm is open",
@@ -52,63 +25,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:14.736Z",
-      "scrapedAt": "2026-12-15T09:47:10.514Z",
-      "lastUpdated": "2026-12-15T09:49:14.736Z",
-      "version": 1
-    },
-    {
-      "id": "c_7c528a9a8be3",
-      "title": "HappyWan (Wan Video 4.0): 45-Second Clips, Sound Included",
-      "platform": "civitai",
-      "url": "https://civitai.com/events/3125",
-      "imageUrl": "",
-      "description": "Alibaba's newest video model is in the generator. Clips from 2 to 45 seconds at up to 1080p, with sound in every one. Start from text, a frame, up to 50 reference images, or a clip to edit or extend. [Read more](/articles/40910)",
-      "summary": "Alibaba's newest video model is in the generator. Clips from 2 to 45 seconds at up to 1080p, with sound in every one. Start from text, a frame, up to 50 reference images, or a clip to edit or extend. ...",
-      "contestType": "image",
-      "status": "active",
-      "difficulty": "intermediate",
-      "deadline": "2026-12-15T23:59:59.000Z",
-      "prize": "40910",
-      "tags": [],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:14.765Z",
-      "scrapedAt": "2026-12-15T09:47:10.514Z",
-      "lastUpdated": "2026-12-15T09:49:14.765Z",
-      "version": 1
-    },
-    {
-      "id": "c_123b3cf02f96",
-      "title": "Nano Banana 3: Sharper Edits, Up to",
-      "platform": "civitai",
-      "url": "https://civitai.com/events/3124",
-      "imageUrl": "",
-      "description": "Google's newest image model is in the generator. Images from 1K to 8K, and edits with up to 14 of your own images as references. From 44 Buzz. [Read more](/articles/40911)",
-      "summary": "Google's newest image model is in the generator. Images from 1K to 8K, and edits with up to 14 of your own images as references. From 44 Buzz. [Read more](/articles/40911)...",
-      "contestType": "image",
-      "status": "active",
-      "difficulty": "intermediate",
-      "deadline": "2026-12-15T23:59:59.000Z",
-      "prize": "8000",
-      "tags": [],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:14.888Z",
-      "scrapedAt": "2026-12-15T09:47:10.514Z",
-      "lastUpdated": "2026-12-15T09:49:14.888Z",
+      "processedAt": "2026-12-16T05:47:57.552Z",
+      "scrapedAt": "2026-12-16T05:45:49.119Z",
+      "lastUpdated": "2026-12-16T05:47:57.552Z",
       "version": 1
     },
     {
@@ -133,9 +52,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:15.866Z",
-      "scrapedAt": "2026-12-15T09:47:10.514Z",
-      "lastUpdated": "2026-12-15T09:49:15.866Z",
+      "processedAt": "2026-12-16T05:47:57.561Z",
+      "scrapedAt": "2026-12-16T05:45:49.119Z",
+      "lastUpdated": "2026-12-16T05:47:57.561Z",
       "version": 1
     },
     {
@@ -159,15 +78,15 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-15T09:49:15.867Z",
-      "scrapedAt": "2026-12-15T09:47:10.515Z",
-      "lastUpdated": "2026-12-15T09:49:15.867Z",
+      "processedAt": "2026-12-16T05:47:57.582Z",
+      "scrapedAt": "2026-12-16T05:45:49.119Z",
+      "lastUpdated": "2026-12-16T05:47:57.582Z",
       "version": 1
     }
   ],
   "metadata": {
     "version": "1.0.0",
     "dataStructure": "ProcessedContest",
-    "lastUpdated": "2026-12-15T09:49:22.582Z"
+    "lastUpdated": "2026-12-16T05:48:04.272Z"
   }
 }

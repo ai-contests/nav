@@ -1,8 +1,66 @@
 {
   "platform": "civitai",
-  "timestamp": "2026-12-16T05:48:04.272Z",
-  "contestCount": 3,
+  "timestamp": "2026-12-16T20:59:28.989Z",
+  "contestCount": 5,
   "contests": [
+    {
+      "id": "c_c3a6513768e2",
+      "title": "Civitai Music: A Home for the Songs You Make",
+      "platform": "civitai",
+      "url": "https://civitai.com/events/3440",
+      "imageUrl": "",
+      "description": "Songs have their own place on Civitai now. Press play on the [Music](/music) page, keep browsing while it plays, and post a song of your own.",
+      "summary": "Songs have their own place on Civitai now. Press play on the [Music](/music) page, keep browsing while it plays, and post a song of your own....",
+      "contestType": "mixed",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-23T19:07:00.000Z",
+      "prize": "",
+      "tags": [
+        "ai"
+      ],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-16T20:59:20.551Z",
+      "scrapedAt": "2026-12-16T20:57:27.448Z",
+      "lastUpdated": "2026-12-16T20:59:20.551Z",
+      "version": 1
+    },
+    {
+      "id": "c_ef5b822efb74",
+      "title": "Models Landing Update: More Than One Long Feed",
+      "platform": "civitai",
+      "url": "https://civitai.com/events/3420",
+      "imageUrl": "",
+      "description": "The [models page](/models) now opens with a Spotlight, a Hot row and a row picked for you. Rather have the plain feed? Click the gear in the top right and switch any section off.",
+      "summary": "The [models page](/models) now opens with a Spotlight, a Hot row and a row picked for you. Rather have the plain feed? Click the gear in the top right and switch any section off....",
+      "contestType": "mixed",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-23T10:00:00.000Z",
+      "prize": "",
+      "tags": [
+        "ai"
+      ],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-16T20:59:20.550Z",
+      "scrapedAt": "2026-12-16T20:57:27.448Z",
+      "lastUpdated": "2026-12-16T20:59:20.550Z",
+      "version": 1
+    },
     {
       "id": "c_e85084a8b7bc",
       "title": "The Holiday Tree Farm is open",
@@ -25,9 +83,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-16T05:47:57.552Z",
-      "scrapedAt": "2026-12-16T05:45:49.119Z",
-      "lastUpdated": "2026-12-16T05:47:57.552Z",
+      "processedAt": "2026-12-16T20:59:20.547Z",
+      "scrapedAt": "2026-12-16T20:57:27.448Z",
+      "lastUpdated": "2026-12-16T20:59:20.547Z",
       "version": 1
     },
     {
@@ -52,9 +110,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-16T05:47:57.561Z",
-      "scrapedAt": "2026-12-16T05:45:49.119Z",
-      "lastUpdated": "2026-12-16T05:47:57.561Z",
+      "processedAt": "2026-12-16T20:59:20.754Z",
+      "scrapedAt": "2026-12-16T20:57:27.448Z",
+      "lastUpdated": "2026-12-16T20:59:20.754Z",
       "version": 1
     },
     {
@@ -78,15 +136,15 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-16T05:47:57.582Z",
-      "scrapedAt": "2026-12-16T05:45:49.119Z",
-      "lastUpdated": "2026-12-16T05:47:57.582Z",
+      "processedAt": "2026-12-16T20:59:21.749Z",
+      "scrapedAt": "2026-12-16T20:57:27.448Z",
+      "lastUpdated": "2026-12-16T20:59:21.749Z",
       "version": 1
     }
   ],
   "metadata": {
     "version": "1.0.0",
     "dataStructure": "ProcessedContest",
-    "lastUpdated": "2026-12-16T05:48:04.272Z"
+    "lastUpdated": "2026-12-16T20:59:28.989Z"
   }
 }

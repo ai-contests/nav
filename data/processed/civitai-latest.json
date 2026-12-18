@@ -1,7 +1,7 @@
 {
   "platform": "civitai",
-  "timestamp": "2026-12-17T17:52:22.528Z",
-  "contestCount": 5,
+  "timestamp": "2026-12-18T04:37:14.990Z",
+  "contestCount": 4,
   "contests": [
     {
       "id": "c_c3a6513768e2",
@@ -27,9 +27,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-17T17:52:13.530Z",
-      "scrapedAt": "2026-12-17T17:50:16.104Z",
-      "lastUpdated": "2026-12-17T17:52:13.530Z",
+      "processedAt": "2026-12-18T04:37:07.468Z",
+      "scrapedAt": "2026-12-18T04:35:10.071Z",
+      "lastUpdated": "2026-12-18T04:37:07.468Z",
       "version": 1
     },
     {
@@ -56,9 +56,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-17T17:52:13.569Z",
-      "scrapedAt": "2026-12-17T17:50:16.104Z",
-      "lastUpdated": "2026-12-17T17:52:13.569Z",
+      "processedAt": "2026-12-18T04:37:07.487Z",
+      "scrapedAt": "2026-12-18T04:35:10.071Z",
+      "lastUpdated": "2026-12-18T04:37:07.487Z",
       "version": 1
     },
     {
@@ -83,36 +83,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-17T17:52:13.592Z",
-      "scrapedAt": "2026-12-17T17:50:16.104Z",
-      "lastUpdated": "2026-12-17T17:52:13.592Z",
-      "version": 1
-    },
-    {
-      "id": "c_df738618e8a5",
-      "title": "Same Picture, Your Edit: FIBO 2.0 Crucibles with Bria",
-      "platform": "civitai",
-      "url": "https://civitai.com/events/2898",
-      "imageUrl": "",
-      "description": "Four FIBO 2.0 edit Crucibles over two and a half weeks, sponsored by Bria, with 750,000 Buzz up for grabs in each. Everyone starts from the same famous pictures, and the community judges. The final round, Then & Now, is open now.",
-      "summary": "Four FIBO 2.0 edit Crucibles over two and a half weeks, sponsored by Bria, with 750,000 Buzz up for grabs in each. Everyone starts from the same famous pictures, and the community judges. The final ro...",
-      "contestType": "mixed",
-      "status": "active",
-      "difficulty": "intermediate",
-      "deadline": "2026-12-18T00:12:00.000Z",
-      "prize": "Enter the Final Round",
-      "tags": [],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-17T17:52:13.801Z",
-      "scrapedAt": "2026-12-17T17:50:16.104Z",
-      "lastUpdated": "2026-12-17T17:52:13.801Z",
+      "processedAt": "2026-12-18T04:37:07.496Z",
+      "scrapedAt": "2026-12-18T04:35:10.071Z",
+      "lastUpdated": "2026-12-18T04:37:07.496Z",
       "version": 1
     },
     {
@@ -136,15 +109,15 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-17T17:52:14.816Z",
-      "scrapedAt": "2026-12-17T17:50:16.105Z",
-      "lastUpdated": "2026-12-17T17:52:14.816Z",
+      "processedAt": "2026-12-18T04:37:07.711Z",
+      "scrapedAt": "2026-12-18T04:35:10.071Z",
+      "lastUpdated": "2026-12-18T04:37:07.711Z",
       "version": 1
     }
   ],
   "metadata": {
     "version": "1.0.0",
     "dataStructure": "ProcessedContest",
-    "lastUpdated": "2026-12-17T17:52:22.528Z"
+    "lastUpdated": "2026-12-18T04:37:14.990Z"
   }
 }

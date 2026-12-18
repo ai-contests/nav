@@ -1,0 +1,123 @@
+{
+  "platform": "civitai",
+  "timestamp": "2026-12-18T04:37:14.990Z",
+  "contestCount": 4,
+  "contests": [
+    {
+      "id": "c_c3a6513768e2",
+      "title": "Civitai Music: A Home for the Songs You Make",
+      "platform": "civitai",
+      "url": "https://civitai.com/events/3440",
+      "imageUrl": "",
+      "description": "Songs have their own place on Civitai now. Press play on the [Music](/music) page, keep browsing while it plays, and post a song of your own.",
+      "summary": "Songs have their own place on Civitai now. Press play on the [Music](/music) page, keep browsing while it plays, and post a song of your own....",
+      "contestType": "mixed",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-23T19:07:00.000Z",
+      "prize": "",
+      "tags": [
+        "ai"
+      ],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-18T04:37:07.468Z",
+      "scrapedAt": "2026-12-18T04:35:10.071Z",
+      "lastUpdated": "2026-12-18T04:37:07.468Z",
+      "version": 1
+    },
+    {
+      "id": "c_ef5b822efb74",
+      "title": "Models Landing Update: More Than One Long Feed",
+      "platform": "civitai",
+      "url": "https://civitai.com/events/3420",
+      "imageUrl": "",
+      "description": "The [models page](/models) now opens with a Spotlight, a Hot row and a row picked for you. Rather have the plain feed? Click the gear in the top right and switch any section off.",
+      "summary": "The [models page](/models) now opens with a Spotlight, a Hot row and a row picked for you. Rather have the plain feed? Click the gear in the top right and switch any section off....",
+      "contestType": "mixed",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-23T10:00:00.000Z",
+      "prize": "",
+      "tags": [
+        "ai"
+      ],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-18T04:37:07.487Z",
+      "scrapedAt": "2026-12-18T04:35:10.071Z",
+      "lastUpdated": "2026-12-18T04:37:07.487Z",
+      "version": 1
+    },
+    {
+      "id": "c_e85084a8b7bc",
+      "title": "The Holiday Tree Farm is open",
+      "platform": "civitai",
+      "url": "https://civitai.com/events/3130",
+      "imageUrl": "",
+      "description": "Grab a free ornament and help fill the trees. Every full tree ships to the feed, and everyone who hangs one shares the rewards.",
+      "summary": "Grab a free ornament and help fill the trees. Every full tree ships to the feed, and everyone who hangs one shares the rewards....",
+      "contestType": "mixed",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2027-01-01T00:00:00.000Z",
+      "prize": "",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-18T04:37:07.496Z",
+      "scrapedAt": "2026-12-18T04:35:10.071Z",
+      "lastUpdated": "2026-12-18T04:37:07.496Z",
+      "version": 1
+    },
+    {
+      "id": "c_e95c1e823a3c",
+      "title": "FIBO 2.0 from Bria is in the generator",
+      "platform": "civitai",
+      "url": "https://civitai.com/events/2500",
+      "imageUrl": "",
+      "description": "Create with Dev, edit with up to 16 images in Edit Turbo. 36 Buzz an image, safe for work. [Read more](/articles/39099).",
+      "summary": "Create with Dev, edit with up to 16 images in Edit Turbo. 36 Buzz an image, safe for work. [Read more](/articles/39099)....",
+      "contestType": "image",
+      "status": "ended",
+      "difficulty": "intermediate",
+      "prize": "39099",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-18T04:37:07.711Z",
+      "scrapedAt": "2026-12-18T04:35:10.071Z",
+      "lastUpdated": "2026-12-18T04:37:07.711Z",
+      "version": 1
+    }
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "dataStructure": "ProcessedContest",
+    "lastUpdated": "2026-12-18T04:37:14.990Z"
+  }
+}

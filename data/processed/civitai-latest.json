@@ -1,8 +1,35 @@
 {
   "platform": "civitai",
-  "timestamp": "2026-12-18T17:36:20.676Z",
-  "contestCount": 4,
+  "timestamp": "2026-12-19T04:32:29.469Z",
+  "contestCount": 5,
   "contests": [
+    {
+      "id": "c_c0f320e2ac0d",
+      "title": "Qwen Image 2.1: Edits and Text, Now in the Generator",
+      "platform": "civitai",
+      "url": "https://civitai.com/events/3493",
+      "imageUrl": "",
+      "description": "Alibaba Cloud's image model for generation and editing, with text that comes out right. 38 Buzz for a standard image. Images you make here are yours to use commercially, under our Terms of Service.",
+      "summary": "Alibaba Cloud's image model for generation and editing, with text that comes out right. 38 Buzz for a standard image. Images you make here are yours to use commercially, under our Terms of Service....",
+      "contestType": "image",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-25T23:30:00.000Z",
+      "prize": "",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-19T04:32:21.200Z",
+      "scrapedAt": "2026-12-19T04:30:21.214Z",
+      "lastUpdated": "2026-12-19T04:32:21.200Z",
+      "version": 1
+    },
     {
       "id": "c_c3a6513768e2",
       "title": "Civitai Music: A Home for the Songs You Make",
@@ -27,9 +54,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-18T17:36:13.602Z",
-      "scrapedAt": "2026-12-18T17:34:08.654Z",
-      "lastUpdated": "2026-12-18T17:36:13.602Z",
+      "processedAt": "2026-12-19T04:32:21.203Z",
+      "scrapedAt": "2026-12-19T04:30:21.214Z",
+      "lastUpdated": "2026-12-19T04:32:21.203Z",
       "version": 1
     },
     {
@@ -56,9 +83,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-18T17:36:13.581Z",
-      "scrapedAt": "2026-12-18T17:34:08.654Z",
-      "lastUpdated": "2026-12-18T17:36:13.581Z",
+      "processedAt": "2026-12-19T04:32:21.202Z",
+      "scrapedAt": "2026-12-19T04:30:21.214Z",
+      "lastUpdated": "2026-12-19T04:32:21.202Z",
       "version": 1
     },
     {
@@ -83,9 +110,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-18T17:36:13.582Z",
-      "scrapedAt": "2026-12-18T17:34:08.654Z",
-      "lastUpdated": "2026-12-18T17:36:13.582Z",
+      "processedAt": "2026-12-19T04:32:21.383Z",
+      "scrapedAt": "2026-12-19T04:30:21.214Z",
+      "lastUpdated": "2026-12-19T04:32:21.383Z",
       "version": 1
     },
     {
@@ -109,15 +136,15 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-18T17:36:13.735Z",
-      "scrapedAt": "2026-12-18T17:34:08.654Z",
-      "lastUpdated": "2026-12-18T17:36:13.735Z",
+      "processedAt": "2026-12-19T04:32:22.374Z",
+      "scrapedAt": "2026-12-19T04:30:21.214Z",
+      "lastUpdated": "2026-12-19T04:32:22.374Z",
       "version": 1
     }
   ],
   "metadata": {
     "version": "1.0.0",
     "dataStructure": "ProcessedContest",
-    "lastUpdated": "2026-12-18T17:36:20.676Z"
+    "lastUpdated": "2026-12-19T04:32:29.469Z"
   }
 }

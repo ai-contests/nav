@@ -1,6 +1,6 @@
 {
   "platform": "zindi",
-  "timestamp": "2026-12-19T04:32:29.471Z",
+  "timestamp": "2026-12-19T16:48:13.274Z",
   "contestCount": 20,
   "contests": [
     {
@@ -26,9 +26,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-19T04:32:24.726Z",
-      "scrapedAt": "2026-12-19T04:31:24.179Z",
-      "lastUpdated": "2026-12-19T04:32:24.726Z",
+      "processedAt": "2026-12-19T16:48:08.842Z",
+      "scrapedAt": "2026-12-19T16:47:06.896Z",
+      "lastUpdated": "2026-12-19T16:48:08.842Z",
       "version": 1
     },
     {
@@ -42,7 +42,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2027-01-14T04:31:24.179Z",
+      "deadline": "2027-01-13T16:47:06.896Z",
       "prize": "€25 000 EUR",
       "tags": [],
       "aiTools": [
@@ -53,9 +53,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-19T04:32:24.724Z",
-      "scrapedAt": "2026-12-19T04:31:24.179Z",
-      "lastUpdated": "2026-12-19T04:32:24.724Z",
+      "processedAt": "2026-12-19T16:48:08.837Z",
+      "scrapedAt": "2026-12-19T16:47:06.897Z",
+      "lastUpdated": "2026-12-19T16:48:08.837Z",
       "version": 1
     },
     {
@@ -81,9 +81,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-19T04:32:24.732Z",
-      "scrapedAt": "2026-12-19T04:31:24.180Z",
-      "lastUpdated": "2026-12-19T04:32:24.732Z",
+      "processedAt": "2026-12-19T16:48:08.849Z",
+      "scrapedAt": "2026-12-19T16:47:06.897Z",
+      "lastUpdated": "2026-12-19T16:48:08.849Z",
       "version": 1
     },
     {
@@ -107,9 +107,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-19T04:32:24.896Z",
-      "scrapedAt": "2026-12-19T04:31:24.180Z",
-      "lastUpdated": "2026-12-19T04:32:24.896Z",
+      "processedAt": "2026-12-19T16:48:08.951Z",
+      "scrapedAt": "2026-12-19T16:47:06.897Z",
+      "lastUpdated": "2026-12-19T16:48:08.951Z",
       "version": 1
     },
     {
@@ -123,7 +123,7 @@
       "contestType": "mixed",
       "status": "upcoming",
       "difficulty": "intermediate",
-      "deadline": "2027-01-15T04:31:24.180Z",
+      "deadline": "2027-01-15T16:47:06.897Z",
       "prize": "$10 000 USD",
       "tags": [],
       "aiTools": [
@@ -134,9 +134,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-19T04:32:25.899Z",
-      "scrapedAt": "2026-12-19T04:31:24.180Z",
-      "lastUpdated": "2026-12-19T04:32:25.899Z",
+      "processedAt": "2026-12-19T16:48:09.949Z",
+      "scrapedAt": "2026-12-19T16:47:06.897Z",
+      "lastUpdated": "2026-12-19T16:48:09.949Z",
       "version": 1
     },
     {
@@ -162,87 +162,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-19T04:32:25.901Z",
-      "scrapedAt": "2026-12-19T04:31:24.181Z",
-      "lastUpdated": "2026-12-19T04:32:25.901Z",
-      "version": 1
-    },
-    {
-      "id": "c_7cc2c5315626",
-      "title": "Dis-Chem Product Data Enrichment Challenge",
-      "platform": "zindi",
-      "url": "https://zindi.africa/competitions/dischem-product-data-entichment-challenge",
-      "imageUrl": "",
-      "description": "",
-      "summary": "undefined...",
-      "contestType": "mixed",
-      "status": "ended",
-      "difficulty": "intermediate",
-      "prize": "$5 000 USD",
-      "tags": [],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-19T04:32:25.905Z",
-      "scrapedAt": "2026-12-19T04:31:24.181Z",
-      "lastUpdated": "2026-12-19T04:32:25.905Z",
-      "version": 1
-    },
-    {
-      "id": "c_ec57e05c789f",
-      "title": "BENIN Fongbe Tonal ASR Challenge",
-      "platform": "zindi",
-      "url": "https://zindi.africa/competitions/frugal-tonal-asr-challenge-for-fongbe",
-      "imageUrl": "",
-      "description": "",
-      "summary": "undefined...",
-      "contestType": "mixed",
-      "status": "ended",
-      "difficulty": "intermediate",
-      "prize": "$5 000 USD",
-      "tags": [],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-19T04:32:25.902Z",
-      "scrapedAt": "2026-12-19T04:31:24.182Z",
-      "lastUpdated": "2026-12-19T04:32:25.902Z",
-      "version": 1
-    },
-    {
-      "id": "c_d0302f2c6c51",
-      "title": "Underwater Vessel Noise Challenge by the French Embassy in South Africa",
-      "platform": "zindi",
-      "url": "https://zindi.africa/competitions/french-embassy-underwater-vessel-noise-challenge",
-      "imageUrl": "",
-      "description": "",
-      "summary": "undefined...",
-      "contestType": "mixed",
-      "status": "ended",
-      "difficulty": "intermediate",
-      "prize": "$5 000 USD",
-      "tags": [],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-19T04:32:26.078Z",
-      "scrapedAt": "2026-12-19T04:31:24.182Z",
-      "lastUpdated": "2026-12-19T04:32:26.078Z",
+      "processedAt": "2026-12-19T16:48:09.946Z",
+      "scrapedAt": "2026-12-19T16:47:06.897Z",
+      "lastUpdated": "2026-12-19T16:48:09.946Z",
       "version": 1
     },
     {
@@ -266,9 +188,87 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-19T04:32:27.073Z",
-      "scrapedAt": "2026-12-19T04:31:24.183Z",
-      "lastUpdated": "2026-12-19T04:32:27.073Z",
+      "processedAt": "2026-12-19T16:48:09.959Z",
+      "scrapedAt": "2026-12-19T16:47:06.897Z",
+      "lastUpdated": "2026-12-19T16:48:09.959Z",
+      "version": 1
+    },
+    {
+      "id": "c_d0302f2c6c51",
+      "title": "Underwater Vessel Noise Challenge by the French Embassy in South Africa",
+      "platform": "zindi",
+      "url": "https://zindi.africa/competitions/french-embassy-underwater-vessel-noise-challenge",
+      "imageUrl": "",
+      "description": "",
+      "summary": "undefined...",
+      "contestType": "mixed",
+      "status": "ended",
+      "difficulty": "intermediate",
+      "prize": "$5 000 USD",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-19T16:48:09.957Z",
+      "scrapedAt": "2026-12-19T16:47:06.897Z",
+      "lastUpdated": "2026-12-19T16:48:09.957Z",
+      "version": 1
+    },
+    {
+      "id": "c_7cc2c5315626",
+      "title": "Dis-Chem Product Data Enrichment Challenge",
+      "platform": "zindi",
+      "url": "https://zindi.africa/competitions/dischem-product-data-entichment-challenge",
+      "imageUrl": "",
+      "description": "",
+      "summary": "undefined...",
+      "contestType": "mixed",
+      "status": "ended",
+      "difficulty": "intermediate",
+      "prize": "$5 000 USD",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-19T16:48:10.061Z",
+      "scrapedAt": "2026-12-19T16:47:06.897Z",
+      "lastUpdated": "2026-12-19T16:48:10.061Z",
+      "version": 1
+    },
+    {
+      "id": "c_ec57e05c789f",
+      "title": "BENIN Fongbe Tonal ASR Challenge",
+      "platform": "zindi",
+      "url": "https://zindi.africa/competitions/frugal-tonal-asr-challenge-for-fongbe",
+      "imageUrl": "",
+      "description": "",
+      "summary": "undefined...",
+      "contestType": "mixed",
+      "status": "ended",
+      "difficulty": "intermediate",
+      "prize": "$5 000 USD",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-19T16:48:11.064Z",
+      "scrapedAt": "2026-12-19T16:47:06.897Z",
+      "lastUpdated": "2026-12-19T16:48:11.064Z",
       "version": 1
     },
     {
@@ -292,9 +292,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-19T04:32:27.071Z",
-      "scrapedAt": "2026-12-19T04:31:24.184Z",
-      "lastUpdated": "2026-12-19T04:32:27.071Z",
+      "processedAt": "2026-12-19T16:48:11.051Z",
+      "scrapedAt": "2026-12-19T16:47:06.897Z",
+      "lastUpdated": "2026-12-19T16:48:11.051Z",
       "version": 1
     },
     {
@@ -318,9 +318,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-19T04:32:27.087Z",
-      "scrapedAt": "2026-12-19T04:31:24.184Z",
-      "lastUpdated": "2026-12-19T04:32:27.087Z",
+      "processedAt": "2026-12-19T16:48:11.060Z",
+      "scrapedAt": "2026-12-19T16:47:06.898Z",
+      "lastUpdated": "2026-12-19T16:48:11.060Z",
       "version": 1
     },
     {
@@ -344,9 +344,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-19T04:32:27.074Z",
-      "scrapedAt": "2026-12-19T04:31:24.185Z",
-      "lastUpdated": "2026-12-19T04:32:27.074Z",
+      "processedAt": "2026-12-19T16:48:11.062Z",
+      "scrapedAt": "2026-12-19T16:47:06.898Z",
+      "lastUpdated": "2026-12-19T16:48:11.062Z",
       "version": 1
     },
     {
@@ -370,9 +370,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-19T04:32:27.273Z",
-      "scrapedAt": "2026-12-19T04:31:24.185Z",
-      "lastUpdated": "2026-12-19T04:32:27.273Z",
+      "processedAt": "2026-12-19T16:48:11.154Z",
+      "scrapedAt": "2026-12-19T16:47:06.898Z",
+      "lastUpdated": "2026-12-19T16:48:11.154Z",
       "version": 1
     },
     {
@@ -396,9 +396,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-19T04:32:28.282Z",
-      "scrapedAt": "2026-12-19T04:31:24.185Z",
-      "lastUpdated": "2026-12-19T04:32:28.282Z",
+      "processedAt": "2026-12-19T16:48:12.164Z",
+      "scrapedAt": "2026-12-19T16:47:06.898Z",
+      "lastUpdated": "2026-12-19T16:48:12.164Z",
       "version": 1
     },
     {
@@ -423,9 +423,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-19T04:32:28.288Z",
-      "scrapedAt": "2026-12-19T04:31:24.194Z",
-      "lastUpdated": "2026-12-19T04:32:28.288Z",
+      "processedAt": "2026-12-19T16:48:12.162Z",
+      "scrapedAt": "2026-12-19T16:47:06.898Z",
+      "lastUpdated": "2026-12-19T16:48:12.162Z",
       "version": 1
     },
     {
@@ -449,9 +449,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-19T04:32:28.288Z",
-      "scrapedAt": "2026-12-19T04:31:24.194Z",
-      "lastUpdated": "2026-12-19T04:32:28.288Z",
+      "processedAt": "2026-12-19T16:48:12.165Z",
+      "scrapedAt": "2026-12-19T16:47:06.898Z",
+      "lastUpdated": "2026-12-19T16:48:12.165Z",
       "version": 1
     },
     {
@@ -475,9 +475,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-19T04:32:28.287Z",
-      "scrapedAt": "2026-12-19T04:31:24.194Z",
-      "lastUpdated": "2026-12-19T04:32:28.287Z",
+      "processedAt": "2026-12-19T16:48:12.164Z",
+      "scrapedAt": "2026-12-19T16:47:06.898Z",
+      "lastUpdated": "2026-12-19T16:48:12.164Z",
       "version": 1
     },
     {
@@ -501,9 +501,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-19T04:32:28.451Z",
-      "scrapedAt": "2026-12-19T04:31:24.195Z",
-      "lastUpdated": "2026-12-19T04:32:28.451Z",
+      "processedAt": "2026-12-19T16:48:12.265Z",
+      "scrapedAt": "2026-12-19T16:47:06.899Z",
+      "lastUpdated": "2026-12-19T16:48:12.265Z",
       "version": 1
     },
     {
@@ -527,15 +527,15 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-19T04:32:29.464Z",
-      "scrapedAt": "2026-12-19T04:31:24.195Z",
-      "lastUpdated": "2026-12-19T04:32:29.464Z",
+      "processedAt": "2026-12-19T16:48:13.265Z",
+      "scrapedAt": "2026-12-19T16:47:06.899Z",
+      "lastUpdated": "2026-12-19T16:48:13.265Z",
       "version": 1
     }
   ],
   "metadata": {
     "version": "1.0.0",
     "dataStructure": "ProcessedContest",
-    "lastUpdated": "2026-12-19T04:32:29.471Z"
+    "lastUpdated": "2026-12-19T16:48:13.274Z"
   }
 }

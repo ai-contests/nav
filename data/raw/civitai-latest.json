@@ -1,6 +1,6 @@
 {
   "platform": "civitai",
-  "timestamp": "2026-12-19T16:48:00.405Z",
+  "timestamp": "2026-12-20T04:14:19.029Z",
   "contestCount": 5,
   "contests": [
     {
@@ -11,7 +11,7 @@
       "deadline": "2026-12-25T23:30:00.000Z",
       "prize": "",
       "rawHtml": "{\"updatedAt\":\"2026-12-18T23:18:47.024Z\",\"endsAt\":\"2026-12-25T23:30:00.000Z\",\"id\":3493,\"title\":\"Qwen Image 2.1: Edits and Text, Now in the Generator\",\"content\":\"Alibaba Cloud's image model for generation and editing, with text that comes out right. 38 Buzz for a standard image. Images you make here are yours to use commercially, under our Terms of Service.\",\"color\":\"violet\",\"emoji\":null,\"createdAt\":\"2026-12-18T20:55:14.489Z\",\"startsAt\":\"2026-12-18T23:30:00.000Z\",\"metadata\":{\"type\":\"site\",\"image\":\"ca711885-fefa-4ff5-bc77-431e610bb741\",\"actions\":[{\"link\":\"/generate?modelVersionId=3352534\",\"type\":\"button\",\"linkText\":\"Try Qwen Image 2.1\"},{\"link\":\"/articles/41705\",\"type\":\"button\",\"linkText\":\"Read more\"}],\"colSpan\":6,\"statusPage\":false,\"dismissible\":true,\"targetAudience\":\"all\"}}",
-      "scrapedAt": "2026-12-19T16:46:00.716Z",
+      "scrapedAt": "2026-12-20T04:12:27.661Z",
       "metadata": {
         "updatedAt": "2026-12-18T23:18:47.024Z",
         "endsAt": "2026-12-25T23:30:00.000Z",
@@ -52,7 +52,7 @@
       "deadline": "2026-12-23T19:07:00.000Z",
       "prize": "",
       "rawHtml": "{\"updatedAt\":\"2026-12-16T19:08:09.322Z\",\"endsAt\":\"2026-12-23T19:07:00.000Z\",\"id\":3440,\"title\":\"Civitai Music: A Home for the Songs You Make\",\"content\":\"Songs have their own place on Civitai now. Press play on the [Music](/music) page, keep browsing while it plays, and post a song of your own.\",\"color\":\"violet\",\"emoji\":null,\"createdAt\":\"2026-12-16T19:08:09.322Z\",\"startsAt\":\"2026-12-16T19:08:08.810Z\",\"metadata\":{\"type\":\"site\",\"image\":\"35ccc706-e477-4ab3-a230-1afe4744f02c\",\"actions\":[{\"link\":\"/articles/41441\",\"type\":\"button\",\"linkText\":\"See how it works\"}],\"colSpan\":6,\"statusPage\":false,\"dismissible\":true,\"targetAudience\":\"all\"}}",
-      "scrapedAt": "2026-12-19T16:46:00.716Z",
+      "scrapedAt": "2026-12-20T04:12:27.661Z",
       "metadata": {
         "updatedAt": "2026-12-16T19:08:09.322Z",
         "endsAt": "2026-12-23T19:07:00.000Z",
@@ -88,7 +88,7 @@
       "deadline": "2026-12-23T10:00:00.000Z",
       "prize": "",
       "rawHtml": "{\"updatedAt\":\"2026-12-16T10:00:21.248Z\",\"endsAt\":\"2026-12-23T10:00:00.000Z\",\"id\":3420,\"title\":\"Models Landing Update: More Than One Long Feed\",\"content\":\"The [models page](/models) now opens with a Spotlight, a Hot row and a row picked for you. Rather have the plain feed? Click the gear in the top right and switch any section off.\",\"color\":\"violet\",\"emoji\":null,\"createdAt\":\"2026-12-16T10:00:21.248Z\",\"startsAt\":\"2026-12-16T10:00:20.712Z\",\"metadata\":{\"type\":\"site\",\"image\":\"fd7eb839-c9f4-4b8f-a249-8f31b5ec3b7d\",\"actions\":[{\"link\":\"/articles/41456\",\"type\":\"button\",\"linkText\":\"See what's new\"}],\"colSpan\":6,\"statusPage\":false,\"dismissible\":true,\"targetAudience\":\"all\"}}",
-      "scrapedAt": "2026-12-19T16:46:00.716Z",
+      "scrapedAt": "2026-12-20T04:12:27.661Z",
       "metadata": {
         "updatedAt": "2026-12-16T10:00:21.248Z",
         "endsAt": "2026-12-23T10:00:00.000Z",
@@ -124,7 +124,7 @@
       "deadline": "2027-01-01T00:00:00.000Z",
       "prize": "",
       "rawHtml": "{\"updatedAt\":\"2026-12-09T16:08:13.803Z\",\"endsAt\":\"2027-01-01T00:00:00.000Z\",\"id\":3130,\"title\":\"The Holiday Tree Farm is open\",\"content\":\"Grab a free ornament and help fill the trees. Every full tree ships to the feed, and everyone who hangs one shares the rewards.\",\"color\":\"blue\",\"emoji\":null,\"createdAt\":\"2026-12-09T03:32:35.286Z\",\"startsAt\":\"2026-12-09T16:00:00.000Z\",\"metadata\":{\"type\":\"site\",\"image\":\"99447a6b-bed3-4e88-92fd-f0eec5a3e551\",\"actions\":[{\"link\":\"/events/treefarm2026\",\"type\":\"button\",\"linkText\":\"Hang yours →\"}],\"colSpan\":6,\"statusPage\":false,\"dismissible\":true,\"targetAudience\":\"all\"}}",
-      "scrapedAt": "2026-12-19T16:46:00.716Z",
+      "scrapedAt": "2026-12-20T04:12:27.661Z",
       "metadata": {
         "updatedAt": "2026-12-09T16:08:13.803Z",
         "endsAt": "2027-01-01T00:00:00.000Z",
@@ -159,7 +159,7 @@
       "url": "https://civitai.com/events/2500",
       "prize": "39099",
       "rawHtml": "{\"updatedAt\":\"2026-11-18T00:18:04.469Z\",\"endsAt\":null,\"id\":2500,\"title\":\"FIBO 2.0 from Bria is in the generator\",\"content\":\"Create with Dev, edit with up to 16 images in Edit Turbo. 36 Buzz an image, safe for work. [Read more](/articles/39099).\",\"color\":\"violet\",\"emoji\":null,\"createdAt\":\"2026-11-17T23:16:33.625Z\",\"startsAt\":\"2026-11-18T00:17:56.453Z\",\"metadata\":{\"type\":\"site\",\"image\":\"1c3304fe-a58e-496a-b29b-1d67bd8f64a0\",\"actions\":[{\"link\":\"/generate?modelVersionId=3469179\",\"type\":\"button\",\"linkText\":\"Try FIBO 2.0\"}],\"colSpan\":6,\"statusPage\":false,\"dismissible\":true,\"targetAudience\":\"all\"}}",
-      "scrapedAt": "2026-12-19T16:46:00.716Z",
+      "scrapedAt": "2026-12-20T04:12:27.661Z",
       "metadata": {
         "updatedAt": "2026-11-18T00:18:04.469Z",
         "endsAt": null,

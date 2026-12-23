@@ -1,7 +1,7 @@
 {
   "platform": "civitai",
-  "timestamp": "2026-12-23T05:22:29.518Z",
-  "contestCount": 5,
+  "timestamp": "2026-12-23T18:54:50.167Z",
+  "contestCount": 4,
   "contests": [
     {
       "id": "c_c0f320e2ac0d",
@@ -25,9 +25,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-23T05:22:20.748Z",
-      "scrapedAt": "2026-12-23T05:20:33.118Z",
-      "lastUpdated": "2026-12-23T05:22:20.748Z",
+      "processedAt": "2026-12-23T18:54:43.643Z",
+      "scrapedAt": "2026-12-23T18:52:47.078Z",
+      "lastUpdated": "2026-12-23T18:54:43.643Z",
       "version": 1
     },
     {
@@ -54,38 +54,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-23T05:22:20.772Z",
-      "scrapedAt": "2026-12-23T05:20:33.118Z",
-      "lastUpdated": "2026-12-23T05:22:20.772Z",
-      "version": 1
-    },
-    {
-      "id": "c_ef5b822efb74",
-      "title": "Models Landing Update: More Than One Long Feed",
-      "platform": "civitai",
-      "url": "https://civitai.com/events/3420",
-      "imageUrl": "",
-      "description": "The [models page](/models) now opens with a Spotlight, a Hot row and a row picked for you. Rather have the plain feed? Click the gear in the top right and switch any section off.",
-      "summary": "The [models page](/models) now opens with a Spotlight, a Hot row and a row picked for you. Rather have the plain feed? Click the gear in the top right and switch any section off....",
-      "contestType": "mixed",
-      "status": "active",
-      "difficulty": "intermediate",
-      "deadline": "2026-12-23T10:00:00.000Z",
-      "prize": "",
-      "tags": [
-        "ai"
-      ],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-23T05:22:20.766Z",
-      "scrapedAt": "2026-12-23T05:20:33.118Z",
-      "lastUpdated": "2026-12-23T05:22:20.766Z",
+      "processedAt": "2026-12-23T18:54:43.644Z",
+      "scrapedAt": "2026-12-23T18:52:47.078Z",
+      "lastUpdated": "2026-12-23T18:54:43.644Z",
       "version": 1
     },
     {
@@ -110,9 +81,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-23T05:22:21.018Z",
-      "scrapedAt": "2026-12-23T05:20:33.118Z",
-      "lastUpdated": "2026-12-23T05:22:21.018Z",
+      "processedAt": "2026-12-23T18:54:43.646Z",
+      "scrapedAt": "2026-12-23T18:52:47.078Z",
+      "lastUpdated": "2026-12-23T18:54:43.646Z",
       "version": 1
     },
     {
@@ -136,15 +107,15 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-23T05:22:21.982Z",
-      "scrapedAt": "2026-12-23T05:20:33.118Z",
-      "lastUpdated": "2026-12-23T05:22:21.982Z",
+      "processedAt": "2026-12-23T18:54:43.713Z",
+      "scrapedAt": "2026-12-23T18:52:47.078Z",
+      "lastUpdated": "2026-12-23T18:54:43.713Z",
       "version": 1
     }
   ],
   "metadata": {
     "version": "1.0.0",
     "dataStructure": "ProcessedContest",
-    "lastUpdated": "2026-12-23T05:22:29.518Z"
+    "lastUpdated": "2026-12-23T18:54:50.167Z"
   }
 }

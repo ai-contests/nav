@@ -1,7 +1,7 @@
 {
   "platform": "civitai",
-  "timestamp": "2026-12-23T18:54:50.167Z",
-  "contestCount": 4,
+  "timestamp": "2026-12-24T05:29:07.499Z",
+  "contestCount": 3,
   "contests": [
     {
       "id": "c_c0f320e2ac0d",
@@ -25,38 +25,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-23T18:54:43.643Z",
-      "scrapedAt": "2026-12-23T18:52:47.078Z",
-      "lastUpdated": "2026-12-23T18:54:43.643Z",
-      "version": 1
-    },
-    {
-      "id": "c_c3a6513768e2",
-      "title": "Civitai Music: A Home for the Songs You Make",
-      "platform": "civitai",
-      "url": "https://civitai.com/events/3440",
-      "imageUrl": "",
-      "description": "Songs have their own place on Civitai now. Press play on the [Music](/music) page, keep browsing while it plays, and post a song of your own.",
-      "summary": "Songs have their own place on Civitai now. Press play on the [Music](/music) page, keep browsing while it plays, and post a song of your own....",
-      "contestType": "mixed",
-      "status": "active",
-      "difficulty": "intermediate",
-      "deadline": "2026-12-23T19:07:00.000Z",
-      "prize": "",
-      "tags": [
-        "ai"
-      ],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-23T18:54:43.644Z",
-      "scrapedAt": "2026-12-23T18:52:47.078Z",
-      "lastUpdated": "2026-12-23T18:54:43.644Z",
+      "processedAt": "2026-12-24T05:29:01.229Z",
+      "scrapedAt": "2026-12-24T05:27:09.447Z",
+      "lastUpdated": "2026-12-24T05:29:01.229Z",
       "version": 1
     },
     {
@@ -81,9 +52,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-23T18:54:43.646Z",
-      "scrapedAt": "2026-12-23T18:52:47.078Z",
-      "lastUpdated": "2026-12-23T18:54:43.646Z",
+      "processedAt": "2026-12-24T05:29:01.236Z",
+      "scrapedAt": "2026-12-24T05:27:09.447Z",
+      "lastUpdated": "2026-12-24T05:29:01.236Z",
       "version": 1
     },
     {
@@ -107,15 +78,15 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-23T18:54:43.713Z",
-      "scrapedAt": "2026-12-23T18:52:47.078Z",
-      "lastUpdated": "2026-12-23T18:54:43.713Z",
+      "processedAt": "2026-12-24T05:29:01.231Z",
+      "scrapedAt": "2026-12-24T05:27:09.448Z",
+      "lastUpdated": "2026-12-24T05:29:01.231Z",
       "version": 1
     }
   ],
   "metadata": {
     "version": "1.0.0",
     "dataStructure": "ProcessedContest",
-    "lastUpdated": "2026-12-23T18:54:50.167Z"
+    "lastUpdated": "2026-12-24T05:29:07.499Z"
   }
 }

@@ -1,0 +1,92 @@
+{
+  "platform": "civitai",
+  "timestamp": "2026-12-25T05:10:47.734Z",
+  "contestCount": 3,
+  "contests": [
+    {
+      "id": "c_c0f320e2ac0d",
+      "title": "Qwen Image 2.1: Edits and Text, Now in the Generator",
+      "platform": "civitai",
+      "url": "https://civitai.com/events/3493",
+      "imageUrl": "",
+      "description": "Alibaba Cloud's image model for generation and editing, with text that comes out right. 38 Buzz for a standard image. Images you make here are yours to use commercially, under our Terms of Service.",
+      "summary": "Alibaba Cloud's image model for generation and editing, with text that comes out right. 38 Buzz for a standard image. Images you make here are yours to use commercially, under our Terms of Service....",
+      "contestType": "image",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2026-12-25T23:30:00.000Z",
+      "prize": "",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-25T05:10:40.080Z",
+      "scrapedAt": "2026-12-25T05:08:49.266Z",
+      "lastUpdated": "2026-12-25T05:10:40.080Z",
+      "version": 1
+    },
+    {
+      "id": "c_e85084a8b7bc",
+      "title": "The Holiday Tree Farm is open",
+      "platform": "civitai",
+      "url": "https://civitai.com/events/3130",
+      "imageUrl": "",
+      "description": "Grab a free ornament and help fill the trees. Every full tree ships to the feed, and everyone who hangs one shares the rewards.",
+      "summary": "Grab a free ornament and help fill the trees. Every full tree ships to the feed, and everyone who hangs one shares the rewards....",
+      "contestType": "mixed",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2027-01-01T00:00:00.000Z",
+      "prize": "",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-25T05:10:40.044Z",
+      "scrapedAt": "2026-12-25T05:08:49.266Z",
+      "lastUpdated": "2026-12-25T05:10:40.044Z",
+      "version": 1
+    },
+    {
+      "id": "c_e95c1e823a3c",
+      "title": "FIBO 2.0 from Bria is in the generator",
+      "platform": "civitai",
+      "url": "https://civitai.com/events/2500",
+      "imageUrl": "",
+      "description": "Create with Dev, edit with up to 16 images in Edit Turbo. 36 Buzz an image, safe for work. [Read more](/articles/39099).",
+      "summary": "Create with Dev, edit with up to 16 images in Edit Turbo. 36 Buzz an image, safe for work. [Read more](/articles/39099)....",
+      "contestType": "image",
+      "status": "ended",
+      "difficulty": "intermediate",
+      "prize": "39099",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2026-12-25T05:10:40.117Z",
+      "scrapedAt": "2026-12-25T05:08:49.266Z",
+      "lastUpdated": "2026-12-25T05:10:40.117Z",
+      "version": 1
+    }
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "dataStructure": "ProcessedContest",
+    "lastUpdated": "2026-12-25T05:10:47.734Z"
+  }
+}

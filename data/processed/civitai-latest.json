@@ -1,35 +1,8 @@
 {
   "platform": "civitai",
-  "timestamp": "2026-12-25T18:34:39.951Z",
-  "contestCount": 3,
+  "timestamp": "2026-12-26T05:08:23.895Z",
+  "contestCount": 2,
   "contests": [
-    {
-      "id": "c_c0f320e2ac0d",
-      "title": "Qwen Image 2.1: Edits and Text, Now in the Generator",
-      "platform": "civitai",
-      "url": "https://civitai.com/events/3493",
-      "imageUrl": "",
-      "description": "Alibaba Cloud's image model for generation and editing, with text that comes out right. 38 Buzz for a standard image. Images you make here are yours to use commercially, under our Terms of Service.",
-      "summary": "Alibaba Cloud's image model for generation and editing, with text that comes out right. 38 Buzz for a standard image. Images you make here are yours to use commercially, under our Terms of Service....",
-      "contestType": "image",
-      "status": "active",
-      "difficulty": "intermediate",
-      "deadline": "2026-12-25T23:30:00.000Z",
-      "prize": "",
-      "tags": [],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-25T18:34:32.482Z",
-      "scrapedAt": "2026-12-25T18:32:49.225Z",
-      "lastUpdated": "2026-12-25T18:34:32.482Z",
-      "version": 1
-    },
     {
       "id": "c_e85084a8b7bc",
       "title": "The Holiday Tree Farm is open",
@@ -52,9 +25,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-25T18:34:32.510Z",
-      "scrapedAt": "2026-12-25T18:32:49.225Z",
-      "lastUpdated": "2026-12-25T18:34:32.510Z",
+      "processedAt": "2026-12-26T05:08:17.200Z",
+      "scrapedAt": "2026-12-26T05:06:21.533Z",
+      "lastUpdated": "2026-12-26T05:08:17.200Z",
       "version": 1
     },
     {
@@ -78,15 +51,15 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-25T18:34:32.550Z",
-      "scrapedAt": "2026-12-25T18:32:49.225Z",
-      "lastUpdated": "2026-12-25T18:34:32.550Z",
+      "processedAt": "2026-12-26T05:08:17.205Z",
+      "scrapedAt": "2026-12-26T05:06:21.533Z",
+      "lastUpdated": "2026-12-26T05:08:17.205Z",
       "version": 1
     }
   ],
   "metadata": {
     "version": "1.0.0",
     "dataStructure": "ProcessedContest",
-    "lastUpdated": "2026-12-25T18:34:39.951Z"
+    "lastUpdated": "2026-12-26T05:08:23.895Z"
   }
 }

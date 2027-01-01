@@ -1,35 +1,8 @@
 {
   "platform": "civitai",
-  "timestamp": "2026-12-31T19:43:38.219Z",
-  "contestCount": 2,
+  "timestamp": "2027-01-01T06:00:04.655Z",
+  "contestCount": 1,
   "contests": [
-    {
-      "id": "c_e85084a8b7bc",
-      "title": "The Holiday Tree Farm is open",
-      "platform": "civitai",
-      "url": "https://civitai.com/events/3130",
-      "imageUrl": "",
-      "description": "Grab a free ornament and help fill the trees. Every full tree ships to the feed, and everyone who hangs one shares the rewards.",
-      "summary": "Grab a free ornament and help fill the trees. Every full tree ships to the feed, and everyone who hangs one shares the rewards....",
-      "contestType": "mixed",
-      "status": "active",
-      "difficulty": "intermediate",
-      "deadline": "2027-01-01T00:00:00.000Z",
-      "prize": "",
-      "tags": [],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:31.896Z",
-      "scrapedAt": "2026-12-31T19:41:42.448Z",
-      "lastUpdated": "2026-12-31T19:43:31.896Z",
-      "version": 1
-    },
     {
       "id": "c_e95c1e823a3c",
       "title": "FIBO 2.0 from Bria is in the generator",
@@ -51,15 +24,15 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:31.892Z",
-      "scrapedAt": "2026-12-31T19:41:42.448Z",
-      "lastUpdated": "2026-12-31T19:43:31.892Z",
+      "processedAt": "2027-01-01T05:59:57.361Z",
+      "scrapedAt": "2027-01-01T05:58:06.171Z",
+      "lastUpdated": "2027-01-01T05:59:57.361Z",
       "version": 1
     }
   ],
   "metadata": {
     "version": "1.0.0",
     "dataStructure": "ProcessedContest",
-    "lastUpdated": "2026-12-31T19:43:38.219Z"
+    "lastUpdated": "2027-01-01T06:00:04.655Z"
   }
 }

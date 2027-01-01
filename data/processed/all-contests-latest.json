@@ -1,7 +1,7 @@
 {
   "platform": "all",
-  "timestamp": "2026-12-31T19:43:38.254Z",
-  "contestCount": 39,
+  "timestamp": "2027-01-01T06:00:04.658Z",
+  "contestCount": 38,
   "contests": [
     {
       "id": "c_8028e73d2ed6",
@@ -14,7 +14,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2100-11-01T19:42:40.956Z",
+      "deadline": "2100-11-01T05:59:01.690Z",
       "prize": "TBD",
       "tags": [
         "Benchmark Challenge: Running"
@@ -27,9 +27,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:29.947Z",
-      "scrapedAt": "2026-12-31T19:42:40.956Z",
-      "lastUpdated": "2026-12-31T19:43:29.947Z",
+      "processedAt": "2027-01-01T05:59:55.205Z",
+      "scrapedAt": "2027-01-01T05:59:01.690Z",
+      "lastUpdated": "2027-01-01T05:59:55.205Z",
       "version": 1
     },
     {
@@ -43,7 +43,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2030-08-14T19:42:40.956Z",
+      "deadline": "2030-08-15T05:59:01.691Z",
       "prize": "TBD",
       "tags": [],
       "aiTools": [
@@ -54,9 +54,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:30.827Z",
-      "scrapedAt": "2026-12-31T19:42:40.956Z",
-      "lastUpdated": "2026-12-31T19:43:30.827Z",
+      "processedAt": "2027-01-01T05:59:56.146Z",
+      "scrapedAt": "2027-01-01T05:59:01.691Z",
+      "lastUpdated": "2027-01-01T05:59:56.146Z",
       "version": 1
     },
     {
@@ -70,7 +70,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2045-08-31T19:42:40.956Z",
+      "deadline": "2045-09-01T05:59:01.692Z",
       "prize": "TBD",
       "tags": [],
       "aiTools": [
@@ -81,9 +81,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:30.832Z",
-      "scrapedAt": "2026-12-31T19:42:40.956Z",
-      "lastUpdated": "2026-12-31T19:43:30.832Z",
+      "processedAt": "2027-01-01T05:59:56.150Z",
+      "scrapedAt": "2027-01-01T05:59:01.692Z",
+      "lastUpdated": "2027-01-01T05:59:56.150Z",
       "version": 1
     },
     {
@@ -97,7 +97,7 @@
       "contestType": "text",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2030-12-30T19:42:40.957Z",
+      "deadline": "2030-12-31T05:59:01.692Z",
       "prize": "TBD",
       "tags": [
         "nlp",
@@ -111,9 +111,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:30.842Z",
-      "scrapedAt": "2026-12-31T19:42:40.957Z",
-      "lastUpdated": "2026-12-31T19:43:30.842Z",
+      "processedAt": "2027-01-01T05:59:56.144Z",
+      "scrapedAt": "2027-01-01T05:59:01.692Z",
+      "lastUpdated": "2027-01-01T05:59:56.144Z",
       "version": 1
     },
     {
@@ -127,7 +127,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2027-06-16T19:42:40.957Z",
+      "deadline": "2027-06-17T05:59:01.693Z",
       "prize": "TBD",
       "tags": [
         "#classroom"
@@ -140,9 +140,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:30.844Z",
-      "scrapedAt": "2026-12-31T19:42:40.957Z",
-      "lastUpdated": "2026-12-31T19:43:30.844Z",
+      "processedAt": "2027-01-01T05:59:56.148Z",
+      "scrapedAt": "2027-01-01T05:59:01.693Z",
+      "lastUpdated": "2027-01-01T05:59:56.148Z",
       "version": 1
     },
     {
@@ -168,9 +168,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:30.883Z",
-      "scrapedAt": "2026-12-31T19:42:40.957Z",
-      "lastUpdated": "2026-12-31T19:43:30.883Z",
+      "processedAt": "2027-01-01T05:59:56.356Z",
+      "scrapedAt": "2027-01-01T05:59:01.693Z",
+      "lastUpdated": "2027-01-01T05:59:56.356Z",
       "version": 1
     },
     {
@@ -194,36 +194,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:31.886Z",
-      "scrapedAt": "2026-12-31T19:42:40.958Z",
-      "lastUpdated": "2026-12-31T19:43:31.886Z",
-      "version": 1
-    },
-    {
-      "id": "c_e85084a8b7bc",
-      "title": "The Holiday Tree Farm is open",
-      "platform": "civitai",
-      "url": "https://civitai.com/events/3130",
-      "imageUrl": "",
-      "description": "Grab a free ornament and help fill the trees. Every full tree ships to the feed, and everyone who hangs one shares the rewards.",
-      "summary": "Grab a free ornament and help fill the trees. Every full tree ships to the feed, and everyone who hangs one shares the rewards....",
-      "contestType": "mixed",
-      "status": "active",
-      "difficulty": "intermediate",
-      "deadline": "2027-01-01T00:00:00.000Z",
-      "prize": "",
-      "tags": [],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:31.896Z",
-      "scrapedAt": "2026-12-31T19:41:42.448Z",
-      "lastUpdated": "2026-12-31T19:43:31.896Z",
+      "processedAt": "2027-01-01T05:59:57.363Z",
+      "scrapedAt": "2027-01-01T05:59:01.694Z",
+      "lastUpdated": "2027-01-01T05:59:57.363Z",
       "version": 1
     },
     {
@@ -247,9 +220,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:31.892Z",
-      "scrapedAt": "2026-12-31T19:41:42.448Z",
-      "lastUpdated": "2026-12-31T19:43:31.892Z",
+      "processedAt": "2027-01-01T05:59:57.361Z",
+      "scrapedAt": "2027-01-01T05:58:06.171Z",
+      "lastUpdated": "2027-01-01T05:59:57.361Z",
       "version": 1
     },
     {
@@ -276,9 +249,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:31.891Z",
-      "scrapedAt": "2026-12-31T19:41:30.514Z",
-      "lastUpdated": "2026-12-31T19:43:31.891Z",
+      "processedAt": "2027-01-01T05:59:57.364Z",
+      "scrapedAt": "2027-01-01T05:57:52.000Z",
+      "lastUpdated": "2027-01-01T05:59:57.364Z",
       "version": 1
     },
     {
@@ -305,9 +278,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:31.942Z",
-      "scrapedAt": "2026-12-31T19:41:30.514Z",
-      "lastUpdated": "2026-12-31T19:43:31.942Z",
+      "processedAt": "2027-01-01T05:59:57.369Z",
+      "scrapedAt": "2027-01-01T05:57:52.000Z",
+      "lastUpdated": "2027-01-01T05:59:57.369Z",
       "version": 1
     },
     {
@@ -341,9 +314,9 @@
         "选手可以先以个人身份报名"
       ],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:32.939Z",
-      "scrapedAt": "2026-12-31T19:41:30.514Z",
-      "lastUpdated": "2026-12-31T19:43:32.939Z",
+      "processedAt": "2027-01-01T05:59:57.580Z",
+      "scrapedAt": "2027-01-01T05:57:52.005Z",
+      "lastUpdated": "2027-01-01T05:59:57.580Z",
       "version": 1
     },
     {
@@ -368,9 +341,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:32.943Z",
-      "scrapedAt": "2026-12-31T19:41:30.514Z",
-      "lastUpdated": "2026-12-31T19:43:32.943Z",
+      "processedAt": "2027-01-01T05:59:58.580Z",
+      "scrapedAt": "2027-01-01T05:57:52.005Z",
+      "lastUpdated": "2027-01-01T05:59:58.580Z",
       "version": 1
     },
     {
@@ -397,9 +370,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:32.953Z",
-      "scrapedAt": "2026-12-31T19:41:30.515Z",
-      "lastUpdated": "2026-12-31T19:43:32.953Z",
+      "processedAt": "2027-01-01T05:59:58.580Z",
+      "scrapedAt": "2027-01-01T05:57:52.006Z",
+      "lastUpdated": "2027-01-01T05:59:58.580Z",
       "version": 1
     },
     {
@@ -433,9 +406,9 @@
         "插件能否在声明支持的环境中稳定运行"
       ],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:32.954Z",
-      "scrapedAt": "2026-12-31T19:41:30.516Z",
-      "lastUpdated": "2026-12-31T19:43:32.954Z",
+      "processedAt": "2027-01-01T05:59:58.583Z",
+      "scrapedAt": "2027-01-01T05:57:52.011Z",
+      "lastUpdated": "2027-01-01T05:59:58.583Z",
       "version": 1
     },
     {
@@ -462,9 +435,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:32.996Z",
-      "scrapedAt": "2026-12-31T19:41:30.516Z",
-      "lastUpdated": "2026-12-31T19:43:32.996Z",
+      "processedAt": "2027-01-01T05:59:58.577Z",
+      "scrapedAt": "2027-01-01T05:57:52.011Z",
+      "lastUpdated": "2027-01-01T05:59:58.577Z",
       "version": 1
     },
     {
@@ -491,9 +464,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:33.999Z",
-      "scrapedAt": "2026-12-31T19:41:30.516Z",
-      "lastUpdated": "2026-12-31T19:43:33.999Z",
+      "processedAt": "2027-01-01T05:59:58.787Z",
+      "scrapedAt": "2027-01-01T05:57:52.012Z",
+      "lastUpdated": "2027-01-01T05:59:58.787Z",
       "version": 1
     },
     {
@@ -520,9 +493,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:34.000Z",
-      "scrapedAt": "2026-12-31T19:41:30.516Z",
-      "lastUpdated": "2026-12-31T19:43:34.000Z",
+      "processedAt": "2027-01-01T05:59:59.794Z",
+      "scrapedAt": "2027-01-01T05:57:52.012Z",
+      "lastUpdated": "2027-01-01T05:59:59.794Z",
       "version": 1
     },
     {
@@ -549,9 +522,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:34.009Z",
-      "scrapedAt": "2026-12-31T19:41:30.516Z",
-      "lastUpdated": "2026-12-31T19:43:34.009Z",
+      "processedAt": "2027-01-01T05:59:59.792Z",
+      "scrapedAt": "2027-01-01T05:57:52.012Z",
+      "lastUpdated": "2027-01-01T05:59:59.792Z",
       "version": 1
     },
     {
@@ -577,9 +550,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:34.006Z",
-      "scrapedAt": "2026-12-31T19:42:45.086Z",
-      "lastUpdated": "2026-12-31T19:43:34.006Z",
+      "processedAt": "2027-01-01T05:59:59.797Z",
+      "scrapedAt": "2027-01-01T05:59:06.366Z",
+      "lastUpdated": "2027-01-01T05:59:59.797Z",
       "version": 1
     },
     {
@@ -593,7 +566,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2027-01-06T19:42:45.086Z",
+      "deadline": "2027-01-07T05:59:06.367Z",
       "prize": "€25 000 EUR",
       "tags": [],
       "aiTools": [
@@ -604,9 +577,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:34.051Z",
-      "scrapedAt": "2026-12-31T19:42:45.086Z",
-      "lastUpdated": "2026-12-31T19:43:34.051Z",
+      "processedAt": "2027-01-01T05:59:59.796Z",
+      "scrapedAt": "2027-01-01T05:59:06.367Z",
+      "lastUpdated": "2027-01-01T05:59:59.796Z",
       "version": 1
     },
     {
@@ -632,9 +605,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:35.047Z",
-      "scrapedAt": "2026-12-31T19:42:45.086Z",
-      "lastUpdated": "2026-12-31T19:43:35.047Z",
+      "processedAt": "2027-01-01T06:00:00.006Z",
+      "scrapedAt": "2027-01-01T05:59:06.367Z",
+      "lastUpdated": "2027-01-01T06:00:00.006Z",
       "version": 1
     },
     {
@@ -658,9 +631,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:35.052Z",
-      "scrapedAt": "2026-12-31T19:42:45.087Z",
-      "lastUpdated": "2026-12-31T19:43:35.052Z",
+      "processedAt": "2027-01-01T06:00:01.010Z",
+      "scrapedAt": "2027-01-01T05:59:06.368Z",
+      "lastUpdated": "2027-01-01T06:00:01.010Z",
       "version": 1
     },
     {
@@ -674,7 +647,7 @@
       "contestType": "mixed",
       "status": "upcoming",
       "difficulty": "intermediate",
-      "deadline": "2027-01-15T19:42:45.087Z",
+      "deadline": "2027-01-15T05:59:06.368Z",
       "prize": "$10 000 USD",
       "tags": [],
       "aiTools": [
@@ -685,9 +658,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:35.061Z",
-      "scrapedAt": "2026-12-31T19:42:45.087Z",
-      "lastUpdated": "2026-12-31T19:43:35.061Z",
+      "processedAt": "2027-01-01T06:00:01.011Z",
+      "scrapedAt": "2027-01-01T05:59:06.368Z",
+      "lastUpdated": "2027-01-01T06:00:01.011Z",
       "version": 1
     },
     {
@@ -713,9 +686,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:35.062Z",
-      "scrapedAt": "2026-12-31T19:42:45.087Z",
-      "lastUpdated": "2026-12-31T19:43:35.062Z",
+      "processedAt": "2027-01-01T06:00:01.013Z",
+      "scrapedAt": "2027-01-01T05:59:06.368Z",
+      "lastUpdated": "2027-01-01T06:00:01.013Z",
       "version": 1
     },
     {
@@ -739,9 +712,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:35.100Z",
-      "scrapedAt": "2026-12-31T19:42:45.087Z",
-      "lastUpdated": "2026-12-31T19:43:35.100Z",
+      "processedAt": "2027-01-01T06:00:01.009Z",
+      "scrapedAt": "2027-01-01T05:59:06.369Z",
+      "lastUpdated": "2027-01-01T06:00:01.009Z",
       "version": 1
     },
     {
@@ -765,9 +738,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:36.109Z",
-      "scrapedAt": "2026-12-31T19:42:45.087Z",
-      "lastUpdated": "2026-12-31T19:43:36.109Z",
+      "processedAt": "2027-01-01T06:00:01.220Z",
+      "scrapedAt": "2027-01-01T05:59:06.370Z",
+      "lastUpdated": "2027-01-01T06:00:01.220Z",
       "version": 1
     },
     {
@@ -791,9 +764,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:36.109Z",
-      "scrapedAt": "2026-12-31T19:42:45.087Z",
-      "lastUpdated": "2026-12-31T19:43:36.109Z",
+      "processedAt": "2027-01-01T06:00:02.220Z",
+      "scrapedAt": "2027-01-01T05:59:06.371Z",
+      "lastUpdated": "2027-01-01T06:00:02.220Z",
       "version": 1
     },
     {
@@ -817,9 +790,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:36.115Z",
-      "scrapedAt": "2026-12-31T19:42:45.087Z",
-      "lastUpdated": "2026-12-31T19:43:36.115Z",
+      "processedAt": "2027-01-01T06:00:02.221Z",
+      "scrapedAt": "2027-01-01T05:59:06.371Z",
+      "lastUpdated": "2027-01-01T06:00:02.221Z",
       "version": 1
     },
     {
@@ -843,9 +816,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:36.111Z",
-      "scrapedAt": "2026-12-31T19:42:45.087Z",
-      "lastUpdated": "2026-12-31T19:43:36.111Z",
+      "processedAt": "2027-01-01T06:00:02.226Z",
+      "scrapedAt": "2027-01-01T05:59:06.372Z",
+      "lastUpdated": "2027-01-01T06:00:02.226Z",
       "version": 1
     },
     {
@@ -869,9 +842,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:36.155Z",
-      "scrapedAt": "2026-12-31T19:42:45.089Z",
-      "lastUpdated": "2026-12-31T19:43:36.155Z",
+      "processedAt": "2027-01-01T06:00:02.225Z",
+      "scrapedAt": "2027-01-01T05:59:06.372Z",
+      "lastUpdated": "2027-01-01T06:00:02.225Z",
       "version": 1
     },
     {
@@ -895,9 +868,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:37.149Z",
-      "scrapedAt": "2026-12-31T19:42:45.089Z",
-      "lastUpdated": "2026-12-31T19:43:37.149Z",
+      "processedAt": "2027-01-01T06:00:02.443Z",
+      "scrapedAt": "2027-01-01T05:59:06.373Z",
+      "lastUpdated": "2027-01-01T06:00:02.443Z",
       "version": 1
     },
     {
@@ -921,9 +894,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:37.149Z",
-      "scrapedAt": "2026-12-31T19:42:45.092Z",
-      "lastUpdated": "2026-12-31T19:43:37.149Z",
+      "processedAt": "2027-01-01T06:00:03.434Z",
+      "scrapedAt": "2027-01-01T05:59:06.373Z",
+      "lastUpdated": "2027-01-01T06:00:03.434Z",
       "version": 1
     },
     {
@@ -947,9 +920,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:37.161Z",
-      "scrapedAt": "2026-12-31T19:42:45.093Z",
-      "lastUpdated": "2026-12-31T19:43:37.161Z",
+      "processedAt": "2027-01-01T06:00:03.436Z",
+      "scrapedAt": "2027-01-01T05:59:06.373Z",
+      "lastUpdated": "2027-01-01T06:00:03.436Z",
       "version": 1
     },
     {
@@ -974,9 +947,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:37.158Z",
-      "scrapedAt": "2026-12-31T19:42:45.093Z",
-      "lastUpdated": "2026-12-31T19:43:37.158Z",
+      "processedAt": "2027-01-01T06:00:03.438Z",
+      "scrapedAt": "2027-01-01T05:59:06.374Z",
+      "lastUpdated": "2027-01-01T06:00:03.438Z",
       "version": 1
     },
     {
@@ -1000,9 +973,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:37.200Z",
-      "scrapedAt": "2026-12-31T19:42:45.093Z",
-      "lastUpdated": "2026-12-31T19:43:37.200Z",
+      "processedAt": "2027-01-01T06:00:03.432Z",
+      "scrapedAt": "2027-01-01T05:59:06.374Z",
+      "lastUpdated": "2027-01-01T06:00:03.432Z",
       "version": 1
     },
     {
@@ -1026,9 +999,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:38.195Z",
-      "scrapedAt": "2026-12-31T19:42:45.093Z",
-      "lastUpdated": "2026-12-31T19:43:38.195Z",
+      "processedAt": "2027-01-01T06:00:03.647Z",
+      "scrapedAt": "2027-01-01T05:59:06.375Z",
+      "lastUpdated": "2027-01-01T06:00:03.647Z",
       "version": 1
     },
     {
@@ -1052,9 +1025,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:38.201Z",
-      "scrapedAt": "2026-12-31T19:42:45.093Z",
-      "lastUpdated": "2026-12-31T19:43:38.201Z",
+      "processedAt": "2027-01-01T06:00:04.651Z",
+      "scrapedAt": "2027-01-01T05:59:06.375Z",
+      "lastUpdated": "2027-01-01T06:00:04.651Z",
       "version": 1
     },
     {
@@ -1078,15 +1051,15 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2026-12-31T19:43:38.214Z",
-      "scrapedAt": "2026-12-31T19:42:45.093Z",
-      "lastUpdated": "2026-12-31T19:43:38.214Z",
+      "processedAt": "2027-01-01T06:00:04.642Z",
+      "scrapedAt": "2027-01-01T05:59:06.376Z",
+      "lastUpdated": "2027-01-01T06:00:04.642Z",
       "version": 1
     }
   ],
   "metadata": {
     "version": "1.0.0",
     "dataStructure": "ProcessedContest",
-    "lastUpdated": "2026-12-31T19:43:38.254Z"
+    "lastUpdated": "2027-01-01T06:00:04.658Z"
   }
 }

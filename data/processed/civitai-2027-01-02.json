@@ -1,0 +1,65 @@
+{
+  "platform": "civitai",
+  "timestamp": "2027-01-02T05:28:01.544Z",
+  "contestCount": 2,
+  "contests": [
+    {
+      "id": "c_bb04a50135e4",
+      "title": "Roaring '27: New Year's Resolutions",
+      "platform": "civitai",
+      "url": "https://civitai.com/events/3910",
+      "imageUrl": "",
+      "description": "Make the poster or vision board on CivBot's or CivChan's wall, with their goal for 2027. A one-week image Crucible for Qwen Image 2.1, and the top 10 share 750,000 Buzz.",
+      "summary": "Make the poster or vision board on CivBot's or CivChan's wall, with their goal for 2027. A one-week image Crucible for Qwen Image 2.1, and the top 10 share 750,000 Buzz....",
+      "contestType": "image",
+      "status": "active",
+      "difficulty": "intermediate",
+      "deadline": "2027-01-08T00:12:00.000Z",
+      "prize": "2027",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2027-01-02T05:27:55.346Z",
+      "scrapedAt": "2027-01-02T05:25:55.354Z",
+      "lastUpdated": "2027-01-02T05:27:55.346Z",
+      "version": 1
+    },
+    {
+      "id": "c_e95c1e823a3c",
+      "title": "FIBO 2.0 from Bria is in the generator",
+      "platform": "civitai",
+      "url": "https://civitai.com/events/2500",
+      "imageUrl": "",
+      "description": "Create with Dev, edit with up to 16 images in Edit Turbo. 36 Buzz an image, safe for work. [Read more](/articles/39099).",
+      "summary": "Create with Dev, edit with up to 16 images in Edit Turbo. 36 Buzz an image, safe for work. [Read more](/articles/39099)....",
+      "contestType": "image",
+      "status": "ended",
+      "difficulty": "intermediate",
+      "prize": "39099",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2027-01-02T05:27:55.340Z",
+      "scrapedAt": "2027-01-02T05:25:55.354Z",
+      "lastUpdated": "2027-01-02T05:27:55.340Z",
+      "version": 1
+    }
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "dataStructure": "ProcessedContest",
+    "lastUpdated": "2027-01-02T05:28:01.544Z"
+  }
+}

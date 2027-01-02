@@ -1,6 +1,6 @@
 {
   "platform": "zindi",
-  "timestamp": "2027-01-01T19:40:39.466Z",
+  "timestamp": "2027-01-02T05:28:01.547Z",
   "contestCount": 20,
   "contests": [
     {
@@ -26,9 +26,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2027-01-01T19:40:34.464Z",
-      "scrapedAt": "2027-01-01T19:39:43.124Z",
-      "lastUpdated": "2027-01-01T19:40:34.464Z",
+      "processedAt": "2027-01-02T05:27:57.406Z",
+      "scrapedAt": "2027-01-02T05:27:05.531Z",
+      "lastUpdated": "2027-01-02T05:27:57.406Z",
       "version": 1
     },
     {
@@ -42,7 +42,7 @@
       "contestType": "mixed",
       "status": "active",
       "difficulty": "intermediate",
-      "deadline": "2027-01-06T19:39:43.124Z",
+      "deadline": "2027-01-07T05:27:05.531Z",
       "prize": "€25 000 EUR",
       "tags": [],
       "aiTools": [
@@ -53,9 +53,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2027-01-01T19:40:34.742Z",
-      "scrapedAt": "2027-01-01T19:39:43.124Z",
-      "lastUpdated": "2027-01-01T19:40:34.742Z",
+      "processedAt": "2027-01-02T05:27:57.424Z",
+      "scrapedAt": "2027-01-02T05:27:05.532Z",
+      "lastUpdated": "2027-01-02T05:27:57.424Z",
       "version": 1
     },
     {
@@ -81,9 +81,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2027-01-01T19:40:35.731Z",
-      "scrapedAt": "2027-01-01T19:39:43.125Z",
-      "lastUpdated": "2027-01-01T19:40:35.731Z",
+      "processedAt": "2027-01-02T05:27:58.432Z",
+      "scrapedAt": "2027-01-02T05:27:05.532Z",
+      "lastUpdated": "2027-01-02T05:27:58.432Z",
       "version": 1
     },
     {
@@ -107,9 +107,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2027-01-01T19:40:35.727Z",
-      "scrapedAt": "2027-01-01T19:39:43.125Z",
-      "lastUpdated": "2027-01-01T19:40:35.727Z",
+      "processedAt": "2027-01-02T05:27:58.431Z",
+      "scrapedAt": "2027-01-02T05:27:05.533Z",
+      "lastUpdated": "2027-01-02T05:27:58.431Z",
       "version": 1
     },
     {
@@ -121,9 +121,8 @@
       "description": "",
       "summary": "undefined...",
       "contestType": "mixed",
-      "status": "upcoming",
+      "status": "ended",
       "difficulty": "intermediate",
-      "deadline": "2027-01-15T19:39:43.125Z",
       "prize": "$10 000 USD",
       "tags": [],
       "aiTools": [
@@ -134,9 +133,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2027-01-01T19:40:35.727Z",
-      "scrapedAt": "2027-01-01T19:39:43.125Z",
-      "lastUpdated": "2027-01-01T19:40:35.727Z",
+      "processedAt": "2027-01-02T05:27:58.430Z",
+      "scrapedAt": "2027-01-02T05:27:05.533Z",
+      "lastUpdated": "2027-01-02T05:27:58.430Z",
       "version": 1
     },
     {
@@ -162,61 +161,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2027-01-01T19:40:35.714Z",
-      "scrapedAt": "2027-01-01T19:39:43.125Z",
-      "lastUpdated": "2027-01-01T19:40:35.714Z",
-      "version": 1
-    },
-    {
-      "id": "c_29bea1ff060c",
-      "title": "HOTOSM African Highway Segmentation Challenge",
-      "platform": "zindi",
-      "url": "https://zindi.africa/competitions/hotosm-african-highway-segmentation",
-      "imageUrl": "",
-      "description": "",
-      "summary": "undefined...",
-      "contestType": "mixed",
-      "status": "ended",
-      "difficulty": "intermediate",
-      "prize": "$2 500 USD",
-      "tags": [],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2027-01-01T19:40:35.953Z",
-      "scrapedAt": "2027-01-01T19:39:43.125Z",
-      "lastUpdated": "2027-01-01T19:40:35.953Z",
-      "version": 1
-    },
-    {
-      "id": "c_7cc2c5315626",
-      "title": "Dis-Chem Product Data Enrichment Challenge",
-      "platform": "zindi",
-      "url": "https://zindi.africa/competitions/dischem-product-data-entichment-challenge",
-      "imageUrl": "",
-      "description": "",
-      "summary": "undefined...",
-      "contestType": "mixed",
-      "status": "ended",
-      "difficulty": "intermediate",
-      "prize": "$5 000 USD",
-      "tags": [],
-      "aiTools": [
-        "Python",
-        "Jupyter",
-        "PyTorch",
-        "TensorFlow"
-      ],
-      "requirements": [],
-      "qualityScore": 6,
-      "processedAt": "2027-01-01T19:40:36.965Z",
-      "scrapedAt": "2027-01-01T19:39:43.125Z",
-      "lastUpdated": "2027-01-01T19:40:36.965Z",
+      "processedAt": "2027-01-02T05:27:58.429Z",
+      "scrapedAt": "2027-01-02T05:27:05.534Z",
+      "lastUpdated": "2027-01-02T05:27:58.429Z",
       "version": 1
     },
     {
@@ -240,9 +187,61 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2027-01-01T19:40:36.960Z",
-      "scrapedAt": "2027-01-01T19:39:43.125Z",
-      "lastUpdated": "2027-01-01T19:40:36.960Z",
+      "processedAt": "2027-01-02T05:27:58.454Z",
+      "scrapedAt": "2027-01-02T05:27:05.534Z",
+      "lastUpdated": "2027-01-02T05:27:58.454Z",
+      "version": 1
+    },
+    {
+      "id": "c_7cc2c5315626",
+      "title": "Dis-Chem Product Data Enrichment Challenge",
+      "platform": "zindi",
+      "url": "https://zindi.africa/competitions/dischem-product-data-entichment-challenge",
+      "imageUrl": "",
+      "description": "",
+      "summary": "undefined...",
+      "contestType": "mixed",
+      "status": "ended",
+      "difficulty": "intermediate",
+      "prize": "$5 000 USD",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2027-01-02T05:27:59.461Z",
+      "scrapedAt": "2027-01-02T05:27:05.535Z",
+      "lastUpdated": "2027-01-02T05:27:59.461Z",
+      "version": 1
+    },
+    {
+      "id": "c_29bea1ff060c",
+      "title": "HOTOSM African Highway Segmentation Challenge",
+      "platform": "zindi",
+      "url": "https://zindi.africa/competitions/hotosm-african-highway-segmentation",
+      "imageUrl": "",
+      "description": "",
+      "summary": "undefined...",
+      "contestType": "mixed",
+      "status": "ended",
+      "difficulty": "intermediate",
+      "prize": "$2 500 USD",
+      "tags": [],
+      "aiTools": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "requirements": [],
+      "qualityScore": 6,
+      "processedAt": "2027-01-02T05:27:59.460Z",
+      "scrapedAt": "2027-01-02T05:27:05.535Z",
+      "lastUpdated": "2027-01-02T05:27:59.460Z",
       "version": 1
     },
     {
@@ -266,9 +265,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2027-01-01T19:40:36.959Z",
-      "scrapedAt": "2027-01-01T19:39:43.125Z",
-      "lastUpdated": "2027-01-01T19:40:36.959Z",
+      "processedAt": "2027-01-02T05:27:59.463Z",
+      "scrapedAt": "2027-01-02T05:27:05.535Z",
+      "lastUpdated": "2027-01-02T05:27:59.463Z",
       "version": 1
     },
     {
@@ -292,9 +291,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2027-01-01T19:40:36.942Z",
-      "scrapedAt": "2027-01-01T19:39:43.126Z",
-      "lastUpdated": "2027-01-01T19:40:36.942Z",
+      "processedAt": "2027-01-02T05:27:59.462Z",
+      "scrapedAt": "2027-01-02T05:27:05.536Z",
+      "lastUpdated": "2027-01-02T05:27:59.462Z",
       "version": 1
     },
     {
@@ -318,9 +317,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2027-01-01T19:40:37.159Z",
-      "scrapedAt": "2027-01-01T19:39:43.126Z",
-      "lastUpdated": "2027-01-01T19:40:37.159Z",
+      "processedAt": "2027-01-02T05:27:59.484Z",
+      "scrapedAt": "2027-01-02T05:27:05.537Z",
+      "lastUpdated": "2027-01-02T05:27:59.484Z",
       "version": 1
     },
     {
@@ -344,9 +343,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2027-01-01T19:40:38.208Z",
-      "scrapedAt": "2027-01-01T19:39:43.126Z",
-      "lastUpdated": "2027-01-01T19:40:38.208Z",
+      "processedAt": "2027-01-02T05:28:00.490Z",
+      "scrapedAt": "2027-01-02T05:27:05.537Z",
+      "lastUpdated": "2027-01-02T05:28:00.490Z",
       "version": 1
     },
     {
@@ -370,9 +369,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2027-01-01T19:40:38.209Z",
-      "scrapedAt": "2027-01-01T19:39:43.126Z",
-      "lastUpdated": "2027-01-01T19:40:38.209Z",
+      "processedAt": "2027-01-02T05:28:00.483Z",
+      "scrapedAt": "2027-01-02T05:27:05.538Z",
+      "lastUpdated": "2027-01-02T05:28:00.483Z",
       "version": 1
     },
     {
@@ -396,9 +395,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2027-01-01T19:40:38.216Z",
-      "scrapedAt": "2027-01-01T19:39:43.126Z",
-      "lastUpdated": "2027-01-01T19:40:38.216Z",
+      "processedAt": "2027-01-02T05:28:00.494Z",
+      "scrapedAt": "2027-01-02T05:27:05.538Z",
+      "lastUpdated": "2027-01-02T05:28:00.494Z",
       "version": 1
     },
     {
@@ -423,9 +422,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2027-01-01T19:40:38.215Z",
-      "scrapedAt": "2027-01-01T19:39:43.126Z",
-      "lastUpdated": "2027-01-01T19:40:38.215Z",
+      "processedAt": "2027-01-02T05:28:00.487Z",
+      "scrapedAt": "2027-01-02T05:27:05.538Z",
+      "lastUpdated": "2027-01-02T05:28:00.487Z",
       "version": 1
     },
     {
@@ -449,9 +448,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2027-01-01T19:40:38.436Z",
-      "scrapedAt": "2027-01-01T19:39:43.127Z",
-      "lastUpdated": "2027-01-01T19:40:38.436Z",
+      "processedAt": "2027-01-02T05:28:00.510Z",
+      "scrapedAt": "2027-01-02T05:27:05.539Z",
+      "lastUpdated": "2027-01-02T05:28:00.510Z",
       "version": 1
     },
     {
@@ -475,9 +474,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2027-01-01T19:40:39.440Z",
-      "scrapedAt": "2027-01-01T19:39:43.127Z",
-      "lastUpdated": "2027-01-01T19:40:39.440Z",
+      "processedAt": "2027-01-02T05:28:01.520Z",
+      "scrapedAt": "2027-01-02T05:27:05.539Z",
+      "lastUpdated": "2027-01-02T05:28:01.520Z",
       "version": 1
     },
     {
@@ -501,9 +500,9 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2027-01-01T19:40:39.459Z",
-      "scrapedAt": "2027-01-01T19:39:43.127Z",
-      "lastUpdated": "2027-01-01T19:40:39.459Z",
+      "processedAt": "2027-01-02T05:28:01.526Z",
+      "scrapedAt": "2027-01-02T05:27:05.540Z",
+      "lastUpdated": "2027-01-02T05:28:01.526Z",
       "version": 1
     },
     {
@@ -527,15 +526,15 @@
       ],
       "requirements": [],
       "qualityScore": 6,
-      "processedAt": "2027-01-01T19:40:39.444Z",
-      "scrapedAt": "2027-01-01T19:39:43.127Z",
-      "lastUpdated": "2027-01-01T19:40:39.444Z",
+      "processedAt": "2027-01-02T05:28:01.540Z",
+      "scrapedAt": "2027-01-02T05:27:05.540Z",
+      "lastUpdated": "2027-01-02T05:28:01.540Z",
       "version": 1
     }
   ],
   "metadata": {
     "version": "1.0.0",
     "dataStructure": "ProcessedContest",
-    "lastUpdated": "2027-01-01T19:40:39.466Z"
+    "lastUpdated": "2027-01-02T05:28:01.547Z"
   }
 }
